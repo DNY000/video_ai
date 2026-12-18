@@ -1,0 +1,43 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Inter", sans-serif; color: #f4f6fa; background: #0b0f17; }
+    .wrap { position: absolute; inset: 0; }
+    .cam { position: absolute; left: -60px; top: -34px; width: 2040px; height: 1148px; }
+    .cam img { position: absolute; left: 0; top: 0; width: 2040px; height: 1148px; object-fit: cover; }
+    .scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,9,15,0.55) 0%, rgba(6,9,15,0.05) 32%, rgba(6,9,15,0.10) 62%, rgba(6,9,15,0.72) 100%); }
+    .card { position: absolute; background: rgba(12,16,24,0.86); border: 1px solid rgba(255,255,255,0.12); border-radius: 28px; box-shadow: 0 30px 80px rgba(0,0,0,0.45); }
+    .mono { font-family: "JetBrains Mono", monospace; }
+    .muted { color: #9aa4b2; }
+    .chip { display: inline-block; padding: 8px 18px; border-radius: 999px; font-size: 28px; font-weight: 700; }
+
+    #m06-stage { position: absolute; left: 120px; top: 120px; width: 1700px; height: 760px; }
+    #m06-svg { position: absolute; inset: 0; }
+    .m06-n { position: absolute; width: 230px; margin-left: -115px; margin-top: -48px; padding: 16px 0; text-align: center; border-radius: 20px; background: rgba(12,16,24,0.9); border: 3px solid rgba(255,255,255,0.18); font-size: 32px; font-weight: 800; }
+    .m06-tag { position: absolute; left: 50%; top: 100%; margin-top: 10px; transform: translateX(-50%); white-space: nowrap; font-size: 28px; font-weight: 700; opacity: 0; }
+    
+  </style>
+  <div id="root" data-composition-id="m06" data-width="1920" data-height="1080">
+    <div id="m06-wrap" class="clip wrap" data-start="0" data-duration="9.42">
+      <div id="m06-cam" class="cam"><img id="m06-img" src="assets/images/m06_a.png" alt="" /></div>
+      <div id="m06-scrim" class="scrim"></div>
+      <div id="m06-dim" style="position:absolute;inset:0;background:rgba(6,9,15,0.8)"></div>
+      <div id="m06-stage" data-layout-allow-overlap data-layout-allow-overflow>
+        <svg id="m06-svg" width="1700" height="760" viewBox="0 0 1700 760"><line class="m06-e" x1="330" y1="420" x2="720" y2="250" stroke="rgba(226,232,240,0.7)" stroke-width="6" stroke-dasharray="1000" stroke-dashoffset="1000"/><line class="m06-e" x1="720" y1="250" x2="1120" y2="170" stroke="rgba(226,232,240,0.7)" stroke-width="6" stroke-dasharray="1000" stroke-dashoffset="1000"/><line class="m06-e" x1="720" y1="250" x2="1120" y2="400" stroke="rgba(226,232,240,0.7)" stroke-width="6" stroke-dasharray="1000" stroke-dashoffset="1000"/><line class="m06-e" x1="330" y1="420" x2="720" y2="560" stroke="rgba(226,232,240,0.7)" stroke-width="6" stroke-dasharray="1000" stroke-dashoffset="1000"/><line class="m06-e" x1="720" y1="560" x2="1120" y2="170" stroke="rgba(226,232,240,0.7)" stroke-width="6" stroke-dasharray="1000" stroke-dashoffset="1000"/><line class="m06-e" x1="720" y1="560" x2="1500" y2="290" stroke="rgba(226,232,240,0.7)" stroke-width="6" stroke-dasharray="1000" stroke-dashoffset="1000"/><line class="m06-e" x1="330" y1="420" x2="330" y2="690" stroke="rgba(226,232,240,0.7)" stroke-width="6" stroke-dasharray="1000" stroke-dashoffset="1000"/><line class="m06-e" x1="720" y1="560" x2="1120" y2="650" stroke="rgba(226,232,240,0.7)" stroke-width="6" stroke-dasharray="1000" stroke-dashoffset="1000"/><line class="m06-e" x1="1120" y1="400" x2="1500" y2="290" stroke="rgba(226,232,240,0.7)" stroke-width="6" stroke-dasharray="1000" stroke-dashoffset="1000"/></svg><div id="m06-shared" class="m06-n mono m06-cached" style="left:330px;top:420px">shared<span id="m06-t-shared" class="m06-tag" style="color:#34d399">cache ✓</span></div><div id="m06-payments" class="m06-n mono m06-changed" style="left:720px;top:250px">payments<span id="m06-t-payments" class="m06-tag" style="color:#f87171">đã sửa</span></div><div id="m06-web" class="m06-n mono m06-affected" style="left:1120px;top:170px">web<span id="m06-t-web" class="m06-tag" style="color:#f5b041">chạy lại</span></div><div id="m06-mobile" class="m06-n mono m06-affected" style="left:1120px;top:400px">mobile<span id="m06-t-mobile" class="m06-tag" style="color:#f5b041">chạy lại</span></div><div id="m06-auth" class="m06-n mono m06-cached" style="left:720px;top:560px">auth<span id="m06-t-auth" class="m06-tag" style="color:#34d399">cache ✓</span></div><div id="m06-admin" class="m06-n mono m06-cached" style="left:1500px;top:290px">admin<span id="m06-t-admin" class="m06-tag" style="color:#34d399">cache ✓</span></div><div id="m06-docs" class="m06-n mono m06-cached" style="left:330px;top:690px">docs<span id="m06-t-docs" class="m06-tag" style="color:#34d399">cache ✓</span></div><div id="m06-analytics" class="m06-n mono m06-cached" style="left:1120px;top:650px">analytics<span id="m06-t-analytics" class="m06-tag" style="color:#34d399">cache ✓</span></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#m06-wrap", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "none" }, 0);
+    tl.fromTo("#m06-cam", { scale: 1.07, x: 30, y: 0 }, { scale: 1.0, x: -30, y: 0, duration: 9.42, ease: "none" }, 0);
+    tl.fromTo(".m06-n", { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(1.8)", stagger: 0.06 }, 0.55);
+    tl.fromTo(".m06-e", { attr: { "stroke-dashoffset": 1000 } }, { attr: { "stroke-dashoffset": 0 }, duration: 0.7, ease: "power2.inOut", stagger: 0.05 }, 2.84);
+    tl.fromTo("#m06-payments", { borderColor: "rgba(255,255,255,0.18)" }, { borderColor: "#f87171", duration: 0.25 }, 4.40);
+    tl.fromTo("#m06-t-payments", { opacity: 0 }, { opacity: 1, duration: 0.25 }, 4.40);
+    tl.fromTo(".m06-affected", { borderColor: "rgba(255,255,255,0.18)" }, { borderColor: "#f5b041", duration: 0.25, stagger: 0.15 }, 4.7);
+    tl.fromTo("#m06-t-web, #m06-t-mobile", { opacity: 0 }, { opacity: 1, duration: 0.25, stagger: 0.15 }, 4.7);
+    tl.fromTo(".m06-cached", { opacity: 1 }, { opacity: 0.6, duration: 0.3, immediateRender: false }, 7.09);
+    tl.fromTo("#m06-t-shared, #m06-t-auth, #m06-t-admin, #m06-t-docs, #m06-t-analytics", { opacity: 0 }, { opacity: 1, duration: 0.25, stagger: 0.08 }, 7.09);
+    window.__timelines["m06"] = tl;
+  </script>
+</template>

@@ -1,0 +1,37 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Inter", sans-serif; color: #f4f6fa; background: #0b0f17; }
+    .wrap { position: absolute; inset: 0; }
+    .cam { position: absolute; left: -60px; top: -34px; width: 2040px; height: 1148px; }
+    .cam img { position: absolute; left: 0; top: 0; width: 2040px; height: 1148px; object-fit: cover; }
+    .scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,9,15,0.55) 0%, rgba(6,9,15,0.05) 32%, rgba(6,9,15,0.10) 62%, rgba(6,9,15,0.72) 100%); }
+    .card { position: absolute; background: rgba(12,16,24,0.86); border: 1px solid rgba(255,255,255,0.12); border-radius: 28px; box-shadow: 0 30px 80px rgba(0,0,0,0.45); }
+    .mono { font-family: "JetBrains Mono", monospace; }
+    .muted { color: #9aa4b2; }
+    .chip { display: inline-block; padding: 8px 18px; border-radius: 999px; font-size: 28px; font-weight: 700; }
+
+    #s22-card { left:700px; top:220px; width:1100px; padding:0; overflow:hidden }
+    #s22-bar { padding:18px 26px; border-bottom:1px solid rgba(255,255,255,0.08); display:flex; gap:10px }
+    .s22-d { width:14px; height:14px; border-radius:50% }
+    #s22-body { padding:28px 34px 34px; font-size:32px; line-height:1.6 }
+    .s22-ok { color:#34d399 }
+
+  </style>
+  <div id="root" data-composition-id="s22" data-width="1920" data-height="1080">
+    <div id="s22-wrap" class="clip wrap" data-start="0" data-duration="8.62">
+      <div id="s22-cam" class="cam"><img id="s22-img" src="assets/images/s22_b.png" alt="" /></div>
+      <div id="s22-scrim" class="scrim"></div><div id="s22-ov" style="position:absolute;inset:0"><div id="s22-card" class="card" data-layout-allow-overflow><div id="s22-bar"><span class="s22-d" style="background:#f87171"></span><span class="s22-d" style="background:#f5b041"></span><span class="s22-d" style="background:#34d399"></span></div><div id="s22-body"><div id="s22-l0" class="mono s22-ok">Phòng đã dùng: 18 / 18</div><div id="s22-l1" class="mono s22-ok">Sự cố trong đêm: 2, đã xử lý</div><div id="s22-l2" class="mono s22-ok">Ghi chú ca sau: thay micro phòng 7</div></div></div></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s22-wrap", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "none" }, 0);
+    tl.fromTo("#s22-cam", { scale: 1.08, x: 0, y: -20 }, { scale: 1.02, x: 0, y: 20, duration: 8.62, ease: "none" }, 0);
+    tl.fromTo("#s22-card", {"x": -100, "opacity": 0}, {"x": 0, "opacity": 1, "duration": 0.5, "ease": "power3.out"}, 0.75);
+    tl.fromTo("#s22-l0", {"opacity": 0, "y": 10}, {"opacity": 1, "y": 0, "duration": 0.25}, 2.86);
+    tl.fromTo("#s22-l1", {"opacity": 0, "y": 10}, {"opacity": 1, "y": 0, "duration": 0.25}, 4.30);
+    tl.fromTo("#s22-l2", {"opacity": 0, "y": 10}, {"opacity": 1, "y": 0, "duration": 0.25}, 4.87);
+    tl.fromTo("#s22-ov", {"opacity": 1}, {"opacity": 0, "duration": 0.2, "ease": "power1.in", "immediateRender": false}, 7.92);
+    window.__timelines["s22"] = tl;
+  </script>
+</template>

@@ -1,0 +1,32 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Inter", sans-serif; color: #f4f6fa; background: #0b0f17; }
+    .wrap { position: absolute; inset: 0; }
+    .cam { position: absolute; left: -60px; top: -34px; width: 2040px; height: 1148px; }
+    .cam img { position: absolute; left: 0; top: 0; width: 2040px; height: 1148px; object-fit: cover; }
+    .scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,9,15,0.55) 0%, rgba(6,9,15,0.05) 32%, rgba(6,9,15,0.10) 62%, rgba(6,9,15,0.72) 100%); }
+    .card { position: absolute; background: rgba(12,16,24,0.86); border: 1px solid rgba(255,255,255,0.12); border-radius: 28px; box-shadow: 0 30px 80px rgba(0,0,0,0.45); }
+    .mono { font-family: "JetBrains Mono", monospace; }
+    .muted { color: #9aa4b2; }
+    .chip { display: inline-block; padding: 8px 18px; border-radius: 999px; font-size: 28px; font-weight: 700; }
+
+    #s25-claim { position:absolute; left:160px; right:160px; top:270px; text-align:center; font-size:100px; font-weight:900; line-height:1.15; letter-spacing:-0.03em; text-shadow:0 8px 40px rgba(0,0,0,0.6) }
+    .s25-l { display:block }
+    .s25-acc { color:#f5b041 }
+
+  </style>
+  <div id="root" data-composition-id="s25" data-width="1920" data-height="1080">
+    <div id="s25-wrap" class="clip wrap" data-start="0" data-duration="10.69">
+      <div id="s25-cam" class="cam"><img id="s25-img" src="assets/images/s25_a.png" alt="" /></div>
+      <div id="s25-scrim" class="scrim"></div><div id="s25-dim" style="position:absolute;inset:0;background:rgba(6,9,15,0.55)"></div><div id="s25-claim" data-layout-allow-overflow><span class="s25-l">Ba mươi giây trên quầy.</span><span class="s25-l s25-acc">Mười hai tiếng phía sau.</span></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s25-wrap", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "none" }, 0);
+    tl.fromTo("#s25-cam", { scale: 1.0, x: 0, y: 20 }, { scale: 1.09, x: 20, y: 0, duration: 10.69, ease: "none" }, 0);
+    tl.fromTo("#s25-dim", {"opacity": 0}, {"opacity": 1, "duration": 0.6, "ease": "power2.out"}, 6.64);
+    tl.fromTo(".s25-l", {"y": 70, "opacity": 0}, {"y": 0, "opacity": 1, "duration": 0.5, "ease": "power4.out", "stagger": 0.35}, 6.84);
+    window.__timelines["s25"] = tl;
+  </script>
+</template>

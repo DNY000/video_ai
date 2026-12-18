@@ -1,0 +1,54 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Inter", sans-serif; color: #f4f6fa; background: #0b0f17; }
+    .wrap { position: absolute; inset: 0; }
+    .cam { position: absolute; left: -60px; top: -34px; width: 2040px; height: 1148px; }
+    .cam img { position: absolute; left: 0; top: 0; width: 2040px; height: 1148px; object-fit: cover; }
+    .scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,9,15,0.55) 0%, rgba(6,9,15,0.05) 32%, rgba(6,9,15,0.10) 62%, rgba(6,9,15,0.72) 100%); }
+    .card { position: absolute; background: rgba(12,16,24,0.86); border: 1px solid rgba(255,255,255,0.12); border-radius: 28px; box-shadow: 0 30px 80px rgba(0,0,0,0.45); }
+    .mono { font-family: "JetBrains Mono", monospace; }
+    .muted { color: #9aa4b2; }
+    .chip { display: inline-block; padding: 8px 18px; border-radius: 999px; font-size: 28px; font-weight: 700; }
+
+    .s14-fig svg { width:100%; height:100%; display:block }
+    .s14-sb { position:absolute; display:flex; justify-content:center }
+    .s14-bub { position:relative; max-width:560px; background:#fff; border:6px solid #1f1b2e; border-radius:30px; padding:16px 28px; font-size:38px; font-weight:800; line-height:1.25; color:#1f1b2e; text-align:center; box-shadow:8px 8px 0 #1f1b2e }
+    .s14-bub:after { content:''; position:absolute; left:50%; bottom:-28px; margin-left:-16px; border:16px solid transparent; border-top:22px solid #1f1b2e; border-bottom:0 }
+    .s14-think { border-style:dashed; font-style:italic; background:#f5f3ff }
+    .s14-big { position:absolute; left:0; right:0; text-align:center; padding:26px 60px; background:#ffe66d; border-top:8px solid #1f1b2e; border-bottom:8px solid #1f1b2e; color:#1f1b2e; font-size:112px; font-weight:900; letter-spacing:-0.02em; line-height:1.1 }
+    .s14-card { position:absolute; background:#fff; border:6px solid #1f1b2e; border-radius:28px; padding:26px 32px; box-shadow:10px 10px 0 #1f1b2e; color:#1f1b2e }
+    .s14-ct { font-size:42px; font-weight:900; margin-bottom:12px; color:#7b2cbf }
+    .s14-row { display:flex; gap:16px; align-items:center; font-size:34px; font-weight:700; padding:12px 0; border-top:3px dashed #d4d0ea }
+    .s14-ic { flex:none; width:40px; height:40px }
+    .s14-paper { position:absolute; background:#fff8c9; border:6px solid #1f1b2e; padding:26px 34px; box-shadow:10px 10px 0 #1f1b2e; color:#1f1b2e }
+    .s14-pl { font-size:34px; font-weight:700; padding:6px 0; display:flex; justify-content:space-between; gap:40px }
+    .s14-ph { font-size:42px; font-weight:900; margin-bottom:10px; border-bottom:4px solid #1f1b2e; padding-bottom:8px }
+    .s14-ch { position:absolute; width:520px; background:#fff; border:6px solid #1f1b2e; border-radius:36px; padding:22px 22px 26px; box-shadow:10px 10px 0 #1f1b2e }
+    .s14-cn { font-size:32px; font-weight:900; color:#1f1b2e; padding:0 8px 12px; border-bottom:3px solid #e5e7eb; margin-bottom:14px }
+    .s14-m { max-width:380px; padding:12px 20px; border-radius:24px; font-size:32px; font-weight:700; line-height:1.25; margin:10px 0; color:#1f1b2e }
+    .s14-in { background:#e5e7eb; border-bottom-left-radius:6px; margin-right:auto }
+    .s14-out { background:#86efac; border-bottom-right-radius:6px; margin-left:auto }
+
+  </style>
+  <div id="root" data-composition-id="s14" data-width="1920" data-height="1080">
+    <div id="s14-wrap" class="clip wrap" data-start="0" data-duration="7.18">
+      <div id="s14-cam" class="cam"></div>
+      <div id="s14-bg" style="position:absolute;inset:0;overflow:hidden" data-layout-allow-overflow><div id="s14-bgi" style="position:absolute;inset:0" data-layout-allow-overflow><svg viewBox="0 0 1920 1080" width="1920" height="1080" xmlns="http://www.w3.org/2000/svg" style="position:absolute;inset:0"><rect x="0" y="0" width="1920" height="1080" rx="0" fill="#a7c7e7"/><rect x="0" y="780" width="1920" height="300" rx="0" fill="#8d6e63"/><rect x="120" y="120" width="760" height="460" rx="12" fill="#fff" stroke="#1f1b2e" stroke-width="6"/><path d="M120 220 L880 220 M120 320 L880 320 M120 420 L880 420 M120 520 L880 520 M420 120 L420 580" stroke="#1f1b2e" stroke-width="4"/><rect x="1100" y="560" width="640" height="60" rx="14" fill="#c68b59" stroke="#1f1b2e" stroke-width="6"/><rect x="1130" y="620" width="40" height="190" rx="6" fill="#a16207" stroke="#1f1b2e" stroke-width="6"/><rect x="1670" y="620" width="40" height="190" rx="6" fill="#a16207" stroke="#1f1b2e" stroke-width="6"/><rect x="1300" y="160" width="380" height="260" rx="12" fill="#cbd5e1" stroke="#1f1b2e" stroke-width="6"/><rect x="1330" y="190" width="90" height="200" rx="6" fill="#f87171" stroke="#1f1b2e" stroke-width="6"/><rect x="1440" y="190" width="90" height="200" rx="6" fill="#60a5fa" stroke="#1f1b2e" stroke-width="6"/><rect x="1550" y="190" width="90" height="200" rx="6" fill="#fbbf24" stroke="#1f1b2e" stroke-width="6"/></svg></div></div><div id="s14-act" style="position:absolute;inset:0"><div id="s14-a0" style="position:absolute;left:285px;top:401px;width:390px;height:559px" data-layout-allow-overlap><div id="s14-a0f0" class="s14-fig" style="position:absolute;inset:0"><svg viewBox="0 0 300 430" xmlns="http://www.w3.org/2000/svg" style="overflow:visible"><path d="M150 146 L150 266" stroke="#fff" stroke-width="20" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M150 172 L100 196 L76 172" stroke="#fff" stroke-width="19" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M150 172 L200 196 L224 172" stroke="#fff" stroke-width="19" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M150 266 L136 335 L128 405" stroke="#fff" stroke-width="20" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M150 266 L164 335 L172 405" stroke="#fff" stroke-width="20" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M150 146 L150 266" stroke="#1f1b2e" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M150 172 L100 196 L76 172" stroke="#1f1b2e" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M150 172 L200 196 L224 172" stroke="#1f1b2e" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M150 266 L136 335 L128 405" stroke="#1f1b2e" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M150 266 L164 335 L172 405" stroke="#1f1b2e" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M120 172 L180 172 L176 270 L124 270 Z" fill="#4ade80" stroke="#fff" stroke-width="18" stroke-linejoin="round"/><path d="M120 172 L180 172 L176 270 L124 270 Z" fill="#4ade80" stroke="#1f1b2e" stroke-width="7" stroke-linejoin="round"/><g transform="translate(0 0)"><circle cx="150" cy="100" r="50" fill="#fff"/><circle cx="150" cy="100" r="46" fill="#fff0d4" stroke="#1f1b2e" stroke-width="7"/><path d="M104 90 L110 50 L128 72 L142 40 L156 70 L172 44 L180 72 L196 52 L196 90 Q150 64 104 90 Z" fill="#1f1b2e" stroke="#1f1b2e" stroke-width="5" stroke-linejoin="round"/><circle cx="134" cy="98" r="10" fill="#fff" stroke="#1f1b2e" stroke-width="5"/><circle cx="166" cy="98" r="10" fill="#fff" stroke="#1f1b2e" stroke-width="5"/><circle cx="134" cy="98" r="4" fill="#1f1b2e"/><circle cx="166" cy="98" r="4" fill="#1f1b2e"/><path d="M124 78 L142 74 M176 78 L158 74" stroke="#1f1b2e" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="150" cy="128" rx="9" ry="12" fill="#fff" stroke="#1f1b2e" stroke-width="5"/></g></svg></div></div></div><div id="s14-fg" style="position:absolute;inset:0"><div id="s14-n0" class="s14-paper" style="left:940px;top:150px;width:600px;transform:rotate(-3deg)"><div class="s14-ph">Chia tiền boa</div><div id="s14-n0r0" class="s14-pl"><span>Nhân viên</span><span>10%</span></div><div id="s14-n0r1" class="s14-pl"><span>Quán</span><span>90%</span></div><div id="s14-n0r2" class="s14-pl"><span>Tên gọi</span><span>phí hòa khí</span></div></div><div id="s14-s1" class="s14-sb" style="left:200px;bottom:657px;width:560px"><div class="s14-bub s14-think">Hòa khí đắt thật...</div></div></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s14-wrap", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "none" }, 0);
+    tl.fromTo("#s14-cam", { scale: 1.0, x: -20, y: 10 }, { scale: 1.07, x: 20, y: -10, duration: 7.18, ease: "none" }, 0);
+    tl.fromTo("#s14-bgi", {"scale": 1.0}, {"scale": 1.05, "duration": 7.33, "ease": "none"}, 0.00);
+    tl.fromTo("#s14-a0", {"y": 70, "opacity": 0, "scale": 0.88}, {"y": 0, "opacity": 1, "scale": 1, "duration": 0.45, "ease": "back.out(1.5)"}, 0.05);
+    tl.fromTo("#s14-a0", {"y": 0}, {"y": -10, "duration": 0.6, "ease": "sine.inOut", "yoyo": true, "repeat": 10, "immediateRender": false}, 0.55);
+    tl.fromTo("#s14-n0", {"y": -80, "opacity": 0}, {"y": 0, "opacity": 1, "duration": 0.45, "ease": "bounce.out"}, 1.68);
+    tl.fromTo("#s14-n0r0", {"x": -30, "opacity": 0}, {"x": 0, "opacity": 1, "duration": 0.25, "ease": "power2.out"}, 2.08);
+    tl.fromTo("#s14-n0r1", {"x": -30, "opacity": 0}, {"x": 0, "opacity": 1, "duration": 0.25, "ease": "power2.out"}, 4.00);
+    tl.fromTo("#s14-n0r2", {"x": -30, "opacity": 0}, {"x": 0, "opacity": 1, "duration": 0.25, "ease": "power2.out"}, 5.33);
+    tl.fromTo("#s14-s1", {"scale": 0.6, "opacity": 0, "transformOrigin": "50% 100%"}, {"scale": 1, "opacity": 1, "duration": 0.3, "ease": "back.out(2)"}, 3.73);
+    tl.fromTo("#s14-fg", {"opacity": 1}, {"opacity": 0, "duration": 0.2, "ease": "power1.in", "immediateRender": false}, 6.48);
+    window.__timelines["s14"] = tl;
+  </script>
+</template>

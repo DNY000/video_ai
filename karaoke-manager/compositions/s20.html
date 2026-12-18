@@ -1,0 +1,36 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Inter", sans-serif; color: #f4f6fa; background: #0b0f17; }
+    .wrap { position: absolute; inset: 0; }
+    .cam { position: absolute; left: -60px; top: -34px; width: 2040px; height: 1148px; }
+    .cam img { position: absolute; left: 0; top: 0; width: 2040px; height: 1148px; object-fit: cover; }
+    .scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,9,15,0.55) 0%, rgba(6,9,15,0.05) 32%, rgba(6,9,15,0.10) 62%, rgba(6,9,15,0.72) 100%); }
+    .card { position: absolute; background: rgba(12,16,24,0.86); border: 1px solid rgba(255,255,255,0.12); border-radius: 28px; box-shadow: 0 30px 80px rgba(0,0,0,0.45); }
+    .mono { font-family: "JetBrains Mono", monospace; }
+    .muted { color: #9aa4b2; }
+    .chip { display: inline-block; padding: 8px 18px; border-radius: 999px; font-size: 28px; font-weight: 700; }
+
+    #s20-card { left:960px; top:200px; width:840px; padding:36px 40px }
+    #s20-title { font-size:40px; font-weight:800; margin-bottom:14px; color:#f5b041 }
+    .s20-i { display:flex; gap:18px; align-items:center; font-size:32px; padding:16px 0; border-top:1px solid rgba(255,255,255,0.08) }
+    .s20-b { width:16px; height:16px; border-radius:4px; background:#2dd4bf; flex:none }
+
+  </style>
+  <div id="root" data-composition-id="s20" data-width="1920" data-height="1080">
+    <div id="s20-wrap" class="clip wrap" data-start="0" data-duration="6.86">
+      <div id="s20-cam" class="cam"><img id="s20-img" src="assets/images/s20_b.png" alt="" /></div>
+      <div id="s20-scrim" class="scrim"></div><div id="s20-ov" style="position:absolute;inset:0"><div id="s20-card" class="card"><div id="s20-title">Trước khi khách về</div><div id="s20-i0" class="s20-i"><span class="s20-b"></span><span>Tiễn khách tận cửa</span></div><div id="s20-i1" class="s20-i"><span class="s20-b"></span><span>Gọi xe cho người đã uống</span></div><div id="s20-i2" class="s20-i"><span class="s20-b"></span><span>Nhắc lấy đủ đồ</span></div></div></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s20-wrap", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "none" }, 0);
+    tl.fromTo("#s20-cam", { scale: 1.06, x: -30, y: 0 }, { scale: 1.0, x: 30, y: 0, duration: 6.86, ease: "none" }, 0);
+    tl.fromTo("#s20-card", {"x": -120, "opacity": 0}, {"x": 0, "opacity": 1, "duration": 0.5, "ease": "power3.out"}, 0.85);
+    tl.fromTo("#s20-i0", {"x": 40, "opacity": 0}, {"x": 0, "opacity": 1, "duration": 0.3, "ease": "power2.out"}, 2.67);
+    tl.fromTo("#s20-i1", {"x": 40, "opacity": 0}, {"x": 0, "opacity": 1, "duration": 0.3, "ease": "power2.out"}, 3.38);
+    tl.fromTo("#s20-i2", {"x": 40, "opacity": 0}, {"x": 0, "opacity": 1, "duration": 0.3, "ease": "power2.out"}, 3.71);
+    tl.fromTo("#s20-ov", {"opacity": 1}, {"opacity": 0, "duration": 0.2, "ease": "power1.in", "immediateRender": false}, 6.16);
+    window.__timelines["s20"] = tl;
+  </script>
+</template>

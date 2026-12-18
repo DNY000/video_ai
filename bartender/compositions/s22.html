@@ -1,0 +1,36 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Inter", sans-serif; color: #f4f6fa; background: #0b0f17; }
+    .wrap { position: absolute; inset: 0; }
+    .cam { position: absolute; left: -60px; top: -34px; width: 2040px; height: 1148px; }
+    .cam img { position: absolute; left: 0; top: 0; width: 2040px; height: 1148px; object-fit: cover; }
+    .scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,9,15,0.55) 0%, rgba(6,9,15,0.05) 32%, rgba(6,9,15,0.10) 62%, rgba(6,9,15,0.72) 100%); }
+    .card { position: absolute; background: rgba(12,16,24,0.86); border: 1px solid rgba(255,255,255,0.12); border-radius: 28px; box-shadow: 0 30px 80px rgba(0,0,0,0.45); }
+    .mono { font-family: "JetBrains Mono", monospace; }
+    .muted { color: #9aa4b2; }
+    .chip { display: inline-block; padding: 8px 18px; border-radius: 999px; font-size: 28px; font-weight: 700; }
+
+    #s22-card { left:960px; top:200px; width:840px; padding:36px 40px }
+    #s22-title { font-size:40px; font-weight:800; margin-bottom:14px; color:#f5b041 }
+    .s22-i { display:flex; gap:18px; align-items:center; font-size:32px; padding:16px 0; border-top:1px solid rgba(255,255,255,0.08) }
+    .s22-b { width:16px; height:16px; border-radius:4px; background:#2dd4bf; flex:none }
+
+  </style>
+  <div id="root" data-composition-id="s22" data-width="1920" data-height="1080">
+    <div id="s22-wrap" class="clip wrap" data-start="0" data-duration="7.82">
+      <div id="s22-cam" class="cam"><img id="s22-img" src="assets/images/s22_a.png" alt="" /></div>
+      <div id="s22-scrim" class="scrim"></div><div id="s22-ov" style="position:absolute;inset:0"><div id="s22-card" class="card"><div id="s22-title">Dọn quầy trước khi về</div><div id="s22-i0" class="s22-i"><span class="s22-b"></span><span>Lau sạch quầy</span></div><div id="s22-i1" class="s22-i"><span class="s22-b"></span><span>Rửa dụng cụ</span></div><div id="s22-i2" class="s22-i"><span class="s22-b"></span><span>Xếp chai về chỗ cũ</span></div></div></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s22-wrap", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "none" }, 0);
+    tl.fromTo("#s22-cam", { scale: 1.08, x: 0, y: -20 }, { scale: 1.02, x: 0, y: 20, duration: 7.82, ease: "none" }, 0);
+    tl.fromTo("#s22-card", {"x": -120, "opacity": 0}, {"x": 0, "opacity": 1, "duration": 0.5, "ease": "power3.out"}, 0.85);
+    tl.fromTo("#s22-i0", {"x": 40, "opacity": 0}, {"x": 0, "opacity": 1, "duration": 0.3, "ease": "power2.out"}, 2.24);
+    tl.fromTo("#s22-i1", {"x": 40, "opacity": 0}, {"x": 0, "opacity": 1, "duration": 0.3, "ease": "power2.out"}, 3.64);
+    tl.fromTo("#s22-i2", {"x": 40, "opacity": 0}, {"x": 0, "opacity": 1, "duration": 0.3, "ease": "power2.out"}, 4.97);
+    tl.fromTo("#s22-ov", {"opacity": 1}, {"opacity": 0, "duration": 0.2, "ease": "power1.in", "immediateRender": false}, 7.12);
+    window.__timelines["s22"] = tl;
+  </script>
+</template>

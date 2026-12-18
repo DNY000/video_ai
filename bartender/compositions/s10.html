@@ -1,0 +1,36 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Inter", sans-serif; color: #f4f6fa; background: #0b0f17; }
+    .wrap { position: absolute; inset: 0; }
+    .cam { position: absolute; left: -60px; top: -34px; width: 2040px; height: 1148px; }
+    .cam img { position: absolute; left: 0; top: 0; width: 2040px; height: 1148px; object-fit: cover; }
+    .scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,9,15,0.55) 0%, rgba(6,9,15,0.05) 32%, rgba(6,9,15,0.10) 62%, rgba(6,9,15,0.72) 100%); }
+    .card { position: absolute; background: rgba(12,16,24,0.86); border: 1px solid rgba(255,255,255,0.12); border-radius: 28px; box-shadow: 0 30px 80px rgba(0,0,0,0.45); }
+    .mono { font-family: "JetBrains Mono", monospace; }
+    .muted { color: #9aa4b2; }
+    .chip { display: inline-block; padding: 8px 18px; border-radius: 999px; font-size: 28px; font-weight: 700; }
+
+    #s10-row { position:absolute; left:120px; top:300px; width:1680px; display:flex; align-items:center; gap:56px }
+    .s10-s { width:378px; min-height:200px; padding:28px 24px; display:flex; flex-direction:column; justify-content:center; text-align:center; font-size:34px; font-weight:700; line-height:1.25 }
+    .s10-n { font-size:28px; color:#2dd4bf; margin-bottom:12px }
+    .s10-a { position:absolute; right:-50px; top:50%; margin-top:-24px; font-size:44px; color:#f5b041 }
+
+  </style>
+  <div id="root" data-composition-id="s10" data-width="1920" data-height="1080">
+    <div id="s10-wrap" class="clip wrap" data-start="0" data-duration="7.66">
+      <div id="s10-cam" class="cam"><img id="s10-img" src="assets/images/s10_b.png" alt="" /></div>
+      <div id="s10-scrim" class="scrim"></div><div id="s10-ov" style="position:absolute;inset:0"><div id="s10-row" data-layout-allow-overflow><div id="s10-s0" class="card s10-s" style="position:relative"><div class="s10-n mono">01</div>Lắc<span class="s10-a">→</span></div><div id="s10-s1" class="card s10-s" style="position:relative"><div class="s10-n mono">02</div>Lọc<span class="s10-a">→</span></div><div id="s10-s2" class="card s10-s" style="position:relative"><div class="s10-n mono">03</div>Rót<span class="s10-a">→</span></div><div id="s10-s3" class="card s10-s" style="position:relative"><div class="s10-n mono">04</div>Đặt lên quầy</div></div></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s10-wrap", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "none" }, 0);
+    tl.fromTo("#s10-cam", { scale: 1.0, x: 0, y: 0 }, { scale: 1.08, x: -30, y: 10, duration: 7.66, ease: "none" }, 0);
+    tl.fromTo("#s10-s0", {"y": 50, "opacity": 0}, {"y": 0, "opacity": 1, "duration": 0.4, "ease": "power3.out"}, 4.06);
+    tl.fromTo("#s10-s1", {"y": 50, "opacity": 0}, {"y": 0, "opacity": 1, "duration": 0.4, "ease": "power3.out"}, 4.81);
+    tl.fromTo("#s10-s2", {"y": 50, "opacity": 0}, {"y": 0, "opacity": 1, "duration": 0.4, "ease": "power3.out"}, 5.11);
+    tl.fromTo("#s10-s3", {"y": 50, "opacity": 0}, {"y": 0, "opacity": 1, "duration": 0.4, "ease": "power3.out"}, 5.41);
+    tl.fromTo("#s10-ov", {"opacity": 1}, {"opacity": 0, "duration": 0.2, "ease": "power1.in", "immediateRender": false}, 6.96);
+    window.__timelines["s10"] = tl;
+  </script>
+</template>

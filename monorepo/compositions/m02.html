@@ -1,0 +1,49 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Inter", sans-serif; color: #f4f6fa; background: #0b0f17; }
+    .wrap { position: absolute; inset: 0; }
+    .cam { position: absolute; left: -60px; top: -34px; width: 2040px; height: 1148px; }
+    .cam img { position: absolute; left: 0; top: 0; width: 2040px; height: 1148px; object-fit: cover; }
+    .scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,9,15,0.55) 0%, rgba(6,9,15,0.05) 32%, rgba(6,9,15,0.10) 62%, rgba(6,9,15,0.72) 100%); }
+    .card { position: absolute; background: rgba(12,16,24,0.86); border: 1px solid rgba(255,255,255,0.12); border-radius: 28px; box-shadow: 0 30px 80px rgba(0,0,0,0.45); }
+    .mono { font-family: "JetBrains Mono", monospace; }
+    .muted { color: #9aa4b2; }
+    .chip { display: inline-block; padding: 8px 18px; border-radius: 999px; font-size: 28px; font-weight: 700; }
+
+    .m02-repo { width: 560px; padding: 28px 32px; }
+    .m02-name { font-size: 36px; font-weight: 800; margin-bottom: 14px; }
+    .m02-pr { display: flex; justify-content: space-between; align-items: center; font-size: 28px; }
+    .m02-wait { background: rgba(245,176,65,0.18); color: #f5b041; }
+    #m02-bump { left: 1100px; top: 220px; padding: 18px 28px; font-size: 32px; font-weight: 700; color: #2dd4bf; }
+    
+  </style>
+  <div id="root" data-composition-id="m02" data-width="1920" data-height="1080">
+    <div id="m02-wrap" class="clip wrap" data-start="0" data-duration="7.18">
+      <div id="m02-cam" class="cam"><img id="m02-img" src="assets/images/m02_b.png" alt="" /></div>
+      <div id="m02-scrim" class="scrim"></div>
+      <div id="m02-r0" class="card m02-repo" style="left:120px;top:230px">
+        <div class="m02-name mono">web-app</div>
+        <div class="m02-pr"><span class="muted">Pull request #214</span><span id="m02-w0" class="chip m02-wait">Chờ review</span></div>
+      </div>
+      <div id="m02-r1" class="card m02-repo" style="left:700px;top:370px">
+        <div class="m02-name mono">mobile-app</div>
+        <div class="m02-pr"><span class="muted">Pull request #251</span><span id="m02-w1" class="chip m02-wait">Chờ review</span></div>
+      </div>
+      <div id="m02-r2" class="card m02-repo" style="left:1260px;top:510px">
+        <div class="m02-name mono">payments-api</div>
+        <div class="m02-pr"><span class="muted">Pull request #288</span><span id="m02-w2" class="chip m02-wait">Chờ review</span></div>
+      </div>
+      <div id="m02-bump" class="card mono">shared-lib 2.3 → 2.4</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#m02-wrap", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "none" }, 0);
+    tl.fromTo("#m02-cam", { scale: 1.06, x: -30, y: 0 }, { scale: 1.0, x: 30, y: 0, duration: 7.18, ease: "none" }, 0);
+    tl.fromTo(".m02-repo", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "power3.out", stagger: 0.18 }, 0.55);
+    tl.fromTo(".m02-pr", { opacity: 0 }, { opacity: 1, duration: 0.25, stagger: 0.2 }, 2.94);
+    tl.fromTo("#m02-bump", { scale: 0.7, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2)" }, 3.83);
+    tl.fromTo(".m02-wait", { opacity: 0.35 }, { opacity: 1, duration: 0.3, stagger: 0.35 }, 5.33);
+    window.__timelines["m02"] = tl;
+  </script>
+</template>

@@ -1,0 +1,36 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Inter", sans-serif; color: #f4f6fa; background: #0b0f17; }
+    .wrap { position: absolute; inset: 0; }
+    .cam { position: absolute; left: -60px; top: -34px; width: 2040px; height: 1148px; }
+    .cam img { position: absolute; left: 0; top: 0; width: 2040px; height: 1148px; object-fit: cover; }
+    .scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,9,15,0.55) 0%, rgba(6,9,15,0.05) 32%, rgba(6,9,15,0.10) 62%, rgba(6,9,15,0.72) 100%); }
+    .card { position: absolute; background: rgba(12,16,24,0.86); border: 1px solid rgba(255,255,255,0.12); border-radius: 28px; box-shadow: 0 30px 80px rgba(0,0,0,0.45); }
+    .mono { font-family: "JetBrains Mono", monospace; }
+    .muted { color: #9aa4b2; }
+    .chip { display: inline-block; padding: 8px 18px; border-radius: 999px; font-size: 28px; font-weight: 700; }
+
+    #s03-row { position:absolute; left:120px; top:300px; width:1680px; display:flex; align-items:center; gap:56px }
+    .s03-s { width:378px; min-height:200px; padding:28px 24px; display:flex; flex-direction:column; justify-content:center; text-align:center; font-size:34px; font-weight:700; line-height:1.25 }
+    .s03-n { font-size:28px; color:#2dd4bf; margin-bottom:12px }
+    .s03-a { position:absolute; right:-50px; top:50%; margin-top:-24px; font-size:44px; color:#f5b041 }
+
+  </style>
+  <div id="root" data-composition-id="s03" data-width="1920" data-height="1080">
+    <div id="s03-wrap" class="clip wrap" data-start="0" data-duration="7.66">
+      <div id="s03-cam" class="cam"><img id="s03-img" src="assets/images/s03_a.png" alt="" /></div>
+      <div id="s03-scrim" class="scrim"></div><div id="s03-ov" style="position:absolute;inset:0"><div id="s03-row" data-layout-allow-overflow><div id="s03-s0" class="card s03-s" style="position:relative"><div class="s03-n mono">01</div>Đun đường<span class="s03-a">→</span></div><div id="s03-s1" class="card s03-s" style="position:relative"><div class="s03-n mono">02</div>Thả vỏ cam<span class="s03-a">→</span></div><div id="s03-s2" class="card s03-s" style="position:relative"><div class="s03-n mono">03</div>Thêm gừng<span class="s03-a">→</span></div><div id="s03-s3" class="card s03-s" style="position:relative"><div class="s03-n mono">04</div>Để nguội</div></div></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s03-wrap", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "none" }, 0);
+    tl.fromTo("#s03-cam", { scale: 1.0, x: 30, y: 0 }, { scale: 1.1, x: 0, y: -20, duration: 7.66, ease: "none" }, 0);
+    tl.fromTo("#s03-s0", {"y": 50, "opacity": 0}, {"y": 0, "opacity": 1, "duration": 0.4, "ease": "power3.out"}, 2.46);
+    tl.fromTo("#s03-s1", {"y": 50, "opacity": 0}, {"y": 0, "opacity": 1, "duration": 0.4, "ease": "power3.out"}, 3.25);
+    tl.fromTo("#s03-s2", {"y": 50, "opacity": 0}, {"y": 0, "opacity": 1, "duration": 0.4, "ease": "power3.out"}, 3.68);
+    tl.fromTo("#s03-s3", {"y": 50, "opacity": 0}, {"y": 0, "opacity": 1, "duration": 0.4, "ease": "power3.out"}, 4.63);
+    tl.fromTo("#s03-ov", {"opacity": 1}, {"opacity": 0, "duration": 0.2, "ease": "power1.in", "immediateRender": false}, 6.96);
+    window.__timelines["s03"] = tl;
+  </script>
+</template>

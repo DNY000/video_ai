@@ -1,0 +1,181 @@
+{
+  "total": 172.75,
+  "scenes": [
+    {
+      "id": "s01",
+      "clock": "Hook",
+      "voice": "assets/voice/s01.wav",
+      "start": 0.4,
+      "voice_duration": 6.08
+    },
+    {
+      "id": "s02",
+      "clock": "Câu trả lời",
+      "voice": "assets/voice/s02.wav",
+      "start": 6.83,
+      "voice_duration": 7.28
+    },
+    {
+      "id": "s03",
+      "clock": "Định nghĩa",
+      "voice": "assets/voice/s03.wav",
+      "start": 14.46,
+      "voice_duration": 6.64
+    },
+    {
+      "id": "s04",
+      "clock": "Cách đo",
+      "voice": "assets/voice/s04.wav",
+      "start": 21.45,
+      "voice_duration": 6.24
+    },
+    {
+      "id": "s05",
+      "clock": "Ví dụ",
+      "voice": "assets/voice/s05.wav",
+      "start": 28.04,
+      "voice_duration": 6.4
+    },
+    {
+      "id": "s06",
+      "clock": "Cộng dồn",
+      "voice": "assets/voice/s06.wav",
+      "start": 34.79,
+      "voice_duration": 6.72
+    },
+    {
+      "id": "s07",
+      "clock": "Việt Nam",
+      "voice": "assets/voice/s07.wav",
+      "start": 41.86,
+      "voice_duration": 6.64
+    },
+    {
+      "id": "s08",
+      "clock": "Việt Nam",
+      "voice": "assets/voice/s08.wav",
+      "start": 48.85,
+      "voice_duration": 7.04
+    },
+    {
+      "id": "s09",
+      "clock": "Nguyên nhân",
+      "voice": "assets/voice/s09.wav",
+      "start": 56.24,
+      "voice_duration": 6.88
+    },
+    {
+      "id": "s10",
+      "clock": "Nguyên nhân",
+      "voice": "assets/voice/s10.wav",
+      "start": 63.47,
+      "voice_duration": 6.48
+    },
+    {
+      "id": "s11",
+      "clock": "Nguyên nhân",
+      "voice": "assets/voice/s11.wav",
+      "start": 70.3,
+      "voice_duration": 6.08
+    },
+    {
+      "id": "s12",
+      "clock": "Siêu lạm phát",
+      "voice": "assets/voice/s12.wav",
+      "start": 76.73,
+      "voice_duration": 7.92
+    },
+    {
+      "id": "s13",
+      "clock": "Siêu lạm phát",
+      "voice": "assets/voice/s13.wav",
+      "start": 85.0,
+      "voice_duration": 6.24
+    },
+    {
+      "id": "s14",
+      "clock": "Ai thiệt",
+      "voice": "assets/voice/s14.wav",
+      "start": 91.59,
+      "voice_duration": 6.16
+    },
+    {
+      "id": "s15",
+      "clock": "Ai thiệt",
+      "voice": "assets/voice/s15.wav",
+      "start": 98.1,
+      "voice_duration": 6.48
+    },
+    {
+      "id": "s16",
+      "clock": "Ai lợi",
+      "voice": "assets/voice/s16.wav",
+      "start": 104.93,
+      "voice_duration": 5.44
+    },
+    {
+      "id": "s17",
+      "clock": "Lãi suất thực",
+      "voice": "assets/voice/s17.wav",
+      "start": 110.72,
+      "voice_duration": 7.2
+    },
+    {
+      "id": "s18",
+      "clock": "Tiền mất giá",
+      "voice": "assets/voice/s18.wav",
+      "start": 118.27,
+      "voice_duration": 6.32
+    },
+    {
+      "id": "s19",
+      "clock": "Ngược lại",
+      "voice": "assets/voice/s19.wav",
+      "start": 124.94,
+      "voice_duration": 7.76
+    },
+    {
+      "id": "s20",
+      "clock": "Chính sách",
+      "voice": "assets/voice/s20.wav",
+      "start": 133.05,
+      "voice_duration": 6.64
+    },
+    {
+      "id": "s21",
+      "clock": "Chính sách",
+      "voice": "assets/voice/s21.wav",
+      "start": 140.04,
+      "voice_duration": 7.36
+    },
+    {
+      "id": "s22",
+      "clock": "Bạn làm gì",
+      "voice": "assets/voice/s22.wav",
+      "start": 147.75,
+      "voice_duration": 6.0
+    },
+    {
+      "id": "s23",
+      "clock": "Bạn làm gì",
+      "voice": "assets/voice/s23.wav",
+      "start": 154.1,
+      "voice_duration": 7.2
+    },
+    {
+      "id": "s24",
+      "clock": "Tóm lại",
+      "voice": "assets/voice/s24.wav",
+      "start": 161.65,
+      "voice_duration": 7.04
+    },
+    {
+      "id": "s25",
+      "clock": "Hết",
+      "voice": "assets/voice/s25.wav",
+      "start": 169.04,
+      "voice_duration": 2.16
+    }
+  ],
+  "image_model": null
+}

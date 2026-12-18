@@ -1,0 +1,174 @@
+{
+  "total": 185.04,
+  "scenes": [
+    {
+      "id": "s01",
+      "clock": "Hook",
+      "voice": "assets/voice/s01.wav",
+      "start": 0.4,
+      "voice_duration": 5.76
+    },
+    {
+      "id": "s02",
+      "clock": "Tổng quan",
+      "voice": "assets/voice/s02.wav",
+      "start": 6.51,
+      "voice_duration": 7.28
+    },
+    {
+      "id": "s03",
+      "clock": "Cách chọn",
+      "voice": "assets/voice/s03.wav",
+      "start": 14.14,
+      "voice_duration": 7.6
+    },
+    {
+      "id": "s04",
+      "clock": "Nhóm 1",
+      "voice": "assets/voice/s04.wav",
+      "start": 22.09,
+      "voice_duration": 7.44
+    },
+    {
+      "id": "s05",
+      "clock": "Strata",
+      "voice": "assets/voice/s05.wav",
+      "start": 29.88,
+      "voice_duration": 7.92
+    },
+    {
+      "id": "s06",
+      "clock": "Strata",
+      "voice": "assets/voice/s06.wav",
+      "start": 38.15,
+      "voice_duration": 7.6
+    },
+    {
+      "id": "s07",
+      "clock": "Magnitude",
+      "voice": "assets/voice/s07.wav",
+      "start": 46.1,
+      "voice_duration": 7.12
+    },
+    {
+      "id": "s08",
+      "clock": "Magnitude",
+      "voice": "assets/voice/s08.wav",
+      "start": 53.57,
+      "voice_duration": 7.04
+    },
+    {
+      "id": "s09",
+      "clock": "Nhóm 2",
+      "voice": "assets/voice/s09.wav",
+      "start": 60.96,
+      "voice_duration": 7.12
+    },
+    {
+      "id": "s10",
+      "clock": "Orca",
+      "voice": "assets/voice/s10.wav",
+      "start": 68.43,
+      "voice_duration": 7.44
+    },
+    {
+      "id": "s11",
+      "clock": "Orca",
+      "voice": "assets/voice/s11.wav",
+      "start": 76.22,
+      "voice_duration": 7.28
+    },
+    {
+      "id": "s12",
+      "clock": "Hindsight",
+      "voice": "assets/voice/s12.wav",
+      "start": 83.85,
+      "voice_duration": 6.56
+    },
+    {
+      "id": "s13",
+      "clock": "Hindsight",
+      "voice": "assets/voice/s13.wav",
+      "start": 90.76,
+      "voice_duration": 6.88
+    },
+    {
+      "id": "s14",
+      "clock": "context-mode",
+      "voice": "assets/voice/s14.wav",
+      "start": 97.99,
+      "voice_duration": 7.76
+    },
+    {
+      "id": "s15",
+      "clock": "context-mode",
+      "voice": "assets/voice/s15.wav",
+      "start": 106.1,
+      "voice_duration": 7.68
+    },
+    {
+      "id": "s16",
+      "clock": "Nhóm 3",
+      "voice": "assets/voice/s16.wav",
+      "start": 114.13,
+      "voice_duration": 7.36
+    },
+    {
+      "id": "s17",
+      "clock": "OpenUI",
+      "voice": "assets/voice/s17.wav",
+      "start": 121.84,
+      "voice_duration": 10.48
+    },
+    {
+      "id": "s18",
+      "clock": "DESIGN.md",
+      "voice": "assets/voice/s18.wav",
+      "start": 132.67,
+      "voice_duration": 7.12
+    },
+    {
+      "id": "s19",
+      "clock": "DESIGN.md",
+      "voice": "assets/voice/s19.wav",
+      "start": 140.14,
+      "voice_duration": 6.96
+    },
+    {
+      "id": "s20",
+      "clock": "Archify",
+      "voice": "assets/voice/s20.wav",
+      "start": 147.45,
+      "voice_duration": 6.96
+    },
+    {
+      "id": "s21",
+      "clock": "Tóm lại",
+      "voice": "assets/voice/s21.wav",
+      "start": 154.76,
+      "voice_duration": 8.08
+    },
+    {
+      "id": "s22",
+      "clock": "Tóm lại",
+      "voice": "assets/voice/s22.wav",
+      "start": 163.19,
+      "voice_duration": 9.12
+    },
+    {
+      "id": "s23",
+      "clock": "Lưu ý",
+      "voice": "assets/voice/s23.wav",
+      "start": 172.66,
+      "voice_duration": 8.32
+    },
+    {
+      "id": "s24",
+      "clock": "Hết",
+      "voice": "assets/voice/s24.wav",
+      "start": 181.33,
+      "voice_duration": 2.16
+    }
+  ],
+  "image_model": null
+}

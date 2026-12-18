@@ -1,0 +1,33 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Inter", sans-serif; color: #f4f6fa; background: #0b0f17; }
+    .wrap { position: absolute; inset: 0; }
+    .cam { position: absolute; left: -60px; top: -34px; width: 2040px; height: 1148px; }
+    .cam img { position: absolute; left: 0; top: 0; width: 2040px; height: 1148px; object-fit: cover; }
+    .scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,9,15,0.55) 0%, rgba(6,9,15,0.05) 32%, rgba(6,9,15,0.10) 62%, rgba(6,9,15,0.72) 100%); }
+    .card { position: absolute; background: rgba(12,16,24,0.86); border: 1px solid rgba(255,255,255,0.12); border-radius: 28px; box-shadow: 0 30px 80px rgba(0,0,0,0.45); }
+    .mono { font-family: "JetBrains Mono", monospace; }
+    .muted { color: #9aa4b2; }
+    .chip { display: inline-block; padding: 8px 18px; border-radius: 999px; font-size: 28px; font-weight: 700; }
+
+    #s09-claim { position:absolute; left: 160px; right: 160px; top: 330px; text-align: center; font-size: 104px; font-weight: 900; line-height: 1.08; letter-spacing: -0.03em; text-shadow: 0 8px 40px rgba(0,0,0,0.6); }
+    .w { display: inline-block; margin: 0 0.12em; }
+    .acc { color: #f5b041; }
+    
+  </style>
+  <div id="root" data-composition-id="s09" data-width="1920" data-height="1080">
+    <div id="s09-wrap" class="clip wrap" data-start="0" data-duration="8.81">
+      <div id="s09-cam" class="cam"><img id="s09-img" src="assets/images/s09_a.png" alt="" /></div>
+      <div id="s09-scrim" class="scrim"></div><div id="s09-dim" style="position:absolute;inset:0;background:rgba(6,9,15,0.55)"></div>
+      <div id="s09-claim" data-layout-allow-overflow><span id="s09-w0" class="w acc">Code</span> <span id="s09-w1" class="w">chỉ</span> <span id="s09-w2" class="w">là</span> <span id="s09-w3" class="w">một</span> <span id="s09-w4" class="w">phần</span><br><span id="s09-w5" class="w">của</span> <span id="s09-w6" class="w">ngày</span> <span id="s09-w7" class="w">làm</span> <span id="s09-w8" class="w">IT</span></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s09-wrap", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "none" }, 0);
+    tl.fromTo("#s09-cam", { scale: 1.0, x: 0, y: 0 }, { scale: 1.12, x: 0, y: -16, duration: 8.81, ease: "none" }, 0);
+    tl.fromTo("#s09-claim .w", { y: 70, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "power4.out", stagger: 0.07 }, 5.56);
+    tl.fromTo("#s09-dim", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power2.out" }, 5.36);
+    window.__timelines["s09"] = tl;
+  </script>
+</template>

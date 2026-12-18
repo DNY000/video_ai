@@ -1,0 +1,134 @@
+{
+  "title": "Một ngày làm việc của dân IT (2026)",
+  "aspect": "16:9",
+  "voice": {
+    "engine": "vieneu",
+    "preset": "Hải Đăng",
+    "ref_audio": null
+  },
+  "image_style": "cinematic still photo, modern Ho Chi Minh City tech office, natural light, 35mm lens, shallow depth of field, muted teal and warm amber color grade, realistic, high detail",
+  "image_negative": "text, letters, words, watermark, logo, caption, readable screen text, deformed hands, extra fingers, distorted face, cartoon, lowres, blurry, oversaturated",
+  "scenes": [
+    {
+      "id": "s01",
+      "clock": "07:45",
+      "narration": "Bảy giờ bốn lăm sáng. Chưa kịp đánh răng, Minh đã nhận tin nhắn: khách hàng không đăng nhập được vào ứng dụng.",
+      "image": "smartphone glowing on a bedside table at dawn, notification light, crumpled blanket, soft blue morning light through curtains, apartment in Saigon",
+      "overlay": {
+        "kind": "notification",
+        "from": "Lan (PM)",
+        "text": "App iOS không đăng nhập được 😭 Khách đang phàn nàn"
+      }
+    },
+    {
+      "id": "s02",
+      "clock": "08:30",
+      "narration": "Tám rưỡi, họp đứng mười lăm phút. Lỗi đăng nhập được tạo thành ticket, và nó thuộc về Minh.",
+      "image": "small software team standing around a whiteboard with sticky notes in a bright modern office, seen from behind, morning daily standup, coffee cups",
+      "overlay": {
+        "kind": "ticket",
+        "key": "LOGIN-142",
+        "title": "Không đăng nhập được trên iOS",
+        "priority": "Cao",
+        "assignee": "Minh"
+      }
+    },
+    {
+      "id": "s03",
+      "clock": "09:15",
+      "narration": "Việc đầu tiên không phải là gõ code, mà là đọc. Minh nhờ trợ lý AI lục qua mã nguồn và khoanh vùng nguyên nhân.",
+      "image": "over-the-shoulder view of a developer at a desk with two monitors showing a dark code editor and a chat side panel, screens softly out of focus, mechanical keyboard, morning light",
+      "overlay": {
+        "kind": "agent",
+        "prompt": "Tìm nguyên nhân lỗi LOGIN-142",
+        "answer": "Token hết hạn nhưng app không tự làm mới phiên đăng nhập"
+      }
+    },
+    {
+      "id": "s04",
+      "clock": "10:30",
+      "narration": "AI đề xuất bản sửa khá nhanh. Nhưng Minh vẫn phải hiểu từng dòng, viết test, và chịu trách nhiệm cho nó.",
+      "image": "close-up of hands typing on a laptop keyboard next to a glass of iced coffee, code editor glow reflecting on the desk, focused work",
+      "overlay": {
+        "kind": "diff",
+        "minus": "if (token.expired) logout()",
+        "plus": "if (token.expired) await refreshSession()",
+        "tests": "48 test đạt"
+      }
+    },
+    {
+      "id": "s05",
+      "clock": "12:00",
+      "narration": "Mười hai giờ, cơm trưa văn phòng. Pull request đã gửi đi, đồng nghiệp bắt đầu review.",
+      "image": "Vietnamese office lunch, a styrofoam box of com tam rice on a desk beside a closed laptop and a phone, top-down view, warm midday light",
+      "overlay": {
+        "kind": "review",
+        "text": "Huy đã yêu cầu review · 2 góp ý mới"
+      }
+    },
+    {
+      "id": "s06",
+      "clock": "14:00",
+      "narration": "Buổi chiều là những cuộc họp: lên kế hoạch sprint, giải thích kỹ thuật cho khách, và thống nhất với team thiết kế.",
+      "image": "glass-walled meeting room with a whiteboard full of boxes and arrows, people seated around a table, seen from outside the glass, afternoon light",
+      "overlay": {
+        "kind": "calendar",
+        "items": [
+          "14:00 Sprint planning",
+          "15:00 Họp với khách hàng",
+          "16:00 Sync với team thiết kế"
+        ]
+      }
+    },
+    {
+      "id": "s07",
+      "clock": "17:15",
+      "narration": "Năm giờ chiều, pipeline chuyển xanh. Bản sửa lên production, ticket chuyển sang trạng thái hoàn thành.",
+      "image": "office desk at sunset, monitor glow, golden light through floor-to-ceiling windows overlooking Saigon skyline, empty chair, calm atmosphere",
+      "overlay": {
+        "kind": "pipeline",
+        "stages": [
+          "Build",
+          "Test",
+          "Deploy"
+        ],
+        "ticket": "LOGIN-142",
+        "status": "Đã xong"
+      }
+    },
+    {
+      "id": "s08",
+      "clock": "21:00",
+      "narration": "Buổi tối, Minh học thêm một công cụ mới, vì thứ dùng hôm nay có thể đã cũ vào năm sau.",
+      "image": "night apartment desk lit by a small warm lamp, laptop with an online course video, notebook with handwritten notes, a cat sleeping nearby, city lights outside window",
+      "overlay": {
+        "kind": "learn",
+        "text": "Bài 3/12 · Triển khai AI agent an toàn"
+      }
+    },
+    {
+      "id": "s09",
+      "clock": "23:00",
+      "narration": "Dân IT bây giờ gõ code ít hơn, nhưng đọc, hỏi, kiểm chứng và giao tiếp nhiều hơn bao giờ hết.",
+      "image": "wide night view of Ho Chi Minh City skyline with a few office windows still lit, long exposure light trails on the street below",
+      "overlay": {
+        "kind": "claim",
+        "text": "Code chỉ là một phần của ngày làm IT"
+      }
+    }
+  ],
+  "voice_samples": [
+    "Hải Đăng",
+    "Thiện Minh",
+    "Quang Sơn",
+    "Mai Anh",
+    "Trúc Ly",
+    "Ngọc Huyền",
+    "Thùy Dung"
+  ],
+  "image_seeds": [
+    11,
+    22
+  ],
+  "badge_label": "Một ngày của Minh"
+}

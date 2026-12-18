@@ -1,0 +1,11 @@
+{
+  "name": "bar-goc-toi",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "..\studio\node_modules\.bin\hyperframes.cmd preview",
+    "check": "..\studio\node_modules\.bin\hyperframes.cmd check",
+    "render": "..\studio\node_modules\.bin\hyperframes.cmd render --low-memory-mode -o renders/bar-goc-toi-v1.mp4",
+    "assets": "..\.venv\Scripts\python.exe ..\tools\kaggle_run.py bar-goc-toi"
+  }
+}

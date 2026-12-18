@@ -1,0 +1,1417 @@
+{
+ "title": "Lạm phát là gì? Vì sao giá cứ tăng",
+ "aspect": "16:9",
+ "badge_label": "Kinh tế · lạm phát",
+ "clock_w": 250,
+ "voice": {
+  "engine": "vieneu",
+  "preset": "Hải Đăng",
+  "ref_audio": null
+ },
+ "voice_samples": [],
+ "style": "econ",
+ "music_prompt": "warm documentary explainer bed, soft plucked guitar and light upright piano, gentle brushed percussion, thoughtful and curious, 88 bpm, vintage feel, no vocals",
+ "tail": 4.0,
+ "no_clock": true,
+ "scenes": [
+  {
+   "id": "s01",
+   "clock": "Hook",
+   "narration": "Giả sử năm ngoái một tô phở giá năm mươi nghìn, năm nay năm mươi hai nghìn rưỡi. Tô phở không đổi. Vậy cái gì đã đổi?",
+   "overlay": {
+    "kind": "econ",
+    "bg": "parchment",
+    "items": [
+     {
+      "t": "text",
+      "text": "NĂM NGOÁI",
+      "x": 1220,
+      "y": 250,
+      "w": 600,
+      "size": 46,
+      "at": "năm ngoái"
+     },
+     {
+      "t": "icon",
+      "kind": "pho",
+      "x": 600,
+      "y": 540,
+      "s": 2.0,
+      "at": "một tô phở"
+     },
+     {
+      "t": "tag",
+      "text": "50.000₫",
+      "x": 1220,
+      "y": 345,
+      "s": 1.3,
+      "at": "năm mươi nghìn"
+     },
+     {
+      "t": "text",
+      "text": "NĂM NAY",
+      "x": 1220,
+      "y": 540,
+      "w": 600,
+      "size": 46,
+      "at": "năm nay"
+     },
+     {
+      "t": "tag",
+      "text": "52.500₫",
+      "x": 1220,
+      "y": 635,
+      "s": 1.3,
+      "at": "năm mươi hai nghìn rưỡi"
+     },
+     {
+      "t": "badge",
+      "text": "CÁI GÌ ĐÃ ĐỔI?",
+      "x": 960,
+      "y": 830,
+      "s": 1.3,
+      "at": "cái gì đã đổi",
+      "color": "#b8432f",
+      "fg": "#f7ecc8"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s02",
+   "clock": "Câu trả lời",
+   "narration": "Thứ đã đổi là sức mua của đồng tiền: cùng một số tiền, bạn mua được ít hàng hơn. Hiện tượng giá cả chung tăng liên tục như vậy gọi là lạm phát.",
+   "overlay": {
+    "kind": "econ",
+    "bg": "parchment",
+    "items": [
+     {
+      "t": "coin",
+      "x": 520,
+      "y": 570,
+      "s": 2.1,
+      "at": "sức mua của đồng tiền",
+      "sym": "₫",
+      "shrink": 0.62,
+      "shrink_at": "ít hàng hơn"
+     },
+     {
+      "t": "icon",
+      "kind": "bread",
+      "x": 1260,
+      "y": 580,
+      "s": 1.6,
+      "at": "ít hàng hơn"
+     },
+     {
+      "t": "big",
+      "text": "LẠM PHÁT",
+      "y": 140,
+      "at": "gọi là lạm phát",
+      "sub": "giá chung tăng liên tục"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "clock": "Định nghĩa",
+   "narration": "Lạm phát không phải một món hàng tăng giá, mà là mặt bằng giá chung tăng kéo dài. Người ta đo nó bằng chỉ số giá tiêu dùng.",
+   "overlay": {
+    "kind": "econ",
+    "bg": "parchment",
+    "items": [
+     {
+      "t": "badge",
+      "text": "KHÔNG PHẢI",
+      "x": 370,
+      "y": 300,
+      "s": 1.0,
+      "at": "không phải",
+      "color": "#b8432f",
+      "fg": "#f7ecc8"
+     },
+     {
+      "t": "icon",
+      "kind": "bread",
+      "x": 370,
+      "y": 560,
+      "s": 1.5,
+      "at": "một món hàng tăng giá"
+     },
+     {
+      "t": "line",
+      "x": 780,
+      "y": 300,
+      "w": 860,
+      "h": 400,
+      "pts": [
+       [
+        0,
+        100
+       ],
+       [
+        1,
+        105
+       ],
+       [
+        2,
+        110.3
+       ],
+       [
+        3,
+        115.8
+       ],
+       [
+        4,
+        121.6
+       ],
+       [
+        5,
+        127.6
+       ]
+      ],
+      "color": "#b8432f",
+      "at": "mặt bằng giá chung",
+      "xl": [
+       "Nay",
+       "",
+       "",
+       "",
+       "",
+       "5 năm"
+      ],
+      "yl": [
+       [
+        100,
+        "100"
+       ],
+       [
+        127.6,
+        "128"
+       ]
+      ],
+      "end": "giá chung ↑",
+      "endy": -30,
+      "endanchor": "end"
+     },
+     {
+      "t": "text",
+      "text": "Chỉ số giá tiêu dùng (CPI)",
+      "x": 1210,
+      "y": 200,
+      "w": 1000,
+      "size": 46,
+      "at": "chỉ số giá tiêu dùng"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s04",
+   "clock": "Cách đo",
+   "narration": "Cách đo khá đơn giản: lấy một giỏ hàng gồm gạo, thịt, xăng, tiền nhà, thuốc men, rồi so giá cả giỏ đó giữa hai thời điểm.",
+   "overlay": {
+    "kind": "econ",
+    "bg": "parchment",
+    "items": [
+     {
+      "t": "basket",
+      "x": 660,
+      "y": 600,
+      "items": [
+       "rice",
+       "meat",
+       "fuel",
+       "house",
+       "pill"
+      ],
+      "s": 1.5,
+      "at": "giỏ hàng",
+      "at_items": [
+       "gạo",
+       "thịt",
+       "xăng",
+       "tiền nhà",
+       "thuốc men"
+      ]
+     },
+     {
+      "t": "text",
+      "text": "SO GIÁ GIỎ HÀNG|GIỮA HAI THỜI ĐIỂM",
+      "x": 1530,
+      "y": 360,
+      "w": 560,
+      "size": 46,
+      "at": "giữa hai thời điểm"
+     },
+     {
+      "t": "scale",
+      "x": 1530,
+      "y": 640,
+      "tilt": 10,
+      "left": "coins",
+      "right": "coins",
+      "nl": 3,
+      "nr": 6,
+      "s": 1.2,
+      "at": "giữa hai thời điểm"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s05",
+   "clock": "Ví dụ",
+   "narration": "Nếu giỏ hàng từ một triệu đồng lên một triệu không trăm năm mươi nghìn, lạm phát là năm phần trăm. Nghe nhỏ, nhưng nó cộng dồn mỗi năm.",
+   "overlay": {
+    "kind": "econ",
+    "bg": "parchment",
+    "items": [
+     {
+      "t": "bars",
+      "x": 420,
+      "y": 290,
+      "w": 700,
+      "h": 400,
+      "data": [
+       [
+        "Năm ngoái",
+        1000000,
+        "#e3a82b",
+        "1.000.000₫"
+       ],
+       [
+        "Năm nay",
+        1050000,
+        "#b8432f",
+        "1.050.000₫"
+       ]
+      ],
+      "title": "Giá cả giỏ hàng",
+      "max": 1100000,
+      "at": "giỏ hàng",
+      "at_bars": [
+       "một triệu đồng",
+       "một triệu không trăm năm mươi nghìn"
+      ]
+     },
+     {
+      "t": "badge",
+      "text": "+5%",
+      "x": 1480,
+      "y": 420,
+      "s": 1.9,
+      "at": "năm phần trăm",
+      "color": "#b8432f",
+      "fg": "#f7ecc8"
+     },
+     {
+      "t": "arrow",
+      "x": 1480,
+      "y": 640,
+      "dir": "up",
+      "s": 1.1,
+      "at": "cộng dồn",
+      "color": "#b8432f"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s06",
+   "clock": "Cộng dồn",
+   "narration": "Nếu giá tăng năm phần trăm mỗi năm, tô phở năm mươi nghìn sau ba năm thành gần năm mươi tám nghìn. Tiền thì vẫn thế, hàng thì đắt dần.",
+   "overlay": {
+    "kind": "econ",
+    "bg": "parchment",
+    "items": [
+     {
+      "t": "icon",
+      "kind": "pho",
+      "x": 360,
+      "y": 520,
+      "s": 1.3,
+      "at": "tô phở năm mươi nghìn"
+     },
+     {
+      "t": "bars",
+      "x": 660,
+      "y": 280,
+      "w": 940,
+      "h": 420,
+      "data": [
+       [
+        "Nay",
+        50000,
+        "#e3a82b",
+        "50.000"
+       ],
+       [
+        "Sau 1 năm",
+        52500,
+        "#e3a82b",
+        "52.500"
+       ],
+       [
+        "Sau 2 năm",
+        55125,
+        "#3f7f7a",
+        "55.125"
+       ],
+       [
+        "Sau 3 năm",
+        57881,
+        "#b8432f",
+        "57.881"
+       ]
+      ],
+      "max": 62000,
+      "at": "sau ba năm"
+     },
+     {
+      "t": "text",
+      "text": "TIỀN VẪN THẾ, HÀNG ĐẮT DẦN",
+      "x": 1130,
+      "y": 845,
+      "w": 1000,
+      "size": 46,
+      "at": "hàng thì đắt dần"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s07",
+   "clock": "Việt Nam",
+   "narration": "Ở Việt Nam, Tổng cục Thống kê công bố: mười tháng đầu năm nay, giá tiêu dùng bình quân tăng bốn phẩy năm bảy phần trăm so với cùng kỳ.",
+   "overlay": {
+    "kind": "econ",
+    "bg": "parchment",
+    "items": [
+     {
+      "t": "text",
+      "text": "TỔNG CỤC THỐNG KÊ · THÁNG 10/2026",
+      "x": 960,
+      "y": 230,
+      "w": 1300,
+      "size": 44,
+      "at": "Tổng cục Thống kê"
+     },
+     {
+      "t": "stack",
+      "x": 300,
+      "y": 620,
+      "n": 6,
+      "s": 1.4,
+      "at": "mười tháng đầu năm"
+     },
+     {
+      "t": "stat",
+      "text": "4,57%",
+      "label": "CPI bình quân 10 tháng đầu năm 2026",
+      "x": 960,
+      "y": 520,
+      "s": 1.4,
+      "at": "bốn phẩy năm bảy phần trăm",
+      "w": 900
+     },
+     {
+      "t": "arrow",
+      "x": 1560,
+      "y": 600,
+      "dir": "up",
+      "s": 1.4,
+      "at": "so với cùng kỳ",
+      "color": "#b8432f"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s08",
+   "clock": "Việt Nam",
+   "narration": "Tháng mười, giá gas tăng hơn mười phần trăm, giá xăng tăng gần bảy phần trăm so với tháng trước, kéo nhóm giao thông tăng hơn hai phần trăm rưỡi.",
+   "overlay": {
+    "kind": "econ",
+    "bg": "parchment",
+    "items": [
+     {
+      "t": "bars",
+      "x": 660,
+      "y": 300,
+      "w": 920,
+      "h": 400,
+      "data": [
+       [
+        "Gas",
+        10.35,
+        "#b8432f",
+        "+10,35%"
+       ],
+       [
+        "Xăng",
+        6.86,
+        "#e3a82b",
+        "+6,86%"
+       ],
+       [
+        "Nhóm|giao thông",
+        2.66,
+        "#3f7f7a",
+        "+2,66%"
+       ]
+      ],
+      "title": "Tháng 10/2026 so với tháng 9",
+      "max": 12,
+      "at": "Tháng mười",
+      "at_bars": [
+       "giá gas tăng hơn mười phần trăm",
+       "giá xăng tăng gần bảy phần trăm",
+       "hơn hai phần trăm rưỡi"
+      ]
+     },
+     {
+      "t": "icon",
+      "kind": "gas",
+      "x": 330,
+      "y": 400,
+      "s": 1.1,
+      "at": "giá gas tăng"
+     },
+     {
+      "t": "icon",
+      "kind": "fuel",
+      "x": 330,
+      "y": 700,
+      "s": 0.95,
+      "at": "giá xăng tăng"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s09",
+   "clock": "Nguyên nhân",
+   "narration": "Nguyên nhân thứ nhất: cầu kéo. Khi ai cũng muốn mua nhiều hơn lượng hàng có sẵn, người bán nâng giá. Giống chợ Tết: người mua đông, hàng thì ít.",
+   "overlay": {
+    "kind": "econ",
+    "bg": "parchment",
+    "items": [
+     {
+      "t": "badge",
+      "text": "1 · CẦU KÉO",
+      "x": 960,
+      "y": 215,
+      "s": 1.3,
+      "at": "cầu kéo"
+     },
+     {
+      "t": "scale",
+      "x": 640,
+      "y": 580,
+      "tilt": 14,
+      "left": "bread",
+      "right": "coins",
+      "nl": 2,
+      "nr": 7,
+      "s": 1.5,
+      "at": "nhiều hơn lượng hàng có sẵn"
+     },
+     {
+      "t": "arrow",
+      "x": 1480,
+      "y": 560,
+      "dir": "up",
+      "s": 1.5,
+      "at": "nâng giá",
+      "color": "#b8432f"
+     },
+     {
+      "t": "text",
+      "text": "NGƯỜI MUA ĐÔNG|HÀNG THÌ ÍT",
+      "x": 1480,
+      "y": 820,
+      "w": 560,
+      "size": 44,
+      "at": "người mua đông"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s10",
+   "clock": "Nguyên nhân",
+   "narration": "Nguyên nhân thứ hai: chi phí đẩy. Xăng, nguyên liệu, tiền lương tăng thì chi phí sản xuất tăng, và nhà sản xuất đẩy nó vào giá bán.",
+   "overlay": {
+    "kind": "econ",
+    "bg": "parchment",
+    "items": [
+     {
+      "t": "badge",
+      "text": "2 · CHI PHÍ ĐẨY",
+      "x": 960,
+      "y": 215,
+      "s": 1.3,
+      "at": "chi phí đẩy"
+     },
+     {
+      "t": "icon",
+      "kind": "fuel",
+      "x": 430,
+      "y": 580,
+      "s": 1.4,
+      "at": "Xăng",
+      "label": "Xăng, nguyên liệu, lương",
+      "ly": 125,
+      "lsize": 34
+     },
+     {
+      "t": "icon",
+      "kind": "truck",
+      "x": 960,
+      "y": 590,
+      "s": 1.4,
+      "at": "chi phí sản xuất",
+      "label": "Chi phí sản xuất tăng",
+      "ly": 118,
+      "lsize": 34
+     },
+     {
+      "t": "tag",
+      "text": "GIÁ BÁN ↑",
+      "x": 1490,
+      "y": 580,
+      "s": 1.5,
+      "at": "đẩy nó vào giá bán"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s11",
+   "clock": "Nguyên nhân",
+   "narration": "Nguyên nhân thứ ba: lượng tiền in ra tăng nhanh hơn lượng hàng hóa làm ra. Tiền nhiều lên, mỗi đồng đổi được ít hàng hơn.",
+   "overlay": {
+    "kind": "econ",
+    "bg": "parchment",
+    "items": [
+     {
+      "t": "badge",
+      "text": "3 · TIỀN NHIỀU HƠN HÀNG",
+      "x": 960,
+      "y": 215,
+      "s": 1.05,
+      "at": "Nguyên nhân thứ ba"
+     },
+     {
+      "t": "icon",
+      "kind": "press",
+      "x": 430,
+      "y": 580,
+      "s": 1.6,
+      "at": "lượng tiền in ra"
+     },
+     {
+      "t": "icon",
+      "kind": "bread",
+      "x": 960,
+      "y": 600,
+      "s": 1.2,
+      "at": "lượng hàng hóa"
+     },
+     {
+      "t": "stack",
+      "x": 1470,
+      "y": 640,
+      "n": 8,
+      "s": 1.3,
+      "at": "Tiền nhiều lên"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s12",
+   "clock": "Siêu lạm phát",
+   "narration": "Khi lạm phát mất kiểm soát, giá tăng hơn năm mươi phần trăm mỗi tháng, người ta gọi là siêu lạm phát. Zimbabwe từng in tờ tiền mệnh giá một trăm nghìn tỷ đô.",
+   "overlay": {
+    "kind": "econ",
+    "bg": "parchment",
+    "items": [
+     {
+      "t": "stat",
+      "text": "> 50%",
+      "label": "giá tăng mỗi tháng",
+      "x": 500,
+      "y": 450,
+      "s": 1.25,
+      "at": "hơn năm mươi phần trăm",
+      "w": 640
+     },
+     {
+      "t": "badge",
+      "text": "SIÊU LẠM PHÁT",
+      "x": 500,
+      "y": 740,
+      "s": 1.2,
+      "at": "siêu lạm phát",
+      "color": "#b8432f",
+      "fg": "#f7ecc8"
+     },
+     {
+      "t": "bill",
+      "x": 1380,
+      "y": 520,
+      "s": 1.55,
+      "text": "100 NGHÌN TỶ",
+      "at": "tờ tiền",
+      "rot": -6,
+      "label": "Zimbabwe: 100.000.000.000.000 đô",
+      "ly": 180,
+      "w": 430,
+      "h": 190
+     }
+    ]
+   }
+  },
+  {
+   "id": "s13",
+   "clock": "Siêu lạm phát",
+   "narration": "Nước Đức năm một nghìn chín trăm hai mươi ba cũng từng như vậy: theo ước tính, có tháng giá cả tăng khoảng hai mươi chín nghìn năm trăm phần trăm.",
+   "overlay": {
+    "kind": "econ",
+    "bg": "parchment",
+    "items": [
+     {
+      "t": "badge",
+      "text": "ĐỨC · NĂM 1923",
+      "x": 960,
+      "y": 215,
+      "s": 1.3,
+      "at": "Nước Đức"
+     },
+     {
+      "t": "icon",
+      "kind": "bread",
+      "x": 400,
+      "y": 590,
+      "s": 1.6,
+      "at": "giá cả"
+     },
+     {
+      "t": "stat",
+      "text": "29.500%",
+      "label": "giá tăng trong 1 tháng (ước tính)",
+      "x": 960,
+      "y": 520,
+      "s": 1.3,
+      "at": "hai mươi chín nghìn năm trăm phần trăm",
+      "w": 1000
+     },
+     {
+      "t": "arrow",
+      "x": 1560,
+      "y": 590,
+      "dir": "up",
+      "s": 1.6,
+      "at": "phần trăm",
+      "color": "#b8432f"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s14",
+   "clock": "Ai thiệt",
+   "narration": "Ai thiệt nhất? Người cất tiền mặt dưới gối, và người có thu nhập cố định, vì cùng một số tiền, họ mua được ngày càng ít.",
+   "overlay": {
+    "kind": "econ",
+    "bg": "parchment",
+    "items": [
+     {
+      "t": "icon",
+      "kind": "piggy",
+      "x": 520,
+      "y": 580,
+      "s": 1.7,
+      "at": "Người cất tiền mặt",
+      "shrink": 0.72,
+      "shrink_at": "mua được ngày càng ít"
+     },
+     {
+      "t": "icon",
+      "kind": "wallet",
+      "x": 1020,
+      "y": 590,
+      "s": 1.5,
+      "at": "thu nhập cố định"
+     },
+     {
+      "t": "arrow",
+      "x": 1540,
+      "y": 570,
+      "dir": "down",
+      "s": 1.5,
+      "at": "ngày càng ít",
+      "color": "#b8432f"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s15",
+   "clock": "Ai thiệt",
+   "narration": "Nếu lương tăng ba phần trăm mà giá tăng năm phần trăm, bạn nghèo đi khoảng hai phần trăm mỗi năm, dù con số trên phiếu lương vẫn tăng.",
+   "overlay": {
+    "kind": "econ",
+    "bg": "parchment",
+    "items": [
+     {
+      "t": "line",
+      "x": 560,
+      "y": 300,
+      "w": 900,
+      "h": 420,
+      "pts": [
+       [
+        0,
+        100
+       ],
+       [
+        1,
+        103
+       ],
+       [
+        2,
+        106.1
+       ],
+       [
+        3,
+        109.3
+       ],
+       [
+        4,
+        112.6
+       ],
+       [
+        5,
+        115.9
+       ]
+      ],
+      "color": "#4f7f36",
+      "at": "lương tăng ba phần trăm",
+      "xl": [
+       "Nay",
+       "",
+       "",
+       "",
+       "",
+       "5 năm"
+      ],
+      "end": "Lương +3%",
+      "endy": 52,
+      "endanchor": "end",
+      "xmin": 0,
+      "xmax": 5,
+      "ymin": 95,
+      "ymax": 130,
+      "dur": 1.2
+     },
+     {
+      "t": "line",
+      "x": 560,
+      "y": 300,
+      "w": 900,
+      "h": 420,
+      "pts": [
+       [
+        0,
+        100
+       ],
+       [
+        1,
+        105
+       ],
+       [
+        2,
+        110.3
+       ],
+       [
+        3,
+        115.8
+       ],
+       [
+        4,
+        121.6
+       ],
+       [
+        5,
+        127.6
+       ]
+      ],
+      "color": "#b8432f",
+      "at": "giá tăng năm phần trăm",
+      "end": "Giá +5%",
+      "endy": -34,
+      "endanchor": "end",
+      "xmin": 0,
+      "xmax": 5,
+      "ymin": 95,
+      "ymax": 130,
+      "dur": 1.2
+     },
+     {
+      "t": "badge",
+      "text": "SỨC MUA GIẢM ~2%/NĂM",
+      "x": 1500,
+      "y": 460,
+      "s": 1.0,
+      "at": "nghèo đi",
+      "color": "#b8432f",
+      "fg": "#f7ecc8"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s16",
+   "clock": "Ai lợi",
+   "narration": "Ngược lại, người đang vay tiền với lãi suất cố định lại được lợi, vì khoản nợ ghi bằng đồng tiền ngày càng mất giá.",
+   "overlay": {
+    "kind": "econ",
+    "bg": "parchment",
+    "items": [
+     {
+      "t": "icon",
+      "kind": "house",
+      "x": 520,
+      "y": 580,
+      "s": 1.7,
+      "at": "vay tiền"
+     },
+     {
+      "t": "tag",
+      "text": "NỢ: 1 TỶ",
+      "x": 1260,
+      "y": 400,
+      "s": 1.4,
+      "at": "khoản nợ"
+     },
+     {
+      "t": "coin",
+      "x": 1260,
+      "y": 650,
+      "s": 1.5,
+      "at": "đồng tiền",
+      "sym": "₫",
+      "shrink": 0.6,
+      "shrink_at": "mất giá"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s17",
+   "clock": "Lãi suất thực",
+   "narration": "Gửi tiết kiệm lãi năm phần trăm mà lạm phát cũng năm phần trăm thì sức mua của bạn đứng yên. Lãi suất thực là lãi suất trừ đi lạm phát.",
+   "overlay": {
+    "kind": "econ",
+    "bg": "parchment",
+    "items": [
+     {
+      "t": "icon",
+      "kind": "piggy",
+      "x": 430,
+      "y": 580,
+      "s": 1.4,
+      "at": "Gửi tiết kiệm"
+     },
+     {
+      "t": "card",
+      "title": "Lãi suất thực",
+      "rows": [
+       [
+        "Lãi suất gửi",
+        "5%"
+       ],
+       [
+        "Lạm phát",
+        "− 5%"
+       ],
+       [
+        "Lãi suất thực",
+        "≈ 0%"
+       ]
+      ],
+      "x": 780,
+      "y": 290,
+      "w": 760,
+      "at": "lãi năm phần trăm",
+      "at_lines": [
+       "lãi năm phần trăm",
+       "lạm phát cũng năm phần trăm",
+       "sức mua của bạn đứng yên"
+      ],
+      "rot": -1.5
+     }
+    ]
+   }
+  },
+  {
+   "id": "s18",
+   "clock": "Tiền mất giá",
+   "narration": "Với lạm phát bốn phần trăm mỗi năm, một trăm nghìn đồng cất trong két, mười năm sau chỉ mua được bằng khoảng sáu mươi bảy nghìn rưỡi hôm nay.",
+   "overlay": {
+    "kind": "econ",
+    "bg": "parchment",
+    "items": [
+     {
+      "t": "badge",
+      "text": "LẠM PHÁT 4%/NĂM",
+      "x": 960,
+      "y": 215,
+      "s": 1.2,
+      "at": "bốn phần trăm",
+      "color": "#b8432f",
+      "fg": "#f7ecc8"
+     },
+     {
+      "t": "bill",
+      "x": 390,
+      "y": 560,
+      "s": 0.95,
+      "text": "100.000",
+      "at": "một trăm nghìn đồng",
+      "rot": -5
+     },
+     {
+      "t": "line",
+      "x": 720,
+      "y": 320,
+      "w": 900,
+      "h": 400,
+      "pts": [
+       [
+        0,
+        100
+       ],
+       [
+        1,
+        96.2
+       ],
+       [
+        2,
+        92.5
+       ],
+       [
+        3,
+        88.9
+       ],
+       [
+        4,
+        85.5
+       ],
+       [
+        5,
+        82.2
+       ],
+       [
+        6,
+        79.0
+       ],
+       [
+        7,
+        76.0
+       ],
+       [
+        8,
+        73.1
+       ],
+       [
+        9,
+        70.3
+       ],
+       [
+        10,
+        67.6
+       ]
+      ],
+      "color": "#b8432f",
+      "at": "mười năm sau",
+      "xl": [
+       "Nay",
+       "",
+       "",
+       "",
+       "",
+       "5",
+       "",
+       "",
+       "",
+       "",
+       "10 năm"
+      ],
+      "yl": [
+       [
+        100,
+        "100"
+       ],
+       [
+        80,
+        "80"
+       ],
+       [
+        60,
+        "60"
+       ]
+      ],
+      "end": "≈ 67,5 nghìn",
+      "endy": 50,
+      "endanchor": "end",
+      "xmin": 0,
+      "xmax": 10,
+      "ymin": 60,
+      "ymax": 100
+     }
+    ]
+   }
+  },
+  {
+   "id": "s19",
+   "clock": "Ngược lại",
+   "narration": "Ngược lại với lạm phát là giảm phát: giá giảm kéo dài. Nghe thì vui, nhưng người ta hoãn mua sắm, doanh nghiệp giảm sản xuất, nên các nước cũng không muốn.",
+   "overlay": {
+    "kind": "econ",
+    "bg": "parchment",
+    "items": [
+     {
+      "t": "badge",
+      "text": "GIẢM PHÁT",
+      "x": 960,
+      "y": 215,
+      "s": 1.3,
+      "at": "giảm phát"
+     },
+     {
+      "t": "arrow",
+      "x": 470,
+      "y": 580,
+      "dir": "down",
+      "s": 1.8,
+      "at": "giá giảm kéo dài",
+      "color": "#4f7f36"
+     },
+     {
+      "t": "icon",
+      "kind": "cart",
+      "x": 960,
+      "y": 590,
+      "s": 1.5,
+      "at": "hoãn mua sắm",
+      "label": "Hoãn mua sắm",
+      "ly": 120,
+      "lsize": 36
+     },
+     {
+      "t": "icon",
+      "kind": "truck",
+      "x": 1450,
+      "y": 590,
+      "s": 1.4,
+      "at": "giảm sản xuất",
+      "label": "Giảm sản xuất",
+      "ly": 120,
+      "lsize": 36
+     }
+    ]
+   }
+  },
+  {
+   "id": "s20",
+   "clock": "Chính sách",
+   "narration": "Ngân hàng trung ương muốn giữ lạm phát thấp và ổn định: nhiều nước nhắm mức hai phần trăm, còn Quốc hội Việt Nam đặt mục tiêu khoảng bốn phẩy năm phần trăm.",
+   "overlay": {
+    "kind": "econ",
+    "bg": "parchment",
+    "items": [
+     {
+      "t": "icon",
+      "kind": "bank",
+      "x": 400,
+      "y": 570,
+      "s": 1.7,
+      "at": "Ngân hàng trung ương"
+     },
+     {
+      "t": "stat",
+      "text": "2%",
+      "label": "mục tiêu của nhiều nước",
+      "x": 1000,
+      "y": 520,
+      "s": 1.2,
+      "at": "hai phần trăm",
+      "color": "#3f7f7a",
+      "w": 520
+     },
+     {
+      "t": "stat",
+      "text": "~4,5%",
+      "label": "mục tiêu của Việt Nam",
+      "x": 1560,
+      "y": 520,
+      "s": 1.2,
+      "at": "bốn phẩy năm phần trăm",
+      "color": "#b8432f",
+      "w": 560
+     }
+    ]
+   }
+  },
+  {
+   "id": "s21",
+   "clock": "Chính sách",
+   "narration": "Công cụ chính là lãi suất. Lạm phát nóng thì tăng lãi suất cho người ta bớt vay và bớt tiêu, lạm phát quá thấp thì giảm lãi suất để kích thích.",
+   "overlay": {
+    "kind": "econ",
+    "bg": "parchment",
+    "items": [
+     {
+      "t": "badge",
+      "text": "LÃI SUẤT",
+      "x": 960,
+      "y": 215,
+      "s": 1.3,
+      "at": "Công cụ chính là lãi suất"
+     },
+     {
+      "t": "text",
+      "text": "LẠM PHÁT NÓNG",
+      "x": 560,
+      "y": 330,
+      "w": 640,
+      "size": 46,
+      "at": "Lạm phát nóng"
+     },
+     {
+      "t": "arrow",
+      "x": 560,
+      "y": 560,
+      "dir": "up",
+      "s": 1.4,
+      "at": "tăng lãi suất",
+      "color": "#b8432f"
+     },
+     {
+      "t": "text",
+      "text": "BỚT VAY, BỚT TIÊU",
+      "x": 560,
+      "y": 800,
+      "w": 640,
+      "size": 44,
+      "at": "bớt vay và bớt tiêu"
+     },
+     {
+      "t": "text",
+      "text": "LẠM PHÁT QUÁ THẤP",
+      "x": 1360,
+      "y": 330,
+      "w": 640,
+      "size": 46,
+      "at": "lạm phát quá thấp"
+     },
+     {
+      "t": "arrow",
+      "x": 1360,
+      "y": 560,
+      "dir": "down",
+      "s": 1.4,
+      "at": "giảm lãi suất",
+      "color": "#4f7f36"
+     },
+     {
+      "t": "text",
+      "text": "KÍCH THÍCH",
+      "x": 1360,
+      "y": 800,
+      "w": 640,
+      "size": 44,
+      "at": "kích thích"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s22",
+   "clock": "Bạn làm gì",
+   "narration": "Vậy bạn làm gì? Đừng chỉ cất tiền mặt: giữ quỹ khẩn cấp ở nơi có lãi, và luôn so lãi suất với mức lạm phát.",
+   "overlay": {
+    "kind": "econ",
+    "bg": "parchment",
+    "items": [
+     {
+      "t": "card",
+      "title": "Việc nên làm",
+      "rows": [
+       [
+        "Quỹ khẩn cấp",
+        "ở nơi có lãi"
+       ],
+       [
+        "Lãi suất",
+        "so với lạm phát"
+       ]
+      ],
+      "x": 700,
+      "y": 300,
+      "w": 860,
+      "at": "Vậy bạn làm gì",
+      "at_lines": [
+       "giữ quỹ khẩn cấp ở nơi có lãi",
+       "so lãi suất với mức lạm phát"
+      ],
+      "rot": -1.5
+     },
+     {
+      "t": "icon",
+      "kind": "piggy",
+      "x": 400,
+      "y": 600,
+      "s": 1.5,
+      "at": "cất tiền mặt"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s23",
+   "clock": "Bạn làm gì",
+   "narration": "Hãy tăng thu nhập nhanh hơn giá cả, và dè chừng lời hứa lãi cao bất thường, vì lãi cao thường đi kèm rủi ro lớn. Đây không phải lời khuyên đầu tư.",
+   "overlay": {
+    "kind": "econ",
+    "bg": "parchment",
+    "items": [
+     {
+      "t": "arrow",
+      "x": 470,
+      "y": 580,
+      "dir": "up",
+      "s": 1.7,
+      "at": "tăng thu nhập",
+      "color": "#4f7f36"
+     },
+     {
+      "t": "badge",
+      "text": "LÃI CAO = RỦI RO CAO",
+      "x": 1280,
+      "y": 400,
+      "s": 1.15,
+      "at": "lãi cao bất thường",
+      "color": "#b8432f",
+      "fg": "#f7ecc8"
+     },
+     {
+      "t": "text",
+      "text": "Không phải lời khuyên đầu tư",
+      "x": 1280,
+      "y": 640,
+      "w": 760,
+      "size": 42,
+      "at": "không phải lời khuyên đầu tư"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s24",
+   "clock": "Tóm lại",
+   "narration": "Tóm lại: lạm phát là giá cả chung tăng kéo dài, làm đồng tiền mất sức mua. Hiểu nó, bạn sẽ biết cách giữ tiền của mình.",
+   "overlay": {
+    "kind": "econ",
+    "bg": "parchment",
+    "items": [
+     {
+      "t": "coin",
+      "x": 450,
+      "y": 580,
+      "s": 1.9,
+      "at": "Tóm lại",
+      "sym": "₫",
+      "shrink": 0.68,
+      "shrink_at": "mất sức mua"
+     },
+     {
+      "t": "card",
+      "title": "Lạm phát",
+      "rows": [
+       [
+        "Là gì",
+        "giá chung tăng kéo dài"
+       ],
+       [
+        "Hậu quả",
+        "tiền mất sức mua"
+       ],
+       [
+        "Bạn cần",
+        "hiểu để chủ động"
+       ]
+      ],
+      "x": 780,
+      "y": 300,
+      "w": 840,
+      "at": "lạm phát là giá cả chung tăng kéo dài",
+      "at_lines": [
+       "lạm phát là giá cả chung tăng kéo dài",
+       "làm đồng tiền mất sức mua",
+       "giữ tiền của mình"
+      ],
+      "rot": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "id": "s25",
+   "clock": "Hết",
+   "narration": "Phở vẫn vậy, chỉ có đồng tiền nhỏ đi.",
+   "overlay": {
+    "kind": "econ",
+    "bg": "parchment",
+    "items": [
+     {
+      "t": "big",
+      "text": "PHỞ VẪN VẬY",
+      "y": 175,
+      "at": "Phở vẫn vậy"
+     },
+     {
+      "t": "icon",
+      "kind": "pho",
+      "x": 560,
+      "y": 700,
+      "s": 1.7,
+      "at": "Phở vẫn vậy"
+     },
+     {
+      "t": "big",
+      "text": "CHỈ ĐỒNG TIỀN NHỎ ĐI",
+      "y": 365,
+      "at": "đồng tiền nhỏ đi"
+     },
+     {
+      "t": "coin",
+      "x": 1360,
+      "y": 710,
+      "s": 1.9,
+      "at": "đồng tiền",
+      "sym": "₫",
+      "shrink": 0.6,
+      "shrink_at": "nhỏ đi"
+     }
+    ],
+    "final": true
+   }
+  }
+ ]
+}

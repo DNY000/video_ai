@@ -1,0 +1,42 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Inter", sans-serif; color: #f4f6fa; background: #0b0f17; }
+    .wrap { position: absolute; inset: 0; }
+    .cam { position: absolute; left: -60px; top: -34px; width: 2040px; height: 1148px; }
+    .cam img { position: absolute; left: 0; top: 0; width: 2040px; height: 1148px; object-fit: cover; }
+    .scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,9,15,0.55) 0%, rgba(6,9,15,0.05) 32%, rgba(6,9,15,0.10) 62%, rgba(6,9,15,0.72) 100%); }
+    .card { position: absolute; background: rgba(12,16,24,0.86); border: 1px solid rgba(255,255,255,0.12); border-radius: 28px; box-shadow: 0 30px 80px rgba(0,0,0,0.45); }
+    .mono { font-family: "JetBrains Mono", monospace; }
+    .muted { color: #9aa4b2; }
+    .chip { display: inline-block; padding: 8px 18px; border-radius: 999px; font-size: 28px; font-weight: 700; }
+
+    #s05-card { left: 1060px; top: 150px; width: 740px; padding: 34px 38px; }
+    #s05-num { font-size: 28px; margin-bottom: 10px; }
+    #s05-title { font-size: 38px; font-weight: 800; line-height: 1.2; margin-bottom: 22px; }
+    .s05-c { display:flex; gap: 18px; align-items:flex-start; margin-top: 18px; padding: 18px 20px; border-radius: 18px; background: rgba(255,255,255,0.05); font-size: 28px; line-height: 1.35; }
+    .s05-av { width: 52px; height: 52px; border-radius: 50%; background: #2dd4bf; color:#04111a; font-weight: 900; display:flex; align-items:center; justify-content:center; flex:none; font-size: 28px; }
+    
+  </style>
+  <div id="root" data-composition-id="s05" data-width="1920" data-height="1080">
+    <div id="s05-wrap" class="clip wrap" data-start="0" data-duration="5.98">
+      <div id="s05-cam" class="cam"><img id="s05-img" src="assets/images/s05_b.png" alt="" /></div>
+      <div id="s05-scrim" class="scrim"></div>
+      <div id="s05-card" class="card">
+        <div id="s05-num" class="mono muted">Pull request #318</div>
+        <div id="s05-title">Tự làm mới phiên đăng nhập khi token hết hạn</div>
+        <span id="s05-status" class="chip" style="background:rgba(245,176,65,0.18);color:#f5b041">Đang chờ review</span>
+        <div id="s05-c1" class="s05-c"><span class="s05-av">H</span><span>Thêm test khi mất mạng nhé?</span></div>
+        <div id="s05-c2" class="s05-c"><span class="s05-av">H</span><span>Đặt tên hàm rõ hơn nhé.</span></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s05-wrap", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "none" }, 0);
+    tl.fromTo("#s05-cam", { scale: 1.0, x: -20, y: 10 }, { scale: 1.07, x: 20, y: -10, duration: 5.98, ease: "none" }, 0);
+    tl.fromTo("#s05-card", { y: 80, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "power3.out" }, 0.55);
+    tl.fromTo("#s05-c1", { x: 60, opacity: 0 }, { x: 0, opacity: 1, duration: 0.35, ease: "power2.out" }, 2.4);
+    tl.fromTo("#s05-c2", { x: 60, opacity: 0 }, { x: 0, opacity: 1, duration: 0.35, ease: "power2.out" }, 2.80);
+    window.__timelines["s05"] = tl;
+  </script>
+</template>

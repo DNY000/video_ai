@@ -1,0 +1,42 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Inter", sans-serif; color: #f4f6fa; background: #0b0f17; }
+    .wrap { position: absolute; inset: 0; }
+    .cam { position: absolute; left: -60px; top: -34px; width: 2040px; height: 1148px; }
+    .cam img { position: absolute; left: 0; top: 0; width: 2040px; height: 1148px; object-fit: cover; }
+    .scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,9,15,0.55) 0%, rgba(6,9,15,0.05) 32%, rgba(6,9,15,0.10) 62%, rgba(6,9,15,0.72) 100%); }
+    .card { position: absolute; background: rgba(12,16,24,0.86); border: 1px solid rgba(255,255,255,0.12); border-radius: 28px; box-shadow: 0 30px 80px rgba(0,0,0,0.45); }
+    .mono { font-family: "JetBrains Mono", monospace; }
+    .muted { color: #9aa4b2; }
+    .chip { display: inline-block; padding: 8px 18px; border-radius: 999px; font-size: 28px; font-weight: 700; }
+
+    #s04-card { left:800px; top:210px; width:1000px; padding:36px 44px }
+    #s04-title { font-size:38px; font-weight:800; margin-bottom:22px; color:#f5b041 }
+    .s04-r { display:flex; align-items:center; gap:22px; padding:14px 0; font-size:30px }
+    .s04-lb { width:230px; flex:none }
+    .s04-tk { flex:1; height:38px; border-radius:10px; background:rgba(255,255,255,0.08); position:relative; overflow:hidden }
+    .s04-f { position:absolute; inset:0; transform-origin:left center; border-radius:10px; background:#2dd4bf }
+    .s04-v { width:150px; flex:none; text-align:right; font-weight:800 }
+
+  </style>
+  <div id="root" data-composition-id="s04" data-width="1920" data-height="1080">
+    <div id="s04-wrap" class="clip wrap" data-start="0" data-duration="8.06">
+      <div id="s04-cam" class="cam"><img id="s04-img" src="assets/images/s04_a.png" alt="" /></div>
+      <div id="s04-scrim" class="scrim"></div><div id="s04-ov" style="position:absolute;inset:0"><div id="s04-card" class="card"><div id="s04-title">Chuẩn bị trước giờ mở cửa (minh hoạ)</div><div class="s04-r"><span class="s04-lb">Chanh</span><div class="s04-tk"><div id="s04-f0" class="s04-f" style="width:100.0%;background:#2dd4bf"></div></div><span id="s04-v0" class="s04-v mono">100%</span></div><div class="s04-r"><span class="s04-lb">Cam</span><div class="s04-tk"><div id="s04-f1" class="s04-f" style="width:100.0%;background:#2dd4bf"></div></div><span id="s04-v1" class="s04-v mono">100%</span></div><div class="s04-r"><span class="s04-lb">Đá</span><div class="s04-tk"><div id="s04-f2" class="s04-f" style="width:70.0%;background:#f5b041"></div></div><span id="s04-v2" class="s04-v mono">70%</span></div></div></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s04-wrap", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "none" }, 0);
+    tl.fromTo("#s04-cam", { scale: 1.08, x: 0, y: -20 }, { scale: 1.02, x: 0, y: 20, duration: 8.06, ease: "none" }, 0);
+    tl.fromTo("#s04-card", {"x": -120, "opacity": 0}, {"x": 0, "opacity": 1, "duration": 0.5, "ease": "power3.out"}, 0.85);
+    tl.fromTo("#s04-f0", {"scaleX": 0}, {"scaleX": 1, "duration": 0.7, "ease": "power2.out"}, 1.52);
+    tl.fromTo("#s04-v0", {"opacity": 0}, {"opacity": 1, "duration": 0.25}, 1.97);
+    tl.fromTo("#s04-f1", {"scaleX": 0}, {"scaleX": 1, "duration": 0.7, "ease": "power2.out"}, 2.38);
+    tl.fromTo("#s04-v1", {"opacity": 0}, {"opacity": 1, "duration": 0.25}, 2.83);
+    tl.fromTo("#s04-f2", {"scaleX": 0}, {"scaleX": 1, "duration": 0.7, "ease": "power2.out"}, 2.86);
+    tl.fromTo("#s04-v2", {"opacity": 0}, {"opacity": 1, "duration": 0.25}, 3.31);
+    tl.fromTo("#s04-ov", {"opacity": 1}, {"opacity": 0, "duration": 0.2, "ease": "power1.in", "immediateRender": false}, 7.36);
+    window.__timelines["s04"] = tl;
+  </script>
+</template>

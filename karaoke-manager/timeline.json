@@ -1,0 +1,181 @@
+{
+  "total": 176.11,
+  "scenes": [
+    {
+      "id": "s01",
+      "clock": "23:00",
+      "voice": "assets/voice/s01.wav",
+      "start": 0.4,
+      "voice_duration": 6.4
+    },
+    {
+      "id": "s02",
+      "clock": "11:30",
+      "voice": "assets/voice/s02.wav",
+      "start": 7.15,
+      "voice_duration": 7.2
+    },
+    {
+      "id": "s03",
+      "clock": "12:30",
+      "voice": "assets/voice/s03.wav",
+      "start": 14.7,
+      "voice_duration": 6.16
+    },
+    {
+      "id": "s04",
+      "clock": "13:00",
+      "voice": "assets/voice/s04.wav",
+      "start": 21.21,
+      "voice_duration": 7.92
+    },
+    {
+      "id": "s05",
+      "clock": "14:00",
+      "voice": "assets/voice/s05.wav",
+      "start": 29.48,
+      "voice_duration": 6.48
+    },
+    {
+      "id": "s06",
+      "clock": "16:00",
+      "voice": "assets/voice/s06.wav",
+      "start": 36.31,
+      "voice_duration": 6.32
+    },
+    {
+      "id": "s07",
+      "clock": "17:30",
+      "voice": "assets/voice/s07.wav",
+      "start": 42.98,
+      "voice_duration": 6.48
+    },
+    {
+      "id": "s08",
+      "clock": "18:30",
+      "voice": "assets/voice/s08.wav",
+      "start": 49.81,
+      "voice_duration": 7.84
+    },
+    {
+      "id": "s09",
+      "clock": "19:00",
+      "voice": "assets/voice/s09.wav",
+      "start": 58.0,
+      "voice_duration": 6.4
+    },
+    {
+      "id": "s10",
+      "clock": "20:00",
+      "voice": "assets/voice/s10.wav",
+      "start": 64.75,
+      "voice_duration": 5.52
+    },
+    {
+      "id": "s11",
+      "clock": "20:30",
+      "voice": "assets/voice/s11.wav",
+      "start": 70.62,
+      "voice_duration": 6.16
+    },
+    {
+      "id": "s12",
+      "clock": "21:00",
+      "voice": "assets/voice/s12.wav",
+      "start": 77.13,
+      "voice_duration": 7.28
+    },
+    {
+      "id": "s13",
+      "clock": "21:45",
+      "voice": "assets/voice/s13.wav",
+      "start": 84.76,
+      "voice_duration": 5.92
+    },
+    {
+      "id": "s14",
+      "clock": "22:00",
+      "voice": "assets/voice/s14.wav",
+      "start": 91.03,
+      "voice_duration": 7.2
+    },
+    {
+      "id": "s15",
+      "clock": "22:30",
+      "voice": "assets/voice/s15.wav",
+      "start": 98.58,
+      "voice_duration": 5.92
+    },
+    {
+      "id": "s16",
+      "clock": "23:15",
+      "voice": "assets/voice/s16.wav",
+      "start": 104.85,
+      "voice_duration": 6.56
+    },
+    {
+      "id": "s17",
+      "clock": "23:45",
+      "voice": "assets/voice/s17.wav",
+      "start": 111.76,
+      "voice_duration": 7.28
+    },
+    {
+      "id": "s18",
+      "clock": "00:00",
+      "voice": "assets/voice/s18.wav",
+      "start": 119.39,
+      "voice_duration": 7.04
+    },
+    {
+      "id": "s19",
+      "clock": "00:45",
+      "voice": "assets/voice/s19.wav",
+      "start": 126.78,
+      "voice_duration": 6.96
+    },
+    {
+      "id": "s20",
+      "clock": "01:15",
+      "voice": "assets/voice/s20.wav",
+      "start": 134.09,
+      "voice_duration": 5.76
+    },
+    {
+      "id": "s21",
+      "clock": "01:45",
+      "voice": "assets/voice/s21.wav",
+      "start": 140.2,
+      "voice_duration": 7.12
+    },
+    {
+      "id": "s22",
+      "clock": "02:15",
+      "voice": "assets/voice/s22.wav",
+      "start": 147.67,
+      "voice_duration": 7.52
+    },
+    {
+      "id": "s23",
+      "clock": "03:00",
+      "voice": "assets/voice/s23.wav",
+      "start": 155.54,
+      "voice_duration": 5.92
+    },
+    {
+      "id": "s24",
+      "clock": "03:10",
+      "voice": "assets/voice/s24.wav",
+      "start": 161.81,
+      "voice_duration": 7.28
+    },
+    {
+      "id": "s25",
+      "clock": "03:20",
+      "voice": "assets/voice/s25.wav",
+      "start": 169.44,
+      "voice_duration": 5.12
+    }
+  ],
+  "image_model": "SG161222/RealVisXL_V4.0"
+}

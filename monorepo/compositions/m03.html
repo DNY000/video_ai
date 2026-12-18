@@ -1,0 +1,41 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Inter", sans-serif; color: #f4f6fa; background: #0b0f17; }
+    .wrap { position: absolute; inset: 0; }
+    .cam { position: absolute; left: -60px; top: -34px; width: 2040px; height: 1148px; }
+    .cam img { position: absolute; left: 0; top: 0; width: 2040px; height: 1148px; object-fit: cover; }
+    .scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,9,15,0.55) 0%, rgba(6,9,15,0.05) 32%, rgba(6,9,15,0.10) 62%, rgba(6,9,15,0.72) 100%); }
+    .card { position: absolute; background: rgba(12,16,24,0.86); border: 1px solid rgba(255,255,255,0.12); border-radius: 28px; box-shadow: 0 30px 80px rgba(0,0,0,0.45); }
+    .mono { font-family: "JetBrains Mono", monospace; }
+    .muted { color: #9aa4b2; }
+    .chip { display: inline-block; padding: 8px 18px; border-radius: 999px; font-size: 28px; font-weight: 700; }
+
+    .m03-mini { position: absolute; width: 560px; padding: 28px 32px; font-size: 36px; font-weight: 800; }
+    #m03-box { left: 560px; top: 200px; width: 800px; padding: 36px 44px; }
+    #m03-root { font-size: 40px; font-weight: 800; margin-bottom: 18px; color: #2dd4bf; }
+    .m03-row { display: flex; justify-content: space-between; align-items: center; font-size: 32px; padding: 14px 0 14px 28px; border-left: 3px solid rgba(255,255,255,0.18); }
+    .m03-tag { font-size: 28px; color: #34d399; }
+    #m03-note { left: 1400px; top: 640px; padding: 18px 28px; font-size: 32px; font-weight: 800; color: #f5b041; }
+    
+  </style>
+  <div id="root" data-composition-id="m03" data-width="1920" data-height="1080">
+    <div id="m03-wrap" class="clip wrap" data-start="0" data-duration="7.58">
+      <div id="m03-cam" class="cam"><img id="m03-img" src="assets/images/m03_b.png" alt="" /></div>
+      <div id="m03-scrim" class="scrim"></div>
+      <div id="m03-mini0" class="card m03-mini mono" style="left:120px;top:230px">web-app</div><div id="m03-mini1" class="card m03-mini mono" style="left:700px;top:370px">mobile-app</div><div id="m03-mini2" class="card m03-mini mono" style="left:1260px;top:510px">payments-api</div>
+      <div id="m03-box" class="card"><div id="m03-root" class="mono">monorepo/</div><div class="m03-row mono"><span>apps/web</span><span class="m03-tag">build ✓ deploy ✓</span></div><div class="m03-row mono"><span>apps/mobile</span><span class="m03-tag">build ✓ deploy ✓</span></div><div class="m03-row mono"><span>services/payments</span><span class="m03-tag">build ✓ deploy ✓</span></div><div class="m03-row mono"><span>packages/shared</span><span class="m03-tag">build ✓ deploy ✓</span></div></div>
+      <div id="m03-note" class="card">Không phải monolith</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#m03-wrap", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "none" }, 0);
+    tl.fromTo("#m03-cam", { scale: 1.0, x: 30, y: 0 }, { scale: 1.1, x: 0, y: -20, duration: 7.58, ease: "none" }, 0);
+    tl.fromTo(".m03-mini", { opacity: 1, x: 0, y: 0, scale: 1 }, { opacity: 0, x: (i) => [560, 160, -340][i], y: (i) => [80, -40, -170][i], scale: 0.6, duration: 0.55, ease: "power3.in", stagger: 0.08 }, 0.93);
+    tl.fromTo("#m03-box", { scale: 0.85, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.45, ease: "back.out(1.6)" }, 1.48);
+    tl.fromTo(".m03-row", { x: -30, opacity: 0 }, { x: 0, opacity: 1, duration: 0.3, ease: "power2.out", stagger: 0.1 }, 1.73);
+    tl.fromTo(".m03-tag", { opacity: 0 }, { opacity: 1, duration: 0.25, stagger: 0.12 }, 5.76);
+    tl.fromTo("#m03-note", { rotation: -6, scale: 1.4, opacity: 0 }, { rotation: -3, scale: 1, opacity: 1, duration: 0.3, ease: "power4.in" }, 3.69);
+    window.__timelines["m03"] = tl;
+  </script>
+</template>

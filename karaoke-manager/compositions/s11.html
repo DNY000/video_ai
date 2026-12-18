@@ -1,0 +1,33 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Inter", sans-serif; color: #f4f6fa; background: #0b0f17; }
+    .wrap { position: absolute; inset: 0; }
+    .cam { position: absolute; left: -60px; top: -34px; width: 2040px; height: 1148px; }
+    .cam img { position: absolute; left: 0; top: 0; width: 2040px; height: 1148px; object-fit: cover; }
+    .scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,9,15,0.55) 0%, rgba(6,9,15,0.05) 32%, rgba(6,9,15,0.10) 62%, rgba(6,9,15,0.72) 100%); }
+    .card { position: absolute; background: rgba(12,16,24,0.86); border: 1px solid rgba(255,255,255,0.12); border-radius: 28px; box-shadow: 0 30px 80px rgba(0,0,0,0.45); }
+    .mono { font-family: "JetBrains Mono", monospace; }
+    .muted { color: #9aa4b2; }
+    .chip { display: inline-block; padding: 8px 18px; border-radius: 999px; font-size: 28px; font-weight: 700; }
+
+    .s11-c { width:780px; padding:34px 40px }
+    .s11-h { font-size:40px; font-weight:800; margin-bottom:14px }
+    .s11-r { font-size:32px; padding:15px 0; border-top:1px solid rgba(255,255,255,0.08) }
+
+  </style>
+  <div id="root" data-composition-id="s11" data-width="1920" data-height="1080">
+    <div id="s11-wrap" class="clip wrap" data-start="0" data-duration="7.26">
+      <div id="s11-cam" class="cam"><img id="s11-img" src="assets/images/s11_a.png" alt="" /></div>
+      <div id="s11-scrim" class="scrim"></div><div id="s11-ov" style="position:absolute;inset:0"><div id="s11-left" class="card s11-c" style="left:120px;top:210px"><div class="s11-h" style="color:#f87171">Phòng nhỏ</div><div class="s11-r">Hai đến sáu người</div><div class="s11-r">Giá mềm hơn</div></div><div id="s11-right" class="card s11-c" style="left:1020px;top:210px"><div class="s11-h" style="color:#34d399">Phòng lớn</div><div class="s11-r">Mười đến hai mươi người</div><div class="s11-r">Dành cho tiệc</div></div></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s11-wrap", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "none" }, 0);
+    tl.fromTo("#s11-cam", { scale: 1.06, x: -30, y: 0 }, { scale: 1.0, x: 30, y: 0, duration: 7.26, ease: "none" }, 0);
+    tl.fromTo("#s11-left", {"x": -90, "opacity": 0}, {"x": 0, "opacity": 1, "duration": 0.45, "ease": "power3.out"}, 1.87);
+    tl.fromTo("#s11-right", {"x": 90, "opacity": 0}, {"x": 0, "opacity": 1, "duration": 0.45, "ease": "power3.out"}, 3.14);
+    tl.fromTo("#s11-ov", {"opacity": 1}, {"opacity": 0, "duration": 0.2, "ease": "power1.in", "immediateRender": false}, 6.56);
+    window.__timelines["s11"] = tl;
+  </script>
+</template>

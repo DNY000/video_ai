@@ -1,0 +1,11 @@
+{
+  "name": "demo-explainer",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "..\\studio\\node_modules\\.bin\\hyperframes.cmd preview",
+    "check": "..\\studio\\node_modules\\.bin\\hyperframes.cmd check",
+    "render": "..\\studio\\node_modules\\.bin\\hyperframes.cmd render --low-memory-mode -o renders/demo-v1.mp4",
+    "tts": "..\\.venv\\Scripts\\python.exe scripts/tts.py"
+  }
+}

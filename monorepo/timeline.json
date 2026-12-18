@@ -1,0 +1,69 @@
+{
+  "total": 60.27,
+  "scenes": [
+    {
+      "id": "m01",
+      "clock": "01",
+      "voice": "assets/voice/m01.wav",
+      "start": 0.4,
+      "voice_duration": 4.8
+    },
+    {
+      "id": "m02",
+      "clock": "02",
+      "voice": "assets/voice/m02.wav",
+      "start": 5.55,
+      "voice_duration": 6.08
+    },
+    {
+      "id": "m03",
+      "clock": "03",
+      "voice": "assets/voice/m03.wav",
+      "start": 11.98,
+      "voice_duration": 6.48
+    },
+    {
+      "id": "m04",
+      "clock": "04",
+      "voice": "assets/voice/m04.wav",
+      "start": 18.81,
+      "voice_duration": 6.08
+    },
+    {
+      "id": "m05",
+      "clock": "05",
+      "voice": "assets/voice/m05.wav",
+      "start": 25.24,
+      "voice_duration": 5.12
+    },
+    {
+      "id": "m06",
+      "clock": "06",
+      "voice": "assets/voice/m06.wav",
+      "start": 30.71,
+      "voice_duration": 8.32
+    },
+    {
+      "id": "m07",
+      "clock": "07",
+      "voice": "assets/voice/m07.wav",
+      "start": 39.38,
+      "voice_duration": 7.44
+    },
+    {
+      "id": "m08",
+      "clock": "08",
+      "voice": "assets/voice/m08.wav",
+      "start": 47.17,
+      "voice_duration": 6.08
+    },
+    {
+      "id": "m09",
+      "clock": "09",
+      "voice": "assets/voice/m09.wav",
+      "start": 53.6,
+      "voice_duration": 5.12
+    }
+  ],
+  "image_model": "SG161222/RealVisXL_V4.0"
+}

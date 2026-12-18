@@ -1,0 +1,1057 @@
+{
+ "title": "AI trending trên GitHub tuần này",
+ "aspect": "16:9",
+ "badge_label": "GitHub · AI tuần này",
+ "clock_w": 270,
+ "voice": {
+  "engine": "vieneu",
+  "preset": "Hải Đăng",
+  "ref_audio": null
+ },
+ "voice_samples": [],
+ "style": "doodle",
+ "music_prompt": "upbeat modern tech explainer bed, light synth plucks and soft electric piano, steady clean beat, bright and curious, 108 bpm, no vocals",
+ "tail": 4.0,
+ "scenes": [
+  {
+   "id": "s01",
+   "clock": "Hook",
+   "narration": "Một dự án trên GitHub vừa thêm gần hai mươi nghìn sao chỉ trong một tuần. Cái nào đáng thử với việc bạn đang làm?",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "night",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "stand",
+      "face": "happy"
+     },
+     {
+      "t": "fx",
+      "text": "GITHUB",
+      "x": 1400,
+      "y": 600,
+      "s": 1.0,
+      "at": "trên GitHub"
+     },
+     {
+      "t": "big",
+      "text": "+19.818 SAO TRONG 1 TUẦN",
+      "y": 140,
+      "at": "gần hai mươi nghìn sao"
+     },
+     {
+      "t": "say",
+      "by": 0,
+      "text": "Cái nào đáng thử nhỉ?",
+      "at": "đáng thử",
+      "think": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "s02",
+   "clock": "Tổng quan",
+   "narration": "Các dự án AI tuần này xoay quanh bốn việc: chạy AI trên máy bạn, điều khiển nhiều trợ lý tự động, giúp chúng nhớ tốt hơn, và để AI dựng giao diện.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "vy",
+      "x": 480,
+      "pose": "point",
+      "face": "happy"
+     },
+     {
+      "t": "list",
+      "title": "Bốn việc",
+      "items": [
+       "Chạy AI trên máy bạn",
+       "Điều khiển nhiều agent",
+       "Giúp agent nhớ tốt hơn",
+       "AI tự dựng giao diện"
+      ],
+      "x": 920,
+      "y": 140,
+      "w": 820,
+      "icon": "check",
+      "at": "xoay quanh bốn việc",
+      "at_lines": [
+       "chạy AI trên máy bạn",
+       "điều khiển nhiều trợ lý tự động",
+       "giúp chúng nhớ tốt hơn",
+       "để AI dựng giao diện"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "clock": "Cách chọn",
+   "narration": "Cách mình chọn: lấy trang Trending tuần của GitHub vào ngày mười ba tháng mười hai, giữ lại dự án về AI, rồi đọc phần giới thiệu từng dự án.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "stand",
+      "face": "blank"
+     },
+     {
+      "t": "paper",
+      "title": "Cách chọn",
+      "lines": [
+       [
+        "Nguồn",
+        "GitHub Trending tuần"
+       ],
+       [
+        "Ngày",
+        "13/12/2026"
+       ],
+       [
+        "Giữ lại",
+        "dự án về AI"
+       ]
+      ],
+      "x": 960,
+      "y": 140,
+      "w": 660,
+      "rot": -3,
+      "at": "Cách mình chọn",
+      "at_lines": [
+       "trang Trending tuần của GitHub",
+       "ngày mười ba tháng mười hai",
+       "giữ lại dự án về AI"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "s04",
+   "clock": "Nhóm 1",
+   "narration": "Nhóm đầu tiên là công cụ chạy mô hình: phần mềm cho một mô hình AI đã huấn luyện xong trả lời bạn ngay trên máy của bạn, không cần thuê máy chủ.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "hung",
+      "x": 480,
+      "pose": "stand",
+      "face": "happy"
+     },
+     {
+      "t": "big",
+      "text": "NHÓM 1: CHẠY AI TRÊN MÁY MÌNH",
+      "y": 140,
+      "at": "Nhóm đầu tiên"
+     },
+     {
+      "t": "fx",
+      "text": "KHÔNG THUÊ MÁY CHỦ",
+      "x": 1300,
+      "y": 700,
+      "s": 0.9,
+      "at": "không cần thuê máy chủ"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s05",
+   "clock": "Strata",
+   "narration": "Strata, hơn sáu mươi hai nghìn sao, tuần này thêm gần mười nghìn. Cài bằng một cú bấm trên Windows, Linux hay Mac, miễn phí, không cần tài khoản.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "friend",
+      "x": 480,
+      "pose": "point",
+      "face": "happy"
+     },
+     {
+      "t": "paper",
+      "title": "Strata",
+      "lines": [
+       [
+        "Sao tổng",
+        "62.162"
+       ],
+       [
+        "Tuần này",
+        "+9.798"
+       ],
+       [
+        "Giá",
+        "miễn phí"
+       ]
+      ],
+      "x": 960,
+      "y": 140,
+      "w": 620,
+      "rot": -3,
+      "at": "hơn sáu mươi hai nghìn sao",
+      "at_lines": [
+       "hơn sáu mươi hai nghìn sao",
+       "tuần này thêm gần mười nghìn",
+       "miễn phí"
+      ]
+     },
+     {
+      "t": "fx",
+      "text": "KHÔNG TÀI KHOẢN",
+      "x": 1500,
+      "y": 860,
+      "s": 0.9,
+      "at": "không cần tài khoản"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s06",
+   "clock": "Strata",
+   "narration": "Hợp khi bạn muốn chat, viết code, xử lý ảnh mà dữ liệu không rời khỏi máy. Ba gói cho card đồ họa mười hai, hai mươi bốn, ba mươi hai ghi-ga-bai.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "friend",
+      "x": 480,
+      "pose": "stand",
+      "face": "happy"
+     },
+     {
+      "t": "say",
+      "by": 0,
+      "text": "Dữ liệu ở lại máy mình!",
+      "at": "không rời khỏi máy"
+     },
+     {
+      "t": "list",
+      "title": "Ba gói mô hình",
+      "items": [
+       "Compact: card 12 GB",
+       "Balanced: card 24 GB",
+       "Ultra: card 32 GB"
+      ],
+      "x": 920,
+      "y": 140,
+      "w": 780,
+      "icon": "dot",
+      "at": "Ba gói cho card đồ họa",
+      "at_lines": [
+       "mười hai",
+       "hai mươi bốn",
+       "ba mươi hai"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "s07",
+   "clock": "Magnitude",
+   "narration": "Magnitude chia mô hình ra cho cả card đồ họa, bộ nhớ và ổ cứng, nên máy Mac hay máy tính thường, thậm chí không có card rời, vẫn chạy được.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "hung",
+      "x": 480,
+      "pose": "point",
+      "face": "happy"
+     },
+     {
+      "t": "list",
+      "title": "Chia mô hình ra",
+      "items": [
+       "Card đồ họa",
+       "Bộ nhớ (RAM)",
+       "Ổ cứng (SSD)"
+      ],
+      "x": 920,
+      "y": 140,
+      "w": 740,
+      "icon": "check",
+      "at": "chia mô hình ra",
+      "at_lines": [
+       "card đồ họa",
+       "bộ nhớ",
+       "ổ cứng"
+      ]
+     },
+     {
+      "t": "fx",
+      "text": "KHÔNG CARD RỜI",
+      "x": 1500,
+      "y": 820,
+      "s": 0.9,
+      "at": "không có card rời"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s08",
+   "clock": "Magnitude",
+   "narration": "Hợp với người có máy vừa phải mà vẫn muốn thử mô hình lớn. Một cú bấm là nối được với các trợ lý lập trình như Codex hay OpenCode.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "hung",
+      "x": 480,
+      "pose": "stand",
+      "face": "happy"
+     },
+     {
+      "t": "paper",
+      "title": "Magnitude",
+      "lines": [
+       [
+        "Sao tổng",
+        "18.754"
+       ],
+       [
+        "Tuần này",
+        "+8.325"
+       ],
+       [
+        "Giấy phép",
+        "Apache-2.0"
+       ]
+      ],
+      "x": 960,
+      "y": 140,
+      "w": 640,
+      "rot": 3,
+      "at": "Hợp với người có máy vừa phải"
+     },
+     {
+      "t": "fx",
+      "text": "1 CÚ BẤM",
+      "x": 1500,
+      "y": 860,
+      "s": 0.8,
+      "at": "Một cú bấm"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s09",
+   "clock": "Nhóm 2",
+   "narration": "Nhóm thứ hai là trợ lý tự động, hay agent: AI không chỉ trả lời mà tự làm nhiều bước như đọc tệp, chạy lệnh, sửa code.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "vy",
+      "x": 480,
+      "pose": "point",
+      "face": "smirk"
+     },
+     {
+      "t": "big",
+      "text": "NHÓM 2: TRỢ LÝ TỰ ĐỘNG (AGENT)",
+      "y": 140,
+      "at": "Nhóm thứ hai"
+     },
+     {
+      "t": "list",
+      "title": "Agent tự làm nhiều bước",
+      "items": [
+       "Đọc tệp",
+       "Chạy lệnh",
+       "Sửa code"
+      ],
+      "x": 900,
+      "y": 380,
+      "w": 780,
+      "icon": "check",
+      "at": "tự làm nhiều bước",
+      "at_lines": [
+       "đọc tệp",
+       "chạy lệnh",
+       "sửa code"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "s10",
+   "clock": "Orca",
+   "narration": "Orca, gần một trăm tám mươi nghìn sao. Nó cho bạn điều khiển cả đội trợ lý lập trình cùng lúc, dùng chính tài khoản Claude Code hay Codex của bạn.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "point",
+      "face": "happy"
+     },
+     {
+      "t": "paper",
+      "title": "Orca",
+      "lines": [
+       [
+        "Sao tổng",
+        "178.952"
+       ],
+       [
+        "Tuần này",
+        "+19.818"
+       ],
+       [
+        "Giấy phép",
+        "MIT"
+       ]
+      ],
+      "x": 960,
+      "y": 140,
+      "w": 620,
+      "rot": -3,
+      "at": "gần một trăm tám mươi nghìn sao"
+     },
+     {
+      "t": "fx",
+      "text": "CẢ ĐỘI TRỢ LÝ",
+      "x": 1500,
+      "y": 860,
+      "s": 0.8,
+      "at": "cả đội trợ lý lập trình"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s11",
+   "clock": "Orca",
+   "narration": "Bạn nhắn trong Slack, Linear hay GitHub: sửa giúp lỗi này. Bot làm xong và trả về bản đề xuất sửa code đã chạy thử, bạn chỉ việc xem.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "vy",
+      "x": 340,
+      "pose": "phone",
+      "face": "happy",
+      "s": 0.9
+     },
+     {
+      "t": "actor",
+      "who": "friend",
+      "x": 1560,
+      "pose": "carry",
+      "face": "happy",
+      "s": 0.9,
+      "flip": true
+     },
+     {
+      "t": "chat",
+      "title": "Slack",
+      "lines": [
+       [
+        "out",
+        "Sửa giúp lỗi này nhé!"
+       ],
+       [
+        "in",
+        "Xong, đây là bản đã chạy thử."
+       ]
+      ],
+      "x": 760,
+      "y": 160,
+      "at": "Bạn nhắn trong Slack",
+      "at_lines": [
+       "sửa giúp lỗi này",
+       "trả về bản đề xuất sửa code đã chạy thử"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "s12",
+   "clock": "Hindsight",
+   "narration": "Hindsight là hệ thống trí nhớ cho trợ lý tự động. Nó không chỉ nhớ lại cuộc trò chuyện, mà để trợ lý học dần theo thời gian.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "friend",
+      "x": 480,
+      "pose": "stand",
+      "face": "blank"
+     },
+     {
+      "t": "paper",
+      "title": "Hindsight",
+      "lines": [
+       [
+        "Sao tổng",
+        "72.353"
+       ],
+       [
+        "Tuần này",
+        "+7.402"
+       ],
+       [
+        "Giá",
+        "MIT, mã nguồn mở"
+       ]
+      ],
+      "x": 960,
+      "y": 140,
+      "w": 660,
+      "rot": 3,
+      "at": "hệ thống trí nhớ"
+     },
+     {
+      "t": "fx",
+      "text": "HỌC DẦN",
+      "x": 1500,
+      "y": 860,
+      "s": 0.85,
+      "at": "học dần theo thời gian"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s13",
+   "clock": "Hindsight",
+   "narration": "Hợp khi bạn làm trợ lý chăm sóc khách hay trợ lý cá nhân cần nhớ sở thích người dùng. Mã nguồn mở, có thư viện cho Python và Node.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "friend",
+      "x": 480,
+      "pose": "point",
+      "face": "happy"
+     },
+     {
+      "t": "list",
+      "title": "Hợp với",
+      "items": [
+       "Trợ lý chăm sóc khách",
+       "Trợ lý cá nhân"
+      ],
+      "x": 920,
+      "y": 140,
+      "w": 760,
+      "icon": "check",
+      "at": "Hợp khi bạn làm",
+      "at_lines": [
+       "trợ lý chăm sóc khách",
+       "trợ lý cá nhân"
+      ]
+     },
+     {
+      "t": "fx",
+      "text": "Python · Node",
+      "x": 1500,
+      "y": 820,
+      "s": 0.8,
+      "at": "Python và Node"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s14",
+   "clock": "Context",
+   "narration": "context-mode là plugin miễn phí, chạy cục bộ, cho các trợ lý lập trình. Nó giữ kết quả lệnh và tệp dài ra ngoài bộ nhớ làm việc của AI.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "hung",
+      "x": 480,
+      "pose": "stand",
+      "face": "blank"
+     },
+     {
+      "t": "list",
+      "title": "context-mode",
+      "items": [
+       "Miễn phí",
+       "Chạy cục bộ",
+       "Giữ kết quả dài ngoài bộ nhớ AI"
+      ],
+      "x": 920,
+      "y": 140,
+      "w": 860,
+      "icon": "check",
+      "at": "plugin miễn phí",
+      "at_lines": [
+       "miễn phí",
+       "chạy cục bộ",
+       "giữ kết quả lệnh và tệp dài"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "s15",
+   "clock": "Context",
+   "narration": "Bộ nhớ làm việc này có hạn, đầy là AI bắt đầu quên. Tác giả đo được tiết kiệm chín mươi chín phần trăm dữ liệu, nên hợp với những phiên làm việc dài.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "hung",
+      "x": 480,
+      "pose": "stand",
+      "face": "tired"
+     },
+     {
+      "t": "prop",
+      "kind": "warning",
+      "x": 1000,
+      "y": 640,
+      "s": 1.3,
+      "at": "đầy là AI bắt đầu quên"
+     },
+     {
+      "t": "paper",
+      "title": "Theo tác giả",
+      "lines": [
+       [
+        "Tiết kiệm",
+        "99%"
+       ],
+       [
+        "Phép đo",
+        "bài đo của tác giả"
+       ]
+      ],
+      "x": 1300,
+      "y": 160,
+      "w": 560,
+      "rot": 3,
+      "at": "chín mươi chín phần trăm dữ liệu"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s16",
+   "clock": "Nhóm 3",
+   "narration": "Nhóm cuối là giao diện. OpenUI là chuẩn mở để AI tự sinh giao diện: mô hình viết bằng một ngôn ngữ gọn riêng, rồi hiện thành giao diện thật.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "vy",
+      "x": 480,
+      "pose": "point",
+      "face": "happy"
+     },
+     {
+      "t": "big",
+      "text": "NHÓM 3: GIAO DIỆN VÀ SƠ ĐỒ",
+      "y": 140,
+      "at": "Nhóm cuối là giao diện"
+     },
+     {
+      "t": "paper",
+      "title": "OpenUI",
+      "lines": [
+       [
+        "Sao tổng",
+        "23.312"
+       ],
+       [
+        "Tuần này",
+        "+5.302"
+       ],
+       [
+        "Giấy phép",
+        "MIT"
+       ]
+      ],
+      "x": 960,
+      "y": 380,
+      "w": 620,
+      "rot": -3,
+      "at": "OpenUI là chuẩn mở"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s17",
+   "clock": "OpenUI",
+   "narration": "Giao diện chạy được trên React, Vue, SwiftUI, thậm chí ngay trong Slack hay Telegram. Tác giả nói gọn hơn JSON tới sáu mươi bảy phần trăm. Hợp làm khung chat có nút bấm.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "vy",
+      "x": 480,
+      "pose": "stand",
+      "face": "happy"
+     },
+     {
+      "t": "list",
+      "title": "Chạy được trên",
+      "items": [
+       "React · Vue · SwiftUI",
+       "Slack · Telegram",
+       "Gọn hơn JSON tới 67%"
+      ],
+      "x": 920,
+      "y": 140,
+      "w": 780,
+      "icon": "check",
+      "at": "Giao diện chạy được trên",
+      "at_lines": [
+       "React, Vue, SwiftUI",
+       "Slack hay Telegram",
+       "gọn hơn JSON tới sáu mươi bảy phần trăm"
+      ]
+     },
+     {
+      "t": "fx",
+      "text": "CHAT CÓ NÚT",
+      "x": 1500,
+      "y": 860,
+      "s": 0.9,
+      "at": "khung chat có nút bấm"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s18",
+   "clock": "DESIGN.md",
+   "narration": "Awesome DESIGN.md là bộ sưu tập hơn một trăm ba mươi tệp mô tả phong cách thiết kế của các thương hiệu nổi tiếng. Mỗi tệp chỉ là văn bản thường.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "girl",
+      "x": 480,
+      "pose": "point",
+      "face": "happy"
+     },
+     {
+      "t": "paper",
+      "title": "Awesome DESIGN.md",
+      "lines": [
+       [
+        "Sao tổng",
+        "139.954"
+       ],
+       [
+        "Tuần này",
+        "+5.515"
+       ],
+       [
+        "Số tệp",
+        "134"
+       ]
+      ],
+      "x": 960,
+      "y": 140,
+      "w": 640,
+      "rot": 3,
+      "at": "bộ sưu tập hơn một trăm ba mươi tệp"
+     },
+     {
+      "t": "fx",
+      "text": "CHỈ LÀ VĂN BẢN",
+      "x": 1500,
+      "y": 860,
+      "s": 0.9,
+      "at": "văn bản thường"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s19",
+   "clock": "DESIGN.md",
+   "narration": "Bạn bỏ một tệp vào dự án rồi bảo trợ lý: làm cho tôi trang giống thế này. Giao diện ra đồng nhất, hợp với người làm web không rành thiết kế.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "girl",
+      "x": 480,
+      "pose": "stand",
+      "face": "happy"
+     },
+     {
+      "t": "chat",
+      "title": "Bảo trợ lý",
+      "lines": [
+       [
+        "out",
+        "Làm trang giống thế này!"
+       ],
+       [
+        "in",
+        "Xong, đúng phong cách rồi."
+       ]
+      ],
+      "x": 900,
+      "y": 150,
+      "at": "Bạn bỏ một tệp vào dự án",
+      "at_lines": [
+       "làm cho tôi trang giống thế này",
+       "Giao diện ra đồng nhất"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "s20",
+   "clock": "Archify",
+   "narration": "Archify biến ý tưởng, kế hoạch hay cả mã nguồn thành sơ đồ tương tác, với mười kiểu sơ đồ. Hợp khi bạn cần giải thích hệ thống cho người khác.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "hung",
+      "x": 480,
+      "pose": "point",
+      "face": "happy"
+     },
+     {
+      "t": "list",
+      "title": "Archify",
+      "items": [
+       "Ý tưởng → sơ đồ",
+       "Kế hoạch → sơ đồ",
+       "Mã nguồn → sơ đồ"
+      ],
+      "x": 920,
+      "y": 140,
+      "w": 780,
+      "icon": "check",
+      "at": "Archify biến",
+      "at_lines": [
+       "ý tưởng",
+       "kế hoạch",
+       "mã nguồn"
+      ]
+     },
+     {
+      "t": "fx",
+      "text": "10 KIỂU SƠ ĐỒ",
+      "x": 1500,
+      "y": 860,
+      "s": 0.8,
+      "at": "mười kiểu sơ đồ"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s21",
+   "clock": "Tóm lại",
+   "narration": "Tóm lại: muốn chạy AI trên máy mình thì xem Strata hoặc Magnitude. Muốn giao việc cho nhiều trợ lý thì Orca. Trợ lý hay quên thì Hindsight và context-mode.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "plain",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 340,
+      "pose": "wave",
+      "face": "happy",
+      "s": 0.9
+     },
+     {
+      "t": "list",
+      "title": "Chọn theo việc",
+      "items": [
+       "Chạy AI trên máy: Strata, Magnitude",
+       "Giao việc cho nhiều trợ lý: Orca",
+       "Trợ lý hay quên: Hindsight, context-mode"
+      ],
+      "x": 700,
+      "y": 140,
+      "w": 1050,
+      "icon": "check",
+      "at": "Tóm lại",
+      "at_lines": [
+       "chạy AI trên máy mình thì xem Strata hoặc Magnitude",
+       "giao việc cho nhiều trợ lý thì Orca",
+       "Trợ lý hay quên thì Hindsight và context-mode"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "s22",
+   "clock": "Tóm lại",
+   "narration": "Làm giao diện thì OpenUI và DESIGN.md, vẽ sơ đồ thì Archify. Nhưng nhớ: sao trên GitHub chỉ cho biết dự án được quan tâm, không đảm bảo an toàn.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "plain",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 340,
+      "pose": "shrug",
+      "face": "worried",
+      "s": 0.9
+     },
+     {
+      "t": "list",
+      "title": "Giao diện và sơ đồ",
+      "items": [
+       "Giao diện: OpenUI, DESIGN.md",
+       "Sơ đồ: Archify"
+      ],
+      "x": 700,
+      "y": 140,
+      "w": 900,
+      "icon": "check",
+      "at": "Làm giao diện",
+      "at_lines": [
+       "Làm giao diện thì OpenUI và DESIGN.md",
+       "vẽ sơ đồ thì Archify"
+      ]
+     },
+     {
+      "t": "fx",
+      "text": "SAO ≠ AN TOÀN",
+      "x": 1500,
+      "y": 860,
+      "s": 0.85,
+      "at": "không đảm bảo an toàn",
+      "color": "#fca5a5"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s23",
+   "clock": "Lưu ý",
+   "narration": "Trước khi dùng, hãy đọc giấy phép và thử trong môi trường riêng, đừng đưa khóa bí mật hay dữ liệu thật vào ngay. Ví dụ context-mode dùng giấy phép Elastic.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "hung",
+      "x": 480,
+      "pose": "point",
+      "face": "worried"
+     },
+     {
+      "t": "list",
+      "title": "Trước khi dùng",
+      "items": [
+       "Đọc giấy phép (context-mode dùng Elastic)",
+       "Thử trong môi trường riêng",
+       "Không đưa khóa bí mật, dữ liệu thật"
+      ],
+      "x": 920,
+      "y": 140,
+      "w": 880,
+      "icon": "x",
+      "at": "Trước khi dùng",
+      "at_lines": [
+       "đọc giấy phép",
+       "thử trong môi trường riêng",
+       "đừng đưa khóa bí mật hay dữ liệu thật vào ngay"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "s24",
+   "clock": "Hết",
+   "narration": "Chọn đúng công cụ, đừng chạy theo số sao.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "night",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 960,
+      "pose": "wave",
+      "face": "happy",
+      "s": 1.2
+     },
+     {
+      "t": "big",
+      "text": "CHỌN ĐÚNG CÔNG CỤ",
+      "y": 140,
+      "at": "Chọn đúng công cụ"
+     },
+     {
+      "t": "big",
+      "text": "ĐỪNG CHẠY THEO SỐ SAO",
+      "y": 310,
+      "at": "đừng chạy theo số sao",
+      "bg": "#7dd3fc"
+     }
+    ],
+    "final": true
+   }
+  }
+ ]
+}

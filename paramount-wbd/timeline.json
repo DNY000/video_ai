@@ -1,0 +1,300 @@
+{
+  "total": 322.94,
+  "scenes": [
+    {
+      "id": "s01",
+      "clock": "Mở đầu",
+      "voice": "assets/voice/s01.wav",
+      "start": 0.4,
+      "voice_duration": 6.88
+    },
+    {
+      "id": "s02",
+      "clock": "Hai bên",
+      "voice": "assets/voice/s02.wav",
+      "start": 7.63,
+      "voice_duration": 9.68
+    },
+    {
+      "id": "s03",
+      "clock": "Bối cảnh",
+      "voice": "assets/voice/s03.wav",
+      "start": 17.66,
+      "voice_duration": 6.8
+    },
+    {
+      "id": "s04",
+      "clock": "Tách đôi",
+      "voice": "assets/voice/s04.wav",
+      "start": 24.81,
+      "voice_duration": 6.72
+    },
+    {
+      "id": "s05",
+      "clock": "Chào giá",
+      "voice": "assets/voice/s05.wav",
+      "start": 31.88,
+      "voice_duration": 7.44
+    },
+    {
+      "id": "s06",
+      "clock": "Đấu giá",
+      "voice": "assets/voice/s06.wav",
+      "start": 39.67,
+      "voice_duration": 8.0
+    },
+    {
+      "id": "s07",
+      "clock": "Netflix thắng",
+      "voice": "assets/voice/s07.wav",
+      "start": 48.02,
+      "voice_duration": 6.72
+    },
+    {
+      "id": "s08",
+      "clock": "Thù địch",
+      "voice": "assets/voice/s08.wav",
+      "start": 55.09,
+      "voice_duration": 7.52
+    },
+    {
+      "id": "s09",
+      "clock": "Phản ứng",
+      "voice": "assets/voice/s09.wav",
+      "start": 62.96,
+      "voice_duration": 7.76
+    },
+    {
+      "id": "s10",
+      "clock": "Đầu năm",
+      "voice": "assets/voice/s10.wav",
+      "start": 71.07,
+      "voice_duration": 7.36
+    },
+    {
+      "id": "s11",
+      "clock": "Độc quyền",
+      "voice": "assets/voice/s11.wav",
+      "start": 78.78,
+      "voice_duration": 8.56
+    },
+    {
+      "id": "s12",
+      "clock": "Nâng cược",
+      "voice": "assets/voice/s12.wav",
+      "start": 87.69,
+      "voice_duration": 7.28
+    },
+    {
+      "id": "s13",
+      "clock": "Cổ đông",
+      "voice": "assets/voice/s13.wav",
+      "start": 95.32,
+      "voice_duration": 7.12
+    },
+    {
+      "id": "s14",
+      "clock": "Giờ G",
+      "voice": "assets/voice/s14.wav",
+      "start": 102.79,
+      "voice_duration": 8.08
+    },
+    {
+      "id": "s15",
+      "clock": "Netflix rút",
+      "voice": "assets/voice/s15.wav",
+      "start": 111.22,
+      "voice_duration": 8.24
+    },
+    {
+      "id": "s16",
+      "clock": "Công bố",
+      "voice": "assets/voice/s16.wav",
+      "start": 119.81,
+      "voice_duration": 7.76
+    },
+    {
+      "id": "s17",
+      "clock": "Đường đi của giá",
+      "voice": "assets/voice/s17.wav",
+      "start": 127.92,
+      "voice_duration": 7.6
+    },
+    {
+      "id": "s18",
+      "clock": "Phí chia tay",
+      "voice": "assets/voice/s18.wav",
+      "start": 135.87,
+      "voice_duration": 5.52
+    },
+    {
+      "id": "s19",
+      "clock": "Tiền đâu",
+      "voice": "assets/voice/s19.wav",
+      "start": 141.74,
+      "voice_duration": 5.76
+    },
+    {
+      "id": "s20",
+      "clock": "Vốn vùng Vịnh",
+      "voice": "assets/voice/s20.wav",
+      "start": 147.85,
+      "voice_duration": 5.04
+    },
+    {
+      "id": "s21",
+      "clock": "Lời hứa",
+      "voice": "assets/voice/s21.wav",
+      "start": 153.24,
+      "voice_duration": 7.04
+    },
+    {
+      "id": "s22",
+      "clock": "Phản đối",
+      "voice": "assets/voice/s22.wav",
+      "start": 160.63,
+      "voice_duration": 7.76
+    },
+    {
+      "id": "s23",
+      "clock": "Cổ đông duyệt",
+      "voice": "assets/voice/s23.wav",
+      "start": 168.74,
+      "voice_duration": 7.68
+    },
+    {
+      "id": "s24",
+      "clock": "Xin phép",
+      "voice": "assets/voice/s24.wav",
+      "start": 176.77,
+      "voice_duration": 7.52
+    },
+    {
+      "id": "s25",
+      "clock": "Châu Âu · Anh",
+      "voice": "assets/voice/s25.wav",
+      "start": 184.64,
+      "voice_duration": 8.48
+    },
+    {
+      "id": "s26",
+      "clock": "Các bang kiện",
+      "voice": "assets/voice/s26.wav",
+      "start": 193.47,
+      "voice_duration": 6.24
+    },
+    {
+      "id": "s27",
+      "clock": "Lập luận",
+      "voice": "assets/voice/s27.wav",
+      "start": 200.06,
+      "voice_duration": 5.84
+    },
+    {
+      "id": "s28",
+      "clock": "Lệnh cấm",
+      "voice": "assets/voice/s28.wav",
+      "start": 206.25,
+      "voice_duration": 6.56
+    },
+    {
+      "id": "s29",
+      "clock": "Chờ phiên xử",
+      "voice": "assets/voice/s29.wav",
+      "start": 213.16,
+      "voice_duration": 7.04
+    },
+    {
+      "id": "s30",
+      "clock": "Ngoài tòa",
+      "voice": "assets/voice/s30.wav",
+      "start": 220.55,
+      "voice_duration": 9.84
+    },
+    {
+      "id": "s31",
+      "clock": "Truyền thông",
+      "voice": "assets/voice/s31.wav",
+      "start": 230.74,
+      "voice_duration": 6.72
+    },
+    {
+      "id": "s32",
+      "clock": "Dàn xếp",
+      "voice": "assets/voice/s32.wav",
+      "start": 237.81,
+      "voice_duration": 8.08
+    },
+    {
+      "id": "s33",
+      "clock": "Thỏa thuận 1",
+      "voice": "assets/voice/s33.wav",
+      "start": 246.24,
+      "voice_duration": 7.44
+    },
+    {
+      "id": "s34",
+      "clock": "Thỏa thuận 2",
+      "voice": "assets/voice/s34.wav",
+      "start": 254.03,
+      "voice_duration": 7.44
+    },
+    {
+      "id": "s35",
+      "clock": "Phê chuẩn",
+      "voice": "assets/voice/s35.wav",
+      "start": 261.82,
+      "voice_duration": 7.12
+    },
+    {
+      "id": "s36",
+      "clock": "Công ty mới",
+      "voice": "assets/voice/s36.wav",
+      "start": 269.29,
+      "voice_duration": 9.84
+    },
+    {
+      "id": "s37",
+      "clock": "Tóm tắt",
+      "voice": "assets/voice/s37.wav",
+      "start": 279.48,
+      "voice_duration": 6.16
+    },
+    {
+      "id": "s38",
+      "clock": "Bài học 1",
+      "voice": "assets/voice/s38.wav",
+      "start": 285.99,
+      "voice_duration": 8.48
+    },
+    {
+      "id": "s39",
+      "clock": "Bài học 2",
+      "voice": "assets/voice/s39.wav",
+      "start": 294.82,
+      "voice_duration": 7.36
+    },
+    {
+      "id": "s40",
+      "clock": "Bài học 3",
+      "voice": "assets/voice/s40.wav",
+      "start": 302.53,
+      "voice_duration": 7.84
+    },
+    {
+      "id": "s41",
+      "clock": "Còn bỏ ngỏ",
+      "voice": "assets/voice/s41.wav",
+      "start": 310.72,
+      "voice_duration": 7.6
+    },
+    {
+      "id": "s42",
+      "clock": "Kết",
+      "voice": "assets/voice/s42.wav",
+      "start": 318.67,
+      "voice_duration": 2.72
+    }
+  ],
+  "image_model": null
+}

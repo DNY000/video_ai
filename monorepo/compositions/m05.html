@@ -1,0 +1,38 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Inter", sans-serif; color: #f4f6fa; background: #0b0f17; }
+    .wrap { position: absolute; inset: 0; }
+    .cam { position: absolute; left: -60px; top: -34px; width: 2040px; height: 1148px; }
+    .cam img { position: absolute; left: 0; top: 0; width: 2040px; height: 1148px; object-fit: cover; }
+    .scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,9,15,0.55) 0%, rgba(6,9,15,0.05) 32%, rgba(6,9,15,0.10) 62%, rgba(6,9,15,0.72) 100%); }
+    .card { position: absolute; background: rgba(12,16,24,0.86); border: 1px solid rgba(255,255,255,0.12); border-radius: 28px; box-shadow: 0 30px 80px rgba(0,0,0,0.45); }
+    .mono { font-family: "JetBrains Mono", monospace; }
+    .muted { color: #9aa4b2; }
+    .chip { display: inline-block; padding: 8px 18px; border-radius: 999px; font-size: 28px; font-weight: 700; }
+
+    #m05-card { left: 360px; top: 230px; width: 1200px; padding: 36px 44px; }
+    #m05-head { display: flex; justify-content: space-between; font-size: 32px; font-weight: 700; margin-bottom: 26px; }
+    #m05-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 14px; }
+    .m05-t { height: 64px; border-radius: 12px; background: rgba(255,255,255,0.08); position: relative; overflow: hidden; }
+    .m05-f { position: absolute; inset: 0; background: rgba(245,176,65,0.75); transform-origin: left center; }
+    
+  </style>
+  <div id="root" data-composition-id="m05" data-width="1920" data-height="1080">
+    <div id="m05-wrap" class="clip wrap" data-start="0" data-duration="6.22">
+      <div id="m05-cam" class="cam"><img id="m05-img" src="assets/images/m05_b.png" alt="" /></div>
+      <div id="m05-scrim" class="scrim"></div>
+      <div id="m05-card" class="card">
+        <div id="m05-head"><span>CI · chạy lại toàn bộ</span><span class="muted">24 tác vụ</span></div>
+        <div id="m05-grid"><div class="m05-t"><div class="m05-f"></div></div><div class="m05-t"><div class="m05-f"></div></div><div class="m05-t"><div class="m05-f"></div></div><div class="m05-t"><div class="m05-f"></div></div><div class="m05-t"><div class="m05-f"></div></div><div class="m05-t"><div class="m05-f"></div></div><div class="m05-t"><div class="m05-f"></div></div><div class="m05-t"><div class="m05-f"></div></div><div class="m05-t"><div class="m05-f"></div></div><div class="m05-t"><div class="m05-f"></div></div><div class="m05-t"><div class="m05-f"></div></div><div class="m05-t"><div class="m05-f"></div></div><div class="m05-t"><div class="m05-f"></div></div><div class="m05-t"><div class="m05-f"></div></div><div class="m05-t"><div class="m05-f"></div></div><div class="m05-t"><div class="m05-f"></div></div><div class="m05-t"><div class="m05-f"></div></div><div class="m05-t"><div class="m05-f"></div></div><div class="m05-t"><div class="m05-f"></div></div><div class="m05-t"><div class="m05-f"></div></div><div class="m05-t"><div class="m05-f"></div></div><div class="m05-t"><div class="m05-f"></div></div><div class="m05-t"><div class="m05-f"></div></div><div class="m05-t"><div class="m05-f"></div></div></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#m05-wrap", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "none" }, 0);
+    tl.fromTo("#m05-cam", { scale: 1.0, x: -20, y: 10 }, { scale: 1.07, x: 20, y: -10, duration: 6.22, ease: "none" }, 0);
+    tl.fromTo("#m05-card", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "power3.out" }, 0.55);
+    tl.fromTo(".m05-f", { scaleX: 0 }, { scaleX: 1, duration: 0.9, ease: "none", stagger: 0.151 }, 1.05);
+    window.__timelines["m05"] = tl;
+  </script>
+</template>

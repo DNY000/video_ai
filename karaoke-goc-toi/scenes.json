@@ -1,0 +1,1124 @@
+{
+ "title": "Góc khuất phòng hát: ba tháng của Nam",
+ "aspect": "16:9",
+ "badge_label": "Góc tối · quán hát",
+ "clock_w": 270,
+ "voice": {
+  "engine": "vieneu",
+  "preset": "Hải Đăng",
+  "ref_audio": null
+ },
+ "voice_samples": [],
+ "style": "doodle",
+ "music_prompt": "quirky playful ukulele and pizzicato with a mischievous dark twist, light percussion, 110 bpm, cartoon suspense, no vocals",
+ "tail": 4.0,
+ "scenes": [
+  {
+   "id": "s01",
+   "clock": "01:00",
+   "narration": "Một giờ sáng, phòng hạng sang gọi thêm mười thùng bia. Mà cả phòng, chỉ có ba người. Chuyện gì đang xảy ra vậy?",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "karaoke",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "carry",
+      "face": "shock",
+      "hold": "tray"
+     },
+     {
+      "t": "actor",
+      "who": "customer",
+      "x": 1440,
+      "pose": "wave",
+      "face": "drunk",
+      "flip": true
+     },
+     {
+      "t": "say",
+      "by": 1,
+      "text": "Mười thùng! Nhanh lên em!",
+      "at": "gọi thêm mười thùng"
+     },
+     {
+      "t": "fx",
+      "text": "3 NGƯỜI?!",
+      "x": 960,
+      "y": 280,
+      "s": 0.9,
+      "at": "chỉ có ba người"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s02",
+   "clock": "Ngày 1",
+   "narration": "Nam hai mươi mốt tuổi, sinh viên năm hai, đi làm phục vụ phòng hát. Lương cứng bảy triệu, cộng thêm tip, nghe cũng ra dáng người lớn.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "karaoke",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "stand",
+      "face": "happy"
+     },
+     {
+      "t": "prop",
+      "kind": "money",
+      "x": 1300,
+      "y": 650,
+      "s": 1.3,
+      "text": "7tr+tip",
+      "at": "Lương cứng bảy triệu"
+     },
+     {
+      "t": "say",
+      "by": 0,
+      "text": "Người lớn rồi nhé!",
+      "at": "ra dáng người lớn"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "clock": "Ngày 1",
+   "narration": "Ngày đầu, quản lý dạy ba bài học nghề. Bài một: ghi bill cho thật dày. Khách say thì ghi thêm hai chục khăn lạnh, ai mà kiểm.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "stand",
+      "face": "blank"
+     },
+     {
+      "t": "say",
+      "by": 0,
+      "text": "Hai chục khăn lạnh á?",
+      "at": "Bài một"
+     },
+     {
+      "t": "paper",
+      "title": "Bill phòng chín",
+      "lines": [
+       [
+        "Bia",
+        "10 thùng"
+       ],
+       [
+        "Khăn lạnh",
+        "20 cái"
+       ],
+       [
+        "Khách thật",
+        "3 người"
+       ]
+      ],
+      "x": 1000,
+      "y": 150,
+      "w": 600,
+      "rot": -3,
+      "at": "ghi bill cho thật dày"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s04",
+   "clock": "Ngày 3",
+   "narration": "Bài hai: đẩy rượu. Khách gọi một chai thì khuyên thêm ba chai, vì mỗi chai bán được, nhân viên ăn hoa hồng mười phần trăm.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "karaoke",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "point",
+      "face": "smirk"
+     },
+     {
+      "t": "say",
+      "by": 0,
+      "text": "Anh lấy thêm chai nữa nhé?",
+      "at": "khuyên thêm ba chai"
+     },
+     {
+      "t": "prop",
+      "kind": "bottle",
+      "x": 1300,
+      "y": 640,
+      "s": 1.5,
+      "at": "mỗi chai bán được"
+     },
+     {
+      "t": "fx",
+      "text": "+10%",
+      "x": 1400,
+      "y": 300,
+      "s": 0.8,
+      "at": "hoa hồng",
+      "color": "#86efac"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s05",
+   "clock": "Ngày 5",
+   "narration": "Bài ba, quan trọng nhất: phòng nào có chuyện gì, nhân viên cũng không thấy gì. Có phòng khách gói thứ gì đó trong khăn giấy, Nam chỉ biết bưng nước vào.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "corridor",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "shrug",
+      "face": "blank"
+     },
+     {
+      "t": "say",
+      "by": 0,
+      "text": "Mình không thấy gì cả...",
+      "at": "không thấy gì",
+      "think": true
+     },
+     {
+      "t": "prop",
+      "kind": "warning",
+      "x": 1300,
+      "y": 560,
+      "s": 1.4,
+      "at": "gói thứ gì đó"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s06",
+   "clock": "Ngày 6",
+   "narration": "Bữa ăn ca là một tô mì và một lời xin lỗi vì hết trứng. Nam ăn nhanh hơn cả lúc chạy khay, vì mười phút sau là hết giờ nghỉ.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "stand",
+      "face": "tired"
+     },
+     {
+      "t": "say",
+      "by": 0,
+      "text": "Hết trứng... lần nữa",
+      "at": "hết trứng"
+     },
+     {
+      "t": "prop",
+      "kind": "clock",
+      "x": 1300,
+      "y": 600,
+      "s": 1.5,
+      "at": "mười phút sau"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s07",
+   "clock": "Ngày 7",
+   "narration": "Đêm thứ bảy, ba mươi phòng cùng sáng đèn. Nam chạy như con thoi, bưng chục khay, nghe mười bài hát cùng lúc.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "corridor",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 960,
+      "pose": "run",
+      "face": "tired"
+     },
+     {
+      "t": "fx",
+      "text": "30 PHÒNG!",
+      "x": 1480,
+      "y": 300,
+      "s": 0.9,
+      "at": "ba mươi phòng"
+     },
+     {
+      "t": "say",
+      "by": 0,
+      "text": "Mười bài hát một lúc...",
+      "at": "nghe mười bài",
+      "think": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "s08",
+   "clock": "Ngày 9",
+   "narration": "Khách bàn lớn say rồi, ôm vai Nam bắt hát chung. Nam cười gượng, vì khách hát hay hay dở thì khách luôn đúng.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "karaoke",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "stand",
+      "face": "worried"
+     },
+     {
+      "t": "actor",
+      "who": "customer",
+      "x": 1440,
+      "pose": "wave",
+      "face": "drunk",
+      "flip": true
+     },
+     {
+      "t": "prop",
+      "kind": "mic",
+      "x": 960,
+      "y": 600,
+      "s": 1.5,
+      "at": "ôm vai"
+     },
+     {
+      "t": "say",
+      "by": 1,
+      "text": "Hát với anh đi em!",
+      "at": "bắt hát chung"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s09",
+   "clock": "Ngày 10",
+   "narration": "Khách làm vỡ ly thì khách cười xin lỗi. Nam làm vỡ ly thì Nam trả tiền, ba chục nghìn một cái, kèm một bài giảng về tinh thần trách nhiệm.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "karaoke",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "hands_up",
+      "face": "shock",
+      "then": {
+       "face": "sad",
+       "pose": "slump",
+       "at": "Nam trả tiền"
+      }
+     },
+     {
+      "t": "actor",
+      "who": "customer",
+      "x": 1440,
+      "pose": "wave",
+      "face": "grin",
+      "flip": true
+     },
+     {
+      "t": "fx",
+      "text": "XOẢNG!",
+      "x": 960,
+      "y": 300,
+      "s": 0.9,
+      "at": "vỡ ly"
+     },
+     {
+      "t": "say",
+      "by": 1,
+      "text": "Hihi, xin lỗi nha!",
+      "at": "cười xin lỗi"
+     },
+     {
+      "t": "say",
+      "by": 0,
+      "text": "Em xin lỗi ạ...",
+      "at": "Nam trả tiền"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s10",
+   "clock": "Ngày 12",
+   "narration": "Có khách bảo: uống với anh một ly, anh boa một trăm. Nam uống một ly, rồi hai, rồi ba, cho đến khi nhà vệ sinh thành bạn thân.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "karaoke",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "stand",
+      "face": "worried",
+      "then": {
+       "face": "drunk",
+       "pose": "hands_up",
+       "at": "rồi ba"
+      }
+     },
+     {
+      "t": "actor",
+      "who": "customer",
+      "x": 1440,
+      "pose": "reach",
+      "face": "smirk",
+      "flip": true
+     },
+     {
+      "t": "say",
+      "by": 1,
+      "text": "Uống đi, anh boa!",
+      "at": "uống với anh"
+     },
+     {
+      "t": "prop",
+      "kind": "money",
+      "x": 960,
+      "y": 560,
+      "s": 1.3,
+      "text": "100k",
+      "at": "boa một trăm"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s11",
+   "clock": "Ngày 14",
+   "narration": "Ca đêm ngủ ba tiếng, sáng ra Nam ngủ gục trong giảng đường, tỉnh dậy thì lớp đã tan, mà bài thi thì sắp đến.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "slump",
+      "face": "sleep"
+     },
+     {
+      "t": "prop",
+      "kind": "zzz",
+      "x": 800,
+      "y": 420,
+      "s": 1.5,
+      "at": "ngủ gục"
+     },
+     {
+      "t": "prop",
+      "kind": "clock",
+      "x": 1400,
+      "y": 600,
+      "s": 1.4,
+      "at": "bài thi"
+     },
+     {
+      "t": "say",
+      "by": 0,
+      "text": "Thi môn gì nhỉ...",
+      "at": "sắp đến",
+      "think": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "s12",
+   "clock": "Ngày 16",
+   "narration": "Rồi một đêm, khách phát hiện bill bị ghi thừa, quát ầm lên. Quản lý lập tức quay sang Nam: em ghi nhầm rồi, trừ lương em.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "karaoke",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 400,
+      "pose": "stand",
+      "face": "shock",
+      "s": 1.1
+     },
+     {
+      "t": "actor",
+      "who": "boss",
+      "x": 960,
+      "pose": "stand",
+      "face": "angry",
+      "s": 1.1
+     },
+     {
+      "t": "actor",
+      "who": "customer",
+      "x": 1520,
+      "pose": "point",
+      "face": "angry",
+      "s": 1.1,
+      "flip": true
+     },
+     {
+      "t": "say",
+      "by": 2,
+      "text": "Sao bill dày thế này!",
+      "at": "quát ầm"
+     },
+     {
+      "t": "say",
+      "by": 1,
+      "text": "Em ghi nhầm, trừ lương!",
+      "at": "em ghi nhầm"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s13",
+   "clock": "Ngày 16",
+   "narration": "Bill do chính quản lý dặn ghi thêm, mà người bị trừ lại là Nam. Ba trăm nghìn, tức là mất trắng một đêm đi làm.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "slump",
+      "face": "sad"
+     },
+     {
+      "t": "paper",
+      "title": "Bảng phạt",
+      "lines": [
+       [
+        "Ghi nhầm bill",
+        "-300k"
+       ],
+       [
+        "Người chịu",
+        "Nam"
+       ]
+      ],
+      "x": 940,
+      "y": 150,
+      "w": 580,
+      "rot": 3,
+      "at": "Ba trăm nghìn"
+     },
+     {
+      "t": "say",
+      "by": 0,
+      "text": "Cả đêm công cốc...",
+      "at": "một đêm đi làm",
+      "think": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "s14",
+   "clock": "Ngày 18",
+   "narration": "Tiền boa của khách phải chia theo luật riêng: mười phần của nhân viên, chín mươi phần của quán, gọi là phí giữ hòa khí.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "shrug",
+      "face": "shock"
+     },
+     {
+      "t": "paper",
+      "title": "Chia tiền boa",
+      "lines": [
+       [
+        "Nhân viên",
+        "10%"
+       ],
+       [
+        "Quán",
+        "90%"
+       ],
+       [
+        "Tên gọi",
+        "phí hòa khí"
+       ]
+      ],
+      "x": 940,
+      "y": 150,
+      "w": 600,
+      "rot": -3,
+      "at": "chia theo luật riêng"
+     },
+     {
+      "t": "say",
+      "by": 0,
+      "text": "Hòa khí đắt thật...",
+      "at": "giữ hòa khí",
+      "think": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "s15",
+   "clock": "Ngày 20",
+   "narration": "Anh Tú, nhân viên lâu năm, mách nhỏ: em chia tip cho quản lý, quản lý vui thì xếp phòng sộp cho em.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "corridor",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "stand",
+      "face": "worried"
+     },
+     {
+      "t": "actor",
+      "who": "hung",
+      "x": 1440,
+      "pose": "wave",
+      "face": "smirk",
+      "flip": true
+     },
+     {
+      "t": "say",
+      "by": 1,
+      "text": "Chia tip là yên thân!",
+      "at": "chia tip"
+     },
+     {
+      "t": "prop",
+      "kind": "envelope",
+      "x": 960,
+      "y": 600,
+      "s": 1.3,
+      "at": "quản lý vui"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s16",
+   "clock": "Ngày 22",
+   "narration": "Nam hiểu ra: ở đây ai cũng sống bằng chút mánh nhỏ. Người thật thà thì được trả công bằng những cái phạt.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "karaoke",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "shrug",
+      "face": "blank"
+     },
+     {
+      "t": "list",
+      "title": "Luật ngầm",
+      "items": [
+       {
+        "text": "Ghi dày bill: có tip",
+        "icon": "check"
+       },
+       {
+        "text": "Giữ thật thà: bị phạt",
+        "icon": "x"
+       }
+      ],
+      "x": 900,
+      "y": 150,
+      "w": 820,
+      "icon": "dot",
+      "at": "chút mánh",
+      "at_lines": [
+       "chút mánh",
+       "những cái phạt"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "s17",
+   "clock": "Ngày 24",
+   "narration": "Hạnh, người cùng ca với Nam, bỏ việc giữa đêm. Cô chỉ để lại một mảnh giấy với ba chữ: chạy đi Nam.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "corridor",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "reach",
+      "face": "shock",
+      "hold": "envelope"
+     },
+     {
+      "t": "say",
+      "by": 0,
+      "text": "Chạy... đi đâu?",
+      "at": "bỏ việc giữa đêm"
+     },
+     {
+      "t": "paper",
+      "title": "Mảnh giấy",
+      "lines": [
+       [
+        "Chạy đi Nam!"
+       ]
+      ],
+      "x": 900,
+      "y": 170,
+      "w": 540,
+      "rot": -4,
+      "at": "mảnh giấy"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s18",
+   "clock": "Ngày 25",
+   "narration": "Mẹ gọi điện hỏi: con làm ở đâu mà khuya thế? Nam nói dối: dạ, quán cà phê ạ. Mẹ tin ngay, vì con trai mẹ luôn ngoan.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "bedroom",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "phone",
+      "face": "worried"
+     },
+     {
+      "t": "chat",
+      "title": "Mẹ",
+      "lines": [
+       [
+        "in",
+        "Con làm ở đâu mà khuya thế?"
+       ],
+       [
+        "out",
+        "Dạ quán cà phê ạ"
+       ],
+       [
+        "in",
+        "Ngoan quá, nhớ ăn cơm nhé"
+       ]
+      ],
+      "x": 1000,
+      "y": 120,
+      "at": "Mẹ gọi điện",
+      "at_lines": [
+       "con làm ở đâu",
+       "quán cà phê ạ",
+       "Mẹ tin ngay"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "s19",
+   "clock": "Ngày 28",
+   "narration": "Rồi một đêm, công an kiểm tra đột xuất. Ông chủ biến mất, quản lý cũng biến mất. Chỉ còn nhân viên đứng xếp hàng.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "corridor",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "hands_up",
+      "face": "shock"
+     },
+     {
+      "t": "actor",
+      "who": "guard",
+      "x": 1440,
+      "pose": "point",
+      "face": "angry",
+      "flip": true
+     },
+     {
+      "t": "fx",
+      "text": "KIỂM TRA!",
+      "x": 960,
+      "y": 280,
+      "s": 0.9,
+      "at": "kiểm tra đột xuất"
+     },
+     {
+      "t": "say",
+      "by": 0,
+      "text": "Ủa... sếp đâu rồi?",
+      "at": "biến mất"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s20",
+   "clock": "Ngày 28",
+   "narration": "Người ta hỏi hợp đồng lao động, Nam không có. Hỏi bảo hiểm, cũng không. Hỏi lương ghi ở đâu, Nam chỉ vào miệng ông quản lý.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "shrug",
+      "face": "worried"
+     },
+     {
+      "t": "actor",
+      "who": "guard",
+      "x": 1500,
+      "pose": "stand",
+      "face": "blank",
+      "s": 1.2,
+      "flip": true
+     },
+     {
+      "t": "list",
+      "title": "Giấy tờ của Nam",
+      "items": [
+       "Hợp đồng lao động",
+       "Bảo hiểm",
+       "Bảng lương"
+      ],
+      "x": 760,
+      "y": 140,
+      "w": 560,
+      "icon": "x",
+      "at": "hợp đồng lao động"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s21",
+   "clock": "Ngày 29",
+   "narration": "Đêm đó Nam không ngủ được. Anh nhìn lại ba tháng: gầy đi sáu ký, nợ hai tín chỉ, và ví thì vẫn mỏng như trước.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "bedroom",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "slump",
+      "face": "sad"
+     },
+     {
+      "t": "list",
+      "title": "Ba tháng sau",
+      "items": [
+       "Gầy đi 6 ký",
+       "Nợ 2 tín chỉ",
+       "Ví vẫn mỏng"
+      ],
+      "x": 920,
+      "y": 140,
+      "w": 760,
+      "icon": "x",
+      "at": "ba tháng"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s22",
+   "clock": "Ngày 30",
+   "narration": "Nam làm một việc đơn giản: chụp lại bảng chấm công, lưu tin nhắn, rồi đi tìm chỗ làm có hợp đồng thật.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "bedroom",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "phone",
+      "face": "happy"
+     },
+     {
+      "t": "list",
+      "title": "Việc cần làm",
+      "items": [
+       "Chụp bảng chấm công",
+       "Lưu tin nhắn",
+       "Tìm chỗ có hợp đồng"
+      ],
+      "x": 920,
+      "y": 140,
+      "w": 800,
+      "icon": "check",
+      "at": "chụp lại"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s23",
+   "clock": "Ngày 31",
+   "narration": "Hôm nộp đơn nghỉ, quản lý giữ lại nửa tháng lương. Nam chỉ nói: em ghi lại hết rồi, em sẽ làm đúng thủ tục.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "stand",
+      "face": "blank"
+     },
+     {
+      "t": "actor",
+      "who": "boss",
+      "x": 1440,
+      "pose": "point",
+      "face": "angry",
+      "flip": true
+     },
+     {
+      "t": "say",
+      "by": 1,
+      "text": "Nghỉ là mất nửa tháng lương!",
+      "at": "giữ lại nửa tháng lương"
+     },
+     {
+      "t": "say",
+      "by": 0,
+      "text": "Em ghi lại hết rồi ạ.",
+      "at": "em ghi lại hết rồi"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s24",
+   "clock": "Tháng sau",
+   "narration": "Một tháng sau, Nam làm ở một quán cà phê thật sự. Lương ít hơn một chút, nhưng có hợp đồng, có bảo hiểm, và ngủ ngon.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "drinkshop",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "carry",
+      "face": "happy",
+      "hold": "cup"
+     },
+     {
+      "t": "list",
+      "title": "Quán mới",
+      "items": [
+       "Có hợp đồng",
+       "Có bảo hiểm",
+       "Ngủ ngon"
+      ],
+      "x": 920,
+      "y": 140,
+      "w": 700,
+      "icon": "check",
+      "at": "nhưng có hợp đồng"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s25",
+   "clock": "Tháng sau",
+   "narration": "Mẹ gọi: con ơi, nay làm ở đâu? Lần này Nam nói thật, và nghe tiếng mẹ cười ở đầu dây.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "bedroom",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "phone",
+      "face": "happy"
+     },
+     {
+      "t": "chat",
+      "title": "Mẹ",
+      "lines": [
+       [
+        "in",
+        "Nay con làm ở đâu đó?"
+       ],
+       [
+        "out",
+        "Quán cà phê thật mẹ ạ"
+       ],
+       [
+        "in",
+        "Ừ, mẹ tự hào về con!"
+       ]
+      ],
+      "x": 1000,
+      "y": 120,
+      "at": "Mẹ gọi",
+      "at_lines": [
+       "nay làm ở đâu",
+       "Nam nói thật",
+       "tiếng mẹ cười"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "s26",
+   "clock": "Bài học",
+   "narration": "Ba dấu hiệu quán làm thêm không ổn: không hợp đồng, lương chỉ nói miệng, và phạt vô lý mà không ai giải thích.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "point",
+      "face": "smirk"
+     },
+     {
+      "t": "list",
+      "title": "Ba dấu hiệu đỏ",
+      "items": [
+       "Không có hợp đồng",
+       "Lương chỉ nói miệng",
+       "Phạt vô lý"
+      ],
+      "x": 920,
+      "y": 140,
+      "w": 780,
+      "icon": "x",
+      "at": "Ba dấu hiệu"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s27",
+   "clock": "Bài học",
+   "narration": "Còn nếu chủ quán bảo ghi thêm cho dày, nghĩa là sớm muộn, người đứng mũi chịu sào sẽ là chính bạn.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "karaoke",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "shrug",
+      "face": "worried"
+     },
+     {
+      "t": "actor",
+      "who": "boss",
+      "x": 1440,
+      "pose": "stand",
+      "face": "smirk",
+      "flip": true
+     },
+     {
+      "t": "say",
+      "by": 1,
+      "text": "Ghi thêm cho dày nhé!",
+      "at": "ghi thêm cho dày"
+     },
+     {
+      "t": "fx",
+      "text": "BẠN CHỊU!",
+      "x": 960,
+      "y": 280,
+      "s": 0.9,
+      "at": "đứng mũi chịu sào"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s28",
+   "clock": "Hết",
+   "narration": "Kiếm tiền là chuyện lớn. Nhưng tương lai của bạn còn lớn hơn nhiều.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "night",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 960,
+      "pose": "wave",
+      "face": "happy",
+      "s": 1.2
+     },
+     {
+      "t": "big",
+      "text": "KIẾM TIỀN LÀ CHUYỆN LỚN",
+      "y": 140,
+      "at": "Kiếm tiền là chuyện lớn"
+     },
+     {
+      "t": "big",
+      "text": "TƯƠNG LAI CÒN LỚN HƠN",
+      "y": 310,
+      "at": "tương lai của bạn",
+      "bg": "#7dd3fc"
+     }
+    ],
+    "final": true
+   }
+  }
+ ]
+}

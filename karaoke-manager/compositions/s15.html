@@ -1,0 +1,44 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Inter", sans-serif; color: #f4f6fa; background: #0b0f17; }
+    .wrap { position: absolute; inset: 0; }
+    .cam { position: absolute; left: -60px; top: -34px; width: 2040px; height: 1148px; }
+    .cam img { position: absolute; left: 0; top: 0; width: 2040px; height: 1148px; object-fit: cover; }
+    .scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,9,15,0.55) 0%, rgba(6,9,15,0.05) 32%, rgba(6,9,15,0.10) 62%, rgba(6,9,15,0.72) 100%); }
+    .card { position: absolute; background: rgba(12,16,24,0.86); border: 1px solid rgba(255,255,255,0.12); border-radius: 28px; box-shadow: 0 30px 80px rgba(0,0,0,0.45); }
+    .mono { font-family: "JetBrains Mono", monospace; }
+    .muted { color: #9aa4b2; }
+    .chip { display: inline-block; padding: 8px 18px; border-radius: 999px; font-size: 28px; font-weight: 700; }
+
+    #s15-card { left:120px; top:210px; width:1000px; padding:36px 44px }
+    #s15-title { font-size:38px; font-weight:800; margin-bottom:22px; color:#f5b041 }
+    .s15-r { display:flex; align-items:center; gap:22px; padding:14px 0; font-size:30px }
+    .s15-lb { width:230px; flex:none }
+    .s15-tk { flex:1; height:38px; border-radius:10px; background:rgba(255,255,255,0.08); position:relative; overflow:hidden }
+    .s15-f { position:absolute; inset:0; transform-origin:left center; border-radius:10px; background:#2dd4bf }
+    .s15-v { width:150px; flex:none; text-align:right; font-weight:800 }
+
+  </style>
+  <div id="root" data-composition-id="s15" data-width="1920" data-height="1080">
+    <div id="s15-wrap" class="clip wrap" data-start="0" data-duration="7.02">
+      <div id="s15-cam" class="cam"><img id="s15-img" src="assets/images/s15_b.png" alt="" /></div>
+      <div id="s15-scrim" class="scrim"></div><div id="s15-ov" style="position:absolute;inset:0"><div id="s15-card" class="card"><div id="s15-title">Số phòng đang hát (minh hoạ)</div><div class="s15-r"><span class="s15-lb">19 giờ</span><div class="s15-tk"><div id="s15-f0" class="s15-f" style="width:30.0%;background:#2dd4bf"></div></div><span id="s15-v0" class="s15-v mono">30%</span></div><div class="s15-r"><span class="s15-lb">20 giờ</span><div class="s15-tk"><div id="s15-f1" class="s15-f" style="width:55.0%;background:#2dd4bf"></div></div><span id="s15-v1" class="s15-v mono">55%</span></div><div class="s15-r"><span class="s15-lb">21 giờ</span><div class="s15-tk"><div id="s15-f2" class="s15-f" style="width:80.0%;background:#2dd4bf"></div></div><span id="s15-v2" class="s15-v mono">80%</span></div><div class="s15-r"><span class="s15-lb">22 giờ</span><div class="s15-tk"><div id="s15-f3" class="s15-f" style="width:100.0%;background:#f5b041"></div></div><span id="s15-v3" class="s15-v mono">100%</span></div></div></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s15-wrap", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "none" }, 0);
+    tl.fromTo("#s15-cam", { scale: 1.07, x: 30, y: 0 }, { scale: 1.0, x: -30, y: 0, duration: 7.02, ease: "none" }, 0);
+    tl.fromTo("#s15-card", {"x": -120, "opacity": 0}, {"x": 0, "opacity": 1, "duration": 0.5, "ease": "power3.out"}, 0.65);
+    tl.fromTo("#s15-f0", {"scaleX": 0}, {"scaleX": 1, "duration": 0.7, "ease": "power2.out"}, 0.95);
+    tl.fromTo("#s15-v0", {"opacity": 0}, {"opacity": 1, "duration": 0.25}, 1.40);
+    tl.fromTo("#s15-f1", {"scaleX": 0}, {"scaleX": 1, "duration": 0.7, "ease": "power2.out"}, 2.36);
+    tl.fromTo("#s15-v1", {"opacity": 0}, {"opacity": 1, "duration": 0.25}, 2.81);
+    tl.fromTo("#s15-f2", {"scaleX": 0}, {"scaleX": 1, "duration": 0.7, "ease": "power2.out"}, 3.77);
+    tl.fromTo("#s15-v2", {"opacity": 0}, {"opacity": 1, "duration": 0.25}, 4.22);
+    tl.fromTo("#s15-f3", {"scaleX": 0}, {"scaleX": 1, "duration": 0.7, "ease": "power2.out"}, 4.77);
+    tl.fromTo("#s15-v3", {"opacity": 0}, {"opacity": 1, "duration": 0.25}, 5.22);
+    tl.fromTo("#s15-ov", {"opacity": 1}, {"opacity": 0, "duration": 0.2, "ease": "power1.in", "immediateRender": false}, 6.32);
+    window.__timelines["s15"] = tl;
+  </script>
+</template>

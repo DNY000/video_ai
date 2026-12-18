@@ -1,0 +1,44 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Inter", sans-serif; color: #f4f6fa; background: #0b0f17; }
+    .wrap { position: absolute; inset: 0; }
+    .cam { position: absolute; left: -60px; top: -34px; width: 2040px; height: 1148px; }
+    .cam img { position: absolute; left: 0; top: 0; width: 2040px; height: 1148px; object-fit: cover; }
+    .scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,9,15,0.55) 0%, rgba(6,9,15,0.05) 32%, rgba(6,9,15,0.10) 62%, rgba(6,9,15,0.72) 100%); }
+    .card { position: absolute; background: rgba(12,16,24,0.86); border: 1px solid rgba(255,255,255,0.12); border-radius: 28px; box-shadow: 0 30px 80px rgba(0,0,0,0.45); }
+    .mono { font-family: "JetBrains Mono", monospace; }
+    .muted { color: #9aa4b2; }
+    .chip { display: inline-block; padding: 8px 18px; border-radius: 999px; font-size: 28px; font-weight: 700; }
+
+    #s02-card { left: 1080px; top: 190px; width: 700px; padding: 40px 44px; }
+    #s02-top { display:flex; gap: 16px; align-items:center; margin-bottom: 22px; }
+    #s02-key { font-size: 28px; color: #9aa4b2; }
+    #s02-title { font-size: 46px; font-weight: 800; line-height: 1.18; margin-bottom: 30px; letter-spacing: -0.01em; }
+    .s02-row { display:flex; justify-content: space-between; align-items:center; font-size: 28px; padding: 16px 0; border-top: 1px solid rgba(255,255,255,0.08); }
+    #s02-slot { width: 64px; height: 64px; border-radius: 50%; border: 3px dashed rgba(255,255,255,0.25); position: relative; }
+    #s02-avatar { position:absolute; left:-3px; top:-3px; width: 64px; height: 64px; border-radius: 50%; background: #f5b041; color:#1a1204; font-weight: 900; font-size: 32px; display:flex; align-items:center; justify-content:center; }
+    #s02-name { font-weight: 700; margin-right: 18px; }
+    
+  </style>
+  <div id="root" data-composition-id="s02" data-width="1920" data-height="1080">
+    <div id="s02-wrap" class="clip wrap" data-start="0" data-duration="5.66">
+      <div id="s02-cam" class="cam"><img id="s02-img" src="assets/images/s02_a.png" alt="" /></div>
+      <div id="s02-scrim" class="scrim"></div>
+      <div id="s02-card" class="card">
+        <div id="s02-top"><span class="chip" style="background:rgba(248,113,113,0.18);color:#fca5a5">Bug</span><span id="s02-key" class="mono">LOGIN-142</span></div>
+        <div id="s02-title">Không đăng nhập được trên iOS</div>
+        <div class="s02-row"><span class="muted">Ưu tiên</span><span class="chip" style="background:rgba(245,176,65,0.18);color:#f5b041">Cao</span></div>
+        <div class="s02-row"><span class="muted">Người nhận</span><span style="display:flex;align-items:center"><span id="s02-name">Minh</span><span id="s02-slot"><span id="s02-avatar">M</span></span></span></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s02-wrap", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "none" }, 0);
+    tl.fromTo("#s02-cam", { scale: 1.06, x: -30, y: 0 }, { scale: 1.0, x: 30, y: 0, duration: 5.66, ease: "none" }, 0);
+    tl.fromTo("#s02-card", { x: 160, rotation: 4, opacity: 0 }, { x: 0, rotation: 0, opacity: 1, duration: 0.55, ease: "power3.out" }, 3.31);
+    tl.fromTo("#s02-name", { opacity: 0 }, { opacity: 1, duration: 0.25 }, 4.71);
+    tl.fromTo("#s02-avatar", { scale: 2.2, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(2)" }, 4.71);
+    window.__timelines["s02"] = tl;
+  </script>
+</template>

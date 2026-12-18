@@ -1,0 +1,1086 @@
+{
+ "title": "Làm một ứng dụng mobile cần những gì?",
+ "aspect": "16:9",
+ "badge_label": "Công nghệ · làm app",
+ "clock_w": 270,
+ "voice": {
+  "engine": "vieneu",
+  "preset": "Hải Đăng",
+  "ref_audio": null
+ },
+ "voice_samples": [],
+ "style": "doodle",
+ "music_prompt": "calm friendly lo-fi explainer bed, warm acoustic guitar and soft piano, gentle shaker, light and curious, 96 bpm, no vocals",
+ "tail": 4.0,
+ "scenes": [
+  {
+   "id": "s01",
+   "clock": "Hook",
+   "narration": "Bạn có một ý tưởng làm app trên điện thoại. Nhưng bạn đã bao giờ ngồi nghĩ: để nó chạy thật, mình cần những gì chưa?",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "bedroom",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "stand",
+      "face": "blank"
+     },
+     {
+      "t": "fx",
+      "text": "Ý TƯỞNG!",
+      "x": 1250,
+      "y": 280,
+      "s": 1.0,
+      "at": "ý tưởng"
+     },
+     {
+      "t": "say",
+      "by": 0,
+      "text": "Cần những gì nhỉ?",
+      "at": "mình cần những gì",
+      "think": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "s02",
+   "clock": "Mở đầu",
+   "narration": "Yên tâm, bạn không cần biết code mới hiểu được. Trong ba phút, mình đi qua toàn bộ quy trình, từ ý tưởng tới lúc app nằm trên điện thoại người dùng.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "bedroom",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "wave",
+      "face": "happy"
+     },
+     {
+      "t": "big",
+      "text": "KHÔNG CẦN BIẾT CODE",
+      "y": 140,
+      "at": "không cần biết code"
+     },
+     {
+      "t": "prop",
+      "kind": "phone",
+      "x": 1300,
+      "y": 680,
+      "s": 1.6,
+      "at": "nằm trên điện thoại người dùng"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "clock": "Bức tranh lớn",
+   "narration": "Một app thật ra gồm ba phần. Phần bạn nhìn thấy trên điện thoại. Phần chạy ở phía sau, gọi là máy chủ. Và một cái kho để cất dữ liệu.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "point",
+      "face": "happy"
+     },
+     {
+      "t": "list",
+      "title": "Ba phần của app",
+      "items": [
+       "App trên điện thoại",
+       "Máy chủ (server)",
+       "Kho dữ liệu (database)"
+      ],
+      "x": 920,
+      "y": 140,
+      "w": 780,
+      "icon": "dot",
+      "at": "ba phần",
+      "at_lines": [
+       "Phần bạn nhìn thấy",
+       "Phần chạy ở phía sau",
+       "một cái kho để cất dữ liệu"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "s04",
+   "clock": "Bức tranh lớn",
+   "narration": "Giống một nhà hàng: app là bàn ăn nơi khách gọi món, máy chủ là nhà bếp xử lý đơn, còn kho dữ liệu là kho nguyên liệu.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "friend",
+      "x": 480,
+      "pose": "carry",
+      "face": "happy",
+      "hold": "tray"
+     },
+     {
+      "t": "paper",
+      "title": "Giống một nhà hàng",
+      "lines": [
+       [
+        "App",
+        "Bàn ăn"
+       ],
+       [
+        "Máy chủ",
+        "Nhà bếp"
+       ],
+       [
+        "Kho dữ liệu",
+        "Kho nguyên liệu"
+       ]
+      ],
+      "x": 960,
+      "y": 140,
+      "w": 640,
+      "rot": -3,
+      "at": "Giống một nhà hàng",
+      "at_lines": [
+       "app là bàn ăn",
+       "máy chủ là nhà bếp",
+       "kho dữ liệu là kho nguyên liệu"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "s05",
+   "clock": "Bức tranh lớn",
+   "narration": "App và máy chủ nói chuyện với nhau qua một cổng gọi là ây-pi-ai. App gửi yêu cầu, máy chủ lấy dữ liệu từ kho rồi trả kết quả về.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 340,
+      "pose": "phone",
+      "face": "happy",
+      "s": 0.9
+     },
+     {
+      "t": "actor",
+      "who": "friend",
+      "x": 1560,
+      "pose": "carry",
+      "face": "happy",
+      "s": 0.9,
+      "hold": "tray",
+      "flip": true
+     },
+     {
+      "t": "chat",
+      "title": "API",
+      "lines": [
+       [
+        "out",
+        "Cho mình xem menu!"
+       ],
+       [
+        "in",
+        "Đây ạ, mời bạn!"
+       ]
+      ],
+      "x": 760,
+      "y": 160,
+      "at": "qua một cổng gọi là ây-pi-ai",
+      "at_lines": [
+       "App gửi yêu cầu",
+       "trả kết quả về"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "s06",
+   "clock": "Bước 1",
+   "narration": "Bước đầu tiên chưa cần code: vẽ ra giấy app có mấy màn hình, và chỉ giữ ba việc quan trọng nhất. Càng nhỏ càng nhanh ra mắt.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "vy",
+      "x": 480,
+      "pose": "point",
+      "face": "happy"
+     },
+     {
+      "t": "paper",
+      "title": "Vẽ ra giấy",
+      "lines": [
+       [
+        "Màn 1",
+        "Đăng nhập"
+       ],
+       [
+        "Màn 2",
+        "Danh sách"
+       ],
+       [
+        "Màn 3",
+        "Thanh toán"
+       ]
+      ],
+      "x": 960,
+      "y": 140,
+      "w": 620,
+      "rot": -3,
+      "at": "vẽ ra giấy app có mấy màn hình"
+     },
+     {
+      "t": "fx",
+      "text": "CHỈ 3 VIỆC!",
+      "x": 1560,
+      "y": 800,
+      "s": 0.9,
+      "at": "ba việc quan trọng nhất"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s07",
+   "clock": "Làm app",
+   "narration": "Giờ tới phần app trên điện thoại. Ai-phôn có ngôn ngữ riêng là Xờ-uýp, an-đroi có ngôn ngữ riêng là Cốt-lin. Viết riêng thì mượt, nhưng phải làm hai lần.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 340,
+      "pose": "stand",
+      "face": "blank",
+      "s": 0.9
+     },
+     {
+      "t": "paper",
+      "title": "iPhone",
+      "lines": [
+       [
+        "Ngôn ngữ",
+        "Swift"
+       ],
+       [
+        "Hệ điều hành",
+        "iOS"
+       ]
+      ],
+      "x": 700,
+      "y": 140,
+      "w": 500,
+      "rot": -3,
+      "at": "có ngôn ngữ riêng là Xờ-uýp"
+     },
+     {
+      "t": "paper",
+      "title": "Android",
+      "lines": [
+       [
+        "Ngôn ngữ",
+        "Kotlin"
+       ],
+       [
+        "Hệ điều hành",
+        "Android"
+       ]
+      ],
+      "x": 1300,
+      "y": 140,
+      "w": 500,
+      "rot": 3,
+      "at": "có ngôn ngữ riêng là Cốt-lin"
+     },
+     {
+      "t": "fx",
+      "text": "LÀM HAI LẦN!",
+      "x": 1500,
+      "y": 820,
+      "s": 0.85,
+      "at": "phải làm hai lần"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s08",
+   "clock": "Làm app",
+   "narration": "Cách tiết kiệm hơn là viết một lần chạy cả hai. Hai công cụ phổ biến là Phờ-lắt-tơ, dùng ngôn ngữ Đác, và Ri-ác Nây-tiv, dùng Gia-va-xcrip.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 340,
+      "pose": "point",
+      "face": "happy",
+      "s": 0.9
+     },
+     {
+      "t": "list",
+      "title": "Viết một lần, chạy cả hai",
+      "items": [
+       "Flutter · ngôn ngữ Dart",
+       "React Native · JavaScript"
+      ],
+      "x": 760,
+      "y": 140,
+      "w": 960,
+      "icon": "check",
+      "at": "viết một lần chạy cả hai",
+      "at_lines": [
+       "Phờ-lắt-tơ",
+       "Ri-ác Nây-tiv"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "s09",
+   "clock": "Làm app",
+   "narration": "Nếu mới bắt đầu, hãy chọn đường này: một người, một bộ code, ra được cả hai loại điện thoại, vừa nhanh vừa rẻ.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "stand",
+      "face": "happy"
+     },
+     {
+      "t": "list",
+      "title": "Người mới nên chọn",
+      "items": [
+       "Một người",
+       "Một bộ code",
+       "Chạy cả hai điện thoại"
+      ],
+      "x": 920,
+      "y": 140,
+      "w": 760,
+      "icon": "check",
+      "at": "hãy chọn đường này",
+      "at_lines": [
+       "một người",
+       "một bộ code",
+       "ra được cả hai loại điện thoại"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "s10",
+   "clock": "Làm app",
+   "narration": "Riêng ai-phôn có một điều hơi phiền: muốn dựng bản cho ai-phôn, Ép-pồ yêu cầu dùng máy Mác. Không có Mác thì thuê dịch vụ dựng app trên mây.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "shrug",
+      "face": "worried"
+     },
+     {
+      "t": "prop",
+      "kind": "warning",
+      "x": 1000,
+      "y": 620,
+      "s": 1.4,
+      "at": "một điều hơi phiền"
+     },
+     {
+      "t": "fx",
+      "text": "CẦN MÁY MAC",
+      "x": 1450,
+      "y": 300,
+      "s": 0.9,
+      "at": "Ép-pồ yêu cầu dùng máy Mác"
+     },
+     {
+      "t": "say",
+      "by": 0,
+      "text": "Không có Mac thì sao?",
+      "at": "Không có Mác",
+      "think": true
+     },
+     {
+      "t": "fx",
+      "text": "DỰNG TRÊN MÂY",
+      "x": 1450,
+      "y": 840,
+      "s": 0.8,
+      "at": "dựng app trên mây",
+      "color": "#7dd3fc"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s11",
+   "clock": "Máy chủ",
+   "narration": "Tiếp theo là máy chủ phía sau. Ngôn ngữ phổ biến gồm Gia-va-xcrip, Pai-thon, Gô và Gia-va. Chọn thứ nào dễ học và có nhiều người hướng dẫn nhất.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "friend",
+      "x": 480,
+      "pose": "point",
+      "face": "happy"
+     },
+     {
+      "t": "list",
+      "title": "Ngôn ngữ cho máy chủ",
+      "items": [
+       "JavaScript",
+       "Python",
+       "Go",
+       "Java"
+      ],
+      "x": 920,
+      "y": 140,
+      "w": 720,
+      "icon": "dot",
+      "at": "Ngôn ngữ phổ biến",
+      "at_lines": [
+       "Gia-va-xcrip",
+       "Pai-thon",
+       "Gô",
+       "và Gia-va"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "s12",
+   "clock": "Máy chủ",
+   "narration": "Máy chủ không cần mua máy thật. Bạn thuê trên mây, gọi là cờ-lao, và nhiều nhà cung cấp cho dùng miễn phí để bắt đầu.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "stand",
+      "face": "happy"
+     },
+     {
+      "t": "list",
+      "title": "Ví dụ gói miễn phí",
+      "items": [
+       "Cloudflare Workers: 100.000 lượt gọi/ngày",
+       "Firebase: gói Spark, không cần thẻ",
+       "Supabase: có gói miễn phí"
+      ],
+      "x": 860,
+      "y": 140,
+      "w": 920,
+      "icon": "check",
+      "at": "nhiều nhà cung cấp cho dùng miễn phí"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s13",
+   "clock": "Kho dữ liệu",
+   "narration": "Kho dữ liệu cũng vậy. Nhiều dịch vụ cho gói miễn phí khoảng năm trăm mê-ga-bai, đủ để chạy thử và đón những người dùng đầu tiên.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "hung",
+      "x": 480,
+      "pose": "stand",
+      "face": "blank"
+     },
+     {
+      "t": "paper",
+      "title": "Gói miễn phí",
+      "lines": [
+       [
+        "Supabase",
+        "500 MB"
+       ],
+       [
+        "MongoDB Atlas",
+        "512 MB"
+       ],
+       [
+        "Firebase",
+        "có hạn mức"
+       ]
+      ],
+      "x": 960,
+      "y": 140,
+      "w": 640,
+      "rot": 3,
+      "at": "gói miễn phí"
+     },
+     {
+      "t": "fx",
+      "text": "ĐỦ CHẠY THỬ",
+      "x": 1500,
+      "y": 860,
+      "s": 0.8,
+      "at": "đủ để chạy thử"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s14",
+   "clock": "Làm nhanh",
+   "narration": "Những việc khó như đăng nhập bằng Gu-gồ hay thanh toán, đừng tự viết. Dùng dịch vụ có sẵn, vừa an toàn hơn, vừa đỡ mất hàng tuần.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "stand",
+      "face": "happy"
+     },
+     {
+      "t": "list",
+      "title": "Dùng đồ có sẵn",
+      "items": [
+       "Đăng nhập bằng Google",
+       "Thanh toán"
+      ],
+      "x": 920,
+      "y": 140,
+      "w": 760,
+      "icon": "check",
+      "at": "Những việc khó",
+      "at_lines": [
+       "đăng nhập bằng Gu-gồ",
+       "thanh toán"
+      ]
+     },
+     {
+      "t": "say",
+      "by": 0,
+      "text": "Khỏi tự viết!",
+      "at": "vừa đỡ mất hàng tuần"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s15",
+   "clock": "Nguyên tắc",
+   "narration": "Nguyên tắc của mình: cái gì có bản miễn phí thì chọn trước. Khi app có người dùng thật, đông lên rồi mới nâng cấp và trả tiền.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "plain",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "point",
+      "face": "smirk"
+     },
+     {
+      "t": "big",
+      "text": "MIỄN PHÍ TRƯỚC",
+      "y": 140,
+      "at": "bản miễn phí"
+     },
+     {
+      "t": "big",
+      "text": "ĐÔNG RỒI MỚI TRẢ TIỀN",
+      "y": 310,
+      "at": "đông lên",
+      "bg": "#7dd3fc"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s16",
+   "clock": "Nguyên tắc",
+   "narration": "Nhưng gói miễn phí có giới hạn. Có nơi tạm dừng khi lâu không dùng, có nơi dừng khi hết hạn mức trong ngày. Hãy đọc kỹ giới hạn trước khi chọn.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "stand",
+      "face": "worried"
+     },
+     {
+      "t": "list",
+      "title": "Đọc kỹ giới hạn",
+      "items": [
+       "Tạm dừng khi lâu không dùng",
+       "Dừng khi hết hạn mức ngày"
+      ],
+      "x": 920,
+      "y": 140,
+      "w": 860,
+      "icon": "x",
+      "at": "gói miễn phí có giới hạn",
+      "at_lines": [
+       "tạm dừng khi lâu không dùng",
+       "dừng khi hết hạn mức trong ngày"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "s17",
+   "clock": "Tên miền",
+   "narration": "Tiếp theo là tên miền, địa chỉ trên mạng, ví dụ tên app chấm com. Không bắt buộc, nhưng rất tiện cho trang giới thiệu và chính sách quyền riêng tư.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "street",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "point",
+      "face": "happy"
+     },
+     {
+      "t": "fx",
+      "text": "tenapp.com",
+      "x": 1300,
+      "y": 300,
+      "s": 1.2,
+      "at": "tên app chấm com"
+     },
+     {
+      "t": "list",
+      "title": "Dùng cho",
+      "items": [
+       "Trang giới thiệu",
+       "Chính sách quyền riêng tư"
+      ],
+      "x": 820,
+      "y": 580,
+      "w": 800,
+      "icon": "dot",
+      "at": "rất tiện cho",
+      "at_lines": [
+       "trang giới thiệu",
+       "chính sách quyền riêng tư"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "s18",
+   "clock": "Tên miền",
+   "narration": "Một tên miền chấm com giá khoảng mười đến hai mươi đô mỗi năm. Nhớ gia hạn đúng hạn, kẻo mất luôn địa chỉ.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "street",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "stand",
+      "face": "happy"
+     },
+     {
+      "t": "prop",
+      "kind": "money",
+      "x": 1050,
+      "y": 640,
+      "s": 1.6,
+      "text": "10–20$/năm",
+      "at": "mười đến hai mươi đô"
+     },
+     {
+      "t": "say",
+      "by": 0,
+      "text": "Nhớ gia hạn nhé!",
+      "at": "Nhớ gia hạn"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s19",
+   "clock": "Phí cửa hàng",
+   "narration": "Giờ tới phí tài khoản nhà phát triển. Gu-gồ Plây thu hai mươi lăm đô, đóng một lần duy nhất. Ép-pồ thu chín mươi chín đô, và đóng mỗi năm.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "corner",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "stand",
+      "face": "worried"
+     },
+     {
+      "t": "big",
+      "text": "PHÍ TÀI KHOẢN",
+      "y": 140,
+      "at": "phí tài khoản"
+     },
+     {
+      "t": "prop",
+      "kind": "money",
+      "x": 1050,
+      "y": 650,
+      "s": 1.5,
+      "text": "Google Play 25$ một lần",
+      "at": "hai mươi lăm đô"
+     },
+     {
+      "t": "prop",
+      "kind": "money",
+      "x": 1500,
+      "y": 650,
+      "s": 1.5,
+      "text": "Apple 99$/năm",
+      "at": "chín mươi chín đô"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s20",
+   "clock": "Phí cửa hàng",
+   "narration": "Cộng lại năm đầu chừng một trăm ba mươi lăm đô, nếu máy chủ và kho dữ liệu vẫn dùng gói miễn phí. Chỉ làm Android thì còn chưa tới bốn mươi đô.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "stand",
+      "face": "happy"
+     },
+     {
+      "t": "paper",
+      "title": "Chi phí năm đầu",
+      "lines": [
+       [
+        "Google Play",
+        "25$"
+       ],
+       [
+        "Apple",
+        "99$"
+       ],
+       [
+        "Tên miền",
+        "~12$"
+       ],
+       [
+        "Tổng",
+        "~135$"
+       ]
+      ],
+      "x": 960,
+      "y": 130,
+      "w": 640,
+      "rot": -3,
+      "at": "Cộng lại năm đầu"
+     },
+     {
+      "t": "fx",
+      "text": "ANDROID: <40$",
+      "x": 1560,
+      "y": 860,
+      "s": 0.8,
+      "at": "chưa tới bốn mươi đô",
+      "color": "#86efac"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s21",
+   "clock": "Kiểm thử",
+   "narration": "Trước khi nộp, hãy thử app trên điện thoại thật, càng nhiều dòng máy càng tốt. Máy bạn chạy ổn chưa chắc máy người khác chạy ổn.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "girl",
+      "x": 480,
+      "pose": "stand",
+      "face": "worried"
+     },
+     {
+      "t": "prop",
+      "kind": "phone",
+      "x": 950,
+      "y": 650,
+      "s": 1.3,
+      "at": "trên điện thoại thật"
+     },
+     {
+      "t": "prop",
+      "kind": "phone",
+      "x": 1150,
+      "y": 650,
+      "s": 1.3,
+      "at": "càng nhiều dòng máy"
+     },
+     {
+      "t": "fx",
+      "text": "LỖI!",
+      "x": 1560,
+      "y": 330,
+      "s": 0.9,
+      "at": "chưa chắc máy người khác"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s22",
+   "clock": "Nộp app",
+   "narration": "Có tài khoản rồi, bạn nộp app lên kèm ảnh chụp màn hình, mô tả và chính sách quyền riêng tư. Cửa hàng sẽ duyệt, nếu bị từ chối thì sửa rồi nộp lại.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "stand",
+      "face": "worried"
+     },
+     {
+      "t": "list",
+      "title": "Hồ sơ nộp lên",
+      "items": [
+       "Ảnh chụp màn hình",
+       "Mô tả",
+       "Chính sách quyền riêng tư"
+      ],
+      "x": 920,
+      "y": 140,
+      "w": 820,
+      "icon": "check",
+      "at": "bạn nộp app lên",
+      "at_lines": [
+       "ảnh chụp màn hình",
+       "mô tả",
+       "chính sách quyền riêng tư"
+      ]
+     },
+     {
+      "t": "fx",
+      "text": "BỊ TỪ CHỐI!",
+      "x": 1500,
+      "y": 860,
+      "s": 0.85,
+      "at": "bị từ chối",
+      "color": "#fca5a5"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s23",
+   "clock": "Sau ra mắt",
+   "narration": "Ra mắt không phải đích cuối. Bạn sẽ phải sửa lỗi, cập nhật khi điện thoại ra phiên bản mới, và nghe người dùng góp ý để app tốt hơn mỗi tuần.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "office",
+    "items": [
+     {
+      "t": "actor",
+      "who": "hung",
+      "x": 480,
+      "pose": "stand",
+      "face": "tired"
+     },
+     {
+      "t": "list",
+      "title": "Sau khi ra mắt",
+      "items": [
+       "Sửa lỗi",
+       "Cập nhật theo điện thoại mới",
+       "Nghe người dùng góp ý"
+      ],
+      "x": 920,
+      "y": 140,
+      "w": 820,
+      "icon": "check",
+      "at": "Ra mắt không phải đích cuối",
+      "at_lines": [
+       "sửa lỗi",
+       "cập nhật khi điện thoại ra phiên bản mới",
+       "nghe người dùng góp ý"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "s24",
+   "clock": "Tóm lại",
+   "narration": "Tóm lại quy trình: ý tưởng, vẽ giấy, làm app, làm máy chủ và kho dữ liệu, thử nghiệm, rồi nộp lên cửa hàng.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "plain",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 340,
+      "pose": "wave",
+      "face": "happy",
+      "s": 0.9
+     },
+     {
+      "t": "list",
+      "title": "Quy trình",
+      "items": [
+       "1. Ý tưởng",
+       "2. Vẽ giấy",
+       "3. Làm app",
+       "4. Máy chủ + kho dữ liệu",
+       "5. Thử nghiệm",
+       "6. Nộp lên cửa hàng"
+      ],
+      "x": 760,
+      "y": 110,
+      "w": 900,
+      "icon": "check",
+      "at": "Tóm lại quy trình",
+      "at_lines": [
+       "ý tưởng",
+       "vẽ giấy",
+       "làm app",
+       "làm máy chủ và kho dữ liệu",
+       "thử nghiệm",
+       "nộp lên cửa hàng"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "s25",
+   "clock": "Cuối",
+   "narration": "Nghe thì dài, nhưng bạn không cần làm hết cùng lúc. Bắt đầu từ bản nhỏ nhất, dùng gói miễn phí, rồi lớn dần cùng người dùng.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "bedroom",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 480,
+      "pose": "wave",
+      "face": "happy"
+     },
+     {
+      "t": "say",
+      "by": 0,
+      "text": "Bắt đầu từ bản nhỏ!",
+      "at": "Bắt đầu từ bản nhỏ nhất"
+     },
+     {
+      "t": "prop",
+      "kind": "heart",
+      "x": 1300,
+      "y": 440,
+      "s": 1.4,
+      "at": "lớn dần cùng người dùng"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s26",
+   "clock": "Hết",
+   "narration": "Một ý tưởng, vài khoản phí nhỏ, và bắt đầu thật nhỏ.",
+   "overlay": {
+    "kind": "doodle",
+    "bg": "night",
+    "items": [
+     {
+      "t": "actor",
+      "who": "boy",
+      "x": 960,
+      "pose": "wave",
+      "face": "happy",
+      "s": 1.2
+     },
+     {
+      "t": "big",
+      "text": "Ý TƯỞNG + VÀI KHOẢN PHÍ NHỎ",
+      "y": 140,
+      "at": "vài khoản phí nhỏ"
+     },
+     {
+      "t": "big",
+      "text": "BẮT ĐẦU THẬT NHỎ",
+      "y": 310,
+      "at": "bắt đầu thật nhỏ",
+      "bg": "#7dd3fc"
+     }
+    ],
+    "final": true
+   }
+  }
+ ]
+}

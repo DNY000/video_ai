@@ -1,0 +1,42 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Inter", sans-serif; color: #f4f6fa; background: #0b0f17; }
+    .wrap { position: absolute; inset: 0; }
+    .cam { position: absolute; left: -60px; top: -34px; width: 2040px; height: 1148px; }
+    .cam img { position: absolute; left: 0; top: 0; width: 2040px; height: 1148px; object-fit: cover; }
+    .scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,9,15,0.55) 0%, rgba(6,9,15,0.05) 32%, rgba(6,9,15,0.10) 62%, rgba(6,9,15,0.72) 100%); }
+    .card { position: absolute; background: rgba(12,16,24,0.86); border: 1px solid rgba(255,255,255,0.12); border-radius: 28px; box-shadow: 0 30px 80px rgba(0,0,0,0.45); }
+    .mono { font-family: "JetBrains Mono", monospace; }
+    .muted { color: #9aa4b2; }
+    .chip { display: inline-block; padding: 8px 18px; border-radius: 999px; font-size: 28px; font-weight: 700; }
+
+    #s06-cal { left: 120px; top: 150px; width: 700px; padding: 32px 34px 38px; }
+    #s06-head { font-size: 28px; font-weight: 700; margin-bottom: 18px; }
+    #s06-grid { position: relative; height: 560px; }
+    .s06-hour { position:absolute; left: 0; right: 0; height: 1px; background: rgba(255,255,255,0.1); }
+    .s06-hl { position:absolute; left: 0; font-size: 28px; transform: translateY(-50%); background: rgba(12,16,24,0.86); padding-right: 10px; }
+    .s06-ev { position:absolute; left: 96px; right: 0; height: 160px; border-radius: 16px; padding: 18px 22px; font-size: 30px; font-weight: 700; line-height: 1.25; }
+    .s06-ev small { display:block; font-size: 28px; font-weight: 500; opacity: 0.8; margin-bottom: 6px; }
+    
+  </style>
+  <div id="root" data-composition-id="s06" data-width="1920" data-height="1080">
+    <div id="s06-wrap" class="clip wrap" data-start="0" data-duration="6.86">
+      <div id="s06-cam" class="cam"><img id="s06-img" src="assets/images/s06_b.png" alt="" /></div>
+      <div id="s06-scrim" class="scrim"></div>
+      <div id="s06-cal" class="card" data-layout-allow-overlap>
+        <div id="s06-head">Lịch chiều nay</div>
+        <div id="s06-grid"><div class="s06-hour" style="top:10px"></div><div class="s06-hl muted" style="top:10px">14:00</div><div class="s06-hour" style="top:190px"></div><div class="s06-hl muted" style="top:190px">15:00</div><div class="s06-hour" style="top:370px"></div><div class="s06-hl muted" style="top:370px">16:00</div><div class="s06-hour" style="top:550px"></div><div class="s06-hl muted" style="top:550px">17:00</div><div id="s06-e0" class="s06-ev" style="top:18px;background:rgba(45,212,191,0.22);color:#5eead4"><small>14:00</small>Sprint planning</div><div id="s06-e1" class="s06-ev" style="top:198px;background:rgba(245,176,65,0.22);color:#fcd34d"><small>15:00</small>Họp với khách hàng</div><div id="s06-e2" class="s06-ev" style="top:378px;background:rgba(129,140,248,0.24);color:#c7d2fe"><small>16:00</small>Sync với team thiết kế</div></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s06-wrap", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "none" }, 0);
+    tl.fromTo("#s06-cam", { scale: 1.07, x: 30, y: 0 }, { scale: 1.0, x: -30, y: 0, duration: 6.86, ease: "none" }, 0);
+    tl.fromTo("#s06-cal", { x: -120, opacity: 0 }, { x: 0, opacity: 1, duration: 0.5, ease: "power3.out" }, 0.5);
+    tl.fromTo("#s06-e0", { y: -50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, 2.17);
+    tl.fromTo("#s06-e1", { y: -50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, 3.03);
+    tl.fromTo("#s06-e2", { y: -50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, 4.74);
+    window.__timelines["s06"] = tl;
+  </script>
+</template>

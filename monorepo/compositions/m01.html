@@ -1,0 +1,42 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Inter", sans-serif; color: #f4f6fa; background: #0b0f17; }
+    .wrap { position: absolute; inset: 0; }
+    .cam { position: absolute; left: -60px; top: -34px; width: 2040px; height: 1148px; }
+    .cam img { position: absolute; left: 0; top: 0; width: 2040px; height: 1148px; object-fit: cover; }
+    .scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,9,15,0.55) 0%, rgba(6,9,15,0.05) 32%, rgba(6,9,15,0.10) 62%, rgba(6,9,15,0.72) 100%); }
+    .card { position: absolute; background: rgba(12,16,24,0.86); border: 1px solid rgba(255,255,255,0.12); border-radius: 28px; box-shadow: 0 30px 80px rgba(0,0,0,0.45); }
+    .mono { font-family: "JetBrains Mono", monospace; }
+    .muted { color: #9aa4b2; }
+    .chip { display: inline-block; padding: 8px 18px; border-radius: 999px; font-size: 28px; font-weight: 700; }
+
+    #m01-card { left: 160px; top: 260px; width: 860px; padding: 36px 40px; }
+    #m01-file { font-size: 28px; margin-bottom: 22px; }
+    #m01-code { font-size: 40px; line-height: 1.5; }
+    #m01-old { position: relative; color: #f87171; }
+    #m01-strike { position: absolute; left: 0; right: 0; top: 52%; height: 4px; background: #f87171; transform-origin: left center; }
+    #m01-new { color: #34d399; }
+    .m01-q { position: absolute; width: 96px; height: 96px; border-radius: 24px; background: rgba(12,16,24,0.86); border: 2px dashed rgba(245,176,65,0.7); color: #f5b041; font-size: 52px; font-weight: 900; display: flex; align-items: center; justify-content: center; }
+    
+  </style>
+  <div id="root" data-composition-id="m01" data-width="1920" data-height="1080">
+    <div id="m01-wrap" class="clip wrap" data-start="0" data-duration="5.9">
+      <div id="m01-cam" class="cam"><img id="m01-img" src="assets/images/m01_a.png" alt="" /></div>
+      <div id="m01-scrim" class="scrim"></div>
+      <div id="m01-card" class="card">
+        <div id="m01-file" class="mono muted">payments/api.ts</div>
+        <div id="m01-code" class="mono">type Payment = {<br>&nbsp;&nbsp;<span id="m01-old">price<span id="m01-strike"></span></span> <span id="m01-new"><span class="ch" id="m01-c-0">a</span><span class="ch" id="m01-c-1">m</span><span class="ch" id="m01-c-2">o</span><span class="ch" id="m01-c-3">u</span><span class="ch" id="m01-c-4">n</span><span class="ch" id="m01-c-5">t</span></span>: number<br>}</div>
+      </div><div id="m01-q0" class="m01-q" style="left:1130px;top:230px">?</div><div id="m01-q1" class="m01-q" style="left:1330px;top:330px">?</div><div id="m01-q2" class="m01-q" style="left:1530px;top:220px">?</div><div id="m01-q3" class="m01-q" style="left:1200px;top:500px">?</div><div id="m01-q4" class="m01-q" style="left:1450px;top:560px">?</div><div id="m01-q5" class="m01-q" style="left:1640px;top:420px">?</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#m01-wrap", { opacity: 1 }, { opacity: 1, duration: 0.45, ease: "none" }, 0);
+    tl.fromTo("#m01-cam", { scale: 1.0, x: 0, y: 0 }, { scale: 1.08, x: -30, y: 10, duration: 5.9, ease: "none" }, 0);
+    tl.fromTo("#m01-card", { x: -120, opacity: 0 }, { x: 0, opacity: 1, duration: 0.5, ease: "power3.out" }, 0.55);
+    tl.fromTo("#m01-strike", { scaleX: 0 }, { scaleX: 1, duration: 0.3, ease: "power2.out" }, 0.66);
+    tl.fromTo("#m01-new .ch", { opacity: 0 }, { opacity: 1, duration: 0.01, stagger: 0.06 }, 1.01);
+    tl.fromTo(".m01-q", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2)", stagger: 0.12 }, 3.6);
+    window.__timelines["m01"] = tl;
+  </script>
+</template>

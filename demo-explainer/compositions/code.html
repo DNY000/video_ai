@@ -1,0 +1,121 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      font-family: "Inter", sans-serif;
+      color: #f8fafc;
+    }
+    .code-stage {
+      position: absolute;
+      inset: 0;
+      padding: 96px 140px 200px;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 64px;
+      align-items: center;
+    }
+    .code-tag {
+      display: inline-block;
+      padding: 10px 22px;
+      border-radius: 999px;
+      background: rgba(167, 139, 250, 0.16);
+      border: 1px solid rgba(167, 139, 250, 0.45);
+      color: #c4b5fd;
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+    .code-title {
+      font-size: 74px;
+      font-weight: 900;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      margin-bottom: 28px;
+    }
+    .editor {
+      background: #0f172a;
+      border: 1px solid rgba(167, 139, 250, 0.32);
+      border-radius: 24px;
+      padding: 32px 36px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 30px;
+      line-height: 1.65;
+    }
+    .kw { color: #c084fc; }
+    .fn { color: #38bdf8; }
+    .num { color: #34d399; }
+    .line-hi {
+      background: rgba(167, 139, 250, 0.16);
+      border-left: 5px solid #a78bfa;
+      padding-left: 16px;
+      margin-left: -21px;
+      border-radius: 6px;
+    }
+    .bench-card {
+      background: rgba(15, 23, 42, 0.78);
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      border-radius: 28px;
+      padding: 40px;
+    }
+    .bar-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    .bar-track {
+      height: 36px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 12px;
+      overflow: hidden;
+      margin-bottom: 32px;
+    }
+    .bar-fill-slow {
+      height: 100%;
+      width: 100%;
+      background: linear-gradient(90deg, #f43f5e, #fb7185);
+      transform-origin: left center;
+      transform: scaleX(0);
+    }
+    .bar-fill-fast {
+      height: 100%;
+      width: 12%;
+      background: linear-gradient(90deg, #10b981, #34d399);
+      transform-origin: left center;
+      transform: scaleX(0);
+    }
+  </style>
+  <div id="root" data-composition-id="scene-code" data-width="1920" data-height="1080">
+    <div id="code-stage" class="clip code-stage" data-start="0" data-duration="2.8">
+      <div id="code-left">
+        <div class="code-tag">02 · Thuật toán</div>
+        <h1 class="code-title">Từ O(2ⁿ) về O(n)</h1>
+        <div class="editor">
+          <div><span class="kw">def</span> <span class="fn">fib</span>(n, memo={}):</div>
+          <div id="code-hl" class="line-hi">&nbsp;&nbsp;<span class="kw">if</span> n <span class="kw">in</span> memo: <span class="kw">return</span> memo[n]</div>
+          <div>&nbsp;&nbsp;<span class="kw">if</span> n &lt;= <span class="num">1</span>: <span class="kw">return</span> n</div>
+          <div>&nbsp;&nbsp;memo[n] = fib(n-<span class="num">1</span>) + fib(n-<span class="num">2</span>)</div>
+          <div>&nbsp;&nbsp;<span class="kw">return</span> memo[n]</div>
+        </div>
+      </div>
+      <div id="code-right" class="bench-card">
+        <div class="bar-label"><span>Đệ quy thuần O(2ⁿ)</span><span style="color:#fb7185">1.02 tỷ phép tính</span></div>
+        <div class="bar-track"><div id="bar-slow" class="bar-fill-slow"></div></div>
+        <div class="bar-label"><span>Memoization O(n)</span><span style="color:#34d399">30 phép tính</span></div>
+        <div class="bar-track"><div id="bar-fast" class="bar-fill-fast"></div></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#code-left", { opacity: 0, x: -36 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }, 0.05);
+    tl.fromTo("#code-right", { opacity: 0, x: 36 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }, 0.12);
+    tl.fromTo("#bar-slow", { scaleX: 0 }, { scaleX: 1, duration: 1.1, ease: "power2.out" }, 0.45);
+    tl.fromTo("#bar-fast", { scaleX: 0 }, { scaleX: 1, duration: 0.55, ease: "power2.out" }, 0.65);
+    window.__timelines["scene-code"] = tl;
+  </script>
+</template>

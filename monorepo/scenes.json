@@ -1,0 +1,135 @@
+{
+  "title": "Xu hướng monorepo năm 2026",
+  "aspect": "16:9",
+  "badge_label": "Monorepo 2026",
+  "voice": {
+    "engine": "vieneu",
+    "preset": "Thiện Minh",
+    "ref_audio": null
+  },
+  "voice_samples": [],
+  "image_style": "isometric 3D illustration, soft clay render, clean minimal composition, deep navy background, teal and warm amber accents, soft studio lighting, high detail",
+  "image_negative": "text, letters, words, watermark, logo, caption, signature, people faces, photo, realistic photo, cluttered, lowres, blurry, oversaturated",
+  "image_seeds": [
+    7,
+    19
+  ],
+  "music_prompt": "minimal electronic tech explainer bed, soft plucks, light pulse, 100 bpm, calm and curious, no vocals",
+  "scenes": [
+    {
+      "id": "m01",
+      "clock": "01",
+      "narration": "Bạn đổi tên một trường trong API thanh toán. Câu hỏi là: còn bao nhiêu nơi khác đang dùng nó?",
+      "image": "isometric developer desk with one large glowing monitor, a single glowing cable running from it to many tiny separate buildings scattered around",
+      "overlay": {
+        "kind": "rename",
+        "from": "price",
+        "to": "amount",
+        "file": "payments/api.ts"
+      }
+    },
+    {
+      "id": "m02",
+      "clock": "02",
+      "narration": "Nếu mỗi dự án nằm ở một repo riêng, bạn phải mở ba pull request, nâng phiên bản thư viện, rồi chờ từng team cập nhật.",
+      "image": "three separate small floating islands, each with a tiny workshop, connected only by thin fragile rope bridges, calm ocean below",
+      "overlay": {
+        "kind": "repos",
+        "repos": [
+          "web-app",
+          "mobile-app",
+          "payments-api"
+        ],
+        "bump": "shared-lib 2.3 → 2.4"
+      }
+    },
+    {
+      "id": "m03",
+      "clock": "03",
+      "narration": "Monorepo gom các dự án đó vào chung một repository. Nhưng nó không phải một khối lớn: mỗi dự án vẫn build và deploy riêng.",
+      "image": "one large modern building in cutaway view showing many separate rooms, each room a different small workshop with its own door",
+      "overlay": {
+        "kind": "merge",
+        "tree": [
+          "apps/web",
+          "apps/mobile",
+          "services/payments",
+          "packages/shared"
+        ],
+        "note": "Không phải monolith"
+      }
+    },
+    {
+      "id": "m04",
+      "clock": "04",
+      "narration": "Giờ bạn sửa API và mọi ứng dụng dùng nó trong cùng một commit. Hoặc tất cả cùng đổi, hoặc không gì đổi cả.",
+      "image": "a single conveyor belt carrying one glowing package that splits into several branches delivering into different rooms at the same time",
+      "overlay": {
+        "kind": "commit",
+        "msg": "Đổi price → amount",
+        "files": [
+          "services/payments/api.ts",
+          "apps/web/checkout.tsx",
+          "apps/mobile/cart.ts",
+          "packages/shared/types.ts"
+        ]
+      }
+    },
+    {
+      "id": "m05",
+      "clock": "05",
+      "narration": "Nỗi lo lớn nhất: repo to như vậy, mỗi lần đẩy code, CI có phải chạy lại tất cả không?",
+      "image": "a long traffic jam of small cubes on an isometric highway stretching to the horizon, soft red warning lights",
+      "overlay": {
+        "kind": "ci",
+        "tasks": 24
+      }
+    },
+    {
+      "id": "m06",
+      "clock": "06",
+      "narration": "Không. Công cụ như Nx hay Turborepo đọc đồ thị phụ thuộc, chỉ chạy lại phần bị ảnh hưởng, và lấy kết quả cũ từ bộ nhớ đệm cho phần còn lại.",
+      "image": "a glowing network of nodes and paths like a subway map seen from above, a few nodes lit warm amber, most nodes dim and calm",
+      "overlay": {
+        "kind": "graph"
+      }
+    },
+    {
+      "id": "m07",
+      "clock": "07",
+      "narration": "Năm nay có thêm một lý do: trong monorepo, trợ lý AI nhìn thấy cả hệ thống, nên có thể sửa một thay đổi lan qua nhiều dự án trong một lần.",
+      "image": "a friendly small robot arm working on a large architectural model of connected buildings, viewed from above, soft spotlight",
+      "overlay": {
+        "kind": "agent",
+        "prompt": "Đổi price thành amount ở mọi nơi",
+        "result": "Sửa 4 dự án · 1 pull request",
+        "source": "Theo Nx (nhà làm công cụ monorepo)"
+      }
+    },
+    {
+      "id": "m08",
+      "clock": "08",
+      "narration": "Đổi lại, bạn phải đầu tư vào công cụ. Thiết lập ban đầu không đơn giản, và với dự án nhỏ, cái giá này có thể chưa đáng.",
+      "image": "a building under construction surrounded by scaffolding, a toolbox, gears and small cranes, calm workshop lighting",
+      "overlay": {
+        "kind": "costs",
+        "items": [
+          "Thiết lập ban đầu phức tạp",
+          "Cache cấu hình sai dễ ra kết quả cũ",
+          "Dự án nhỏ: có thể chưa đáng"
+        ]
+      }
+    },
+    {
+      "id": "m09",
+      "clock": "09",
+      "narration": "Monorepo không phải để gom code cho gọn, mà để một thay đổi lớn đi qua cả hệ thống một cách an toàn.",
+      "image": "a calm isometric city of connected buildings at dusk, all windows softly lit, wide establishing shot",
+      "overlay": {
+        "kind": "claim",
+        "text": "Một thay đổi. Một commit. Cả hệ thống."
+      }
+    }
+  ],
+  "tail": 4.4
+}

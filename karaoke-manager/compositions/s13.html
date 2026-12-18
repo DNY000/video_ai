@@ -1,0 +1,33 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Inter", sans-serif; color: #f4f6fa; background: #0b0f17; }
+    .wrap { position: absolute; inset: 0; }
+    .cam { position: absolute; left: -60px; top: -34px; width: 2040px; height: 1148px; }
+    .cam img { position: absolute; left: 0; top: 0; width: 2040px; height: 1148px; object-fit: cover; }
+    .scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,9,15,0.55) 0%, rgba(6,9,15,0.05) 32%, rgba(6,9,15,0.10) 62%, rgba(6,9,15,0.72) 100%); }
+    .card { position: absolute; background: rgba(12,16,24,0.86); border: 1px solid rgba(255,255,255,0.12); border-radius: 28px; box-shadow: 0 30px 80px rgba(0,0,0,0.45); }
+    .mono { font-family: "JetBrains Mono", monospace; }
+    .muted { color: #9aa4b2; }
+    .chip { display: inline-block; padding: 8px 18px; border-radius: 999px; font-size: 28px; font-weight: 700; }
+
+    .s13-c { width:780px; padding:34px 40px }
+    .s13-h { font-size:40px; font-weight:800; margin-bottom:14px }
+    .s13-r { font-size:32px; padding:15px 0; border-top:1px solid rgba(255,255,255,0.08) }
+
+  </style>
+  <div id="root" data-composition-id="s13" data-width="1920" data-height="1080">
+    <div id="s13-wrap" class="clip wrap" data-start="0" data-duration="7.02">
+      <div id="s13-cam" class="cam"><img id="s13-img" src="assets/images/s13_a.png" alt="" /></div>
+      <div id="s13-scrim" class="scrim"></div><div id="s13-ov" style="position:absolute;inset:0"><div id="s13-left" class="card s13-c" style="left:120px;top:210px"><div class="s13-h" style="color:#f87171">Cách dễ</div><div class="s13-r">To tiếng</div><div class="s13-r">Đuổi khách ra</div></div><div id="s13-right" class="card s13-c" style="left:1020px;top:210px"><div class="s13-h" style="color:#34d399">Cách của anh</div><div class="s13-r">Nói chậm, mỉm cười</div><div class="s13-r">Đưa ly nước lọc</div></div></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s13-wrap", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "none" }, 0);
+    tl.fromTo("#s13-cam", { scale: 1.08, x: 0, y: -20 }, { scale: 1.02, x: 0, y: 20, duration: 7.02, ease: "none" }, 0);
+    tl.fromTo("#s13-left", {"x": -90, "opacity": 0}, {"x": 0, "opacity": 1, "duration": 0.45, "ease": "power3.out"}, 4.17);
+    tl.fromTo("#s13-right", {"x": 90, "opacity": 0}, {"x": 0, "opacity": 1, "duration": 0.45, "ease": "power3.out"}, 4.42);
+    tl.fromTo("#s13-ov", {"opacity": 1}, {"opacity": 0, "duration": 0.2, "ease": "power1.in", "immediateRender": false}, 6.32);
+    window.__timelines["s13"] = tl;
+  </script>
+</template>

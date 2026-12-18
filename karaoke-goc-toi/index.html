@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: #0b0f17; font-family: "Inter", sans-serif; }
+      #root { position: relative; width: 1920px; height: 1080px; background: #0b0f17; }
+      #clock { position: absolute; left: 110px; top: 66px; z-index: 50; display: flex; align-items: center; gap: 18px; padding: 14px 26px 14px 22px; border-radius: 999px; background: rgba(12,16,24,0.82); border: 1px solid rgba(255,255,255,0.14); color: #f4f6fa; }
+      #clock-dot { width: 14px; height: 14px; border-radius: 50%; background: #f5b041; }
+      #clock-win { position: relative; width: 270px; height: 52px; overflow: hidden; }
+      .clk-t { position: absolute; left: 0; top: 0; font-family: "JetBrains Mono", monospace; font-size: 42px; font-weight: 700; line-height: 52px; opacity: 0; }
+      #clock-label { font-size: 28px; color: #9aa4b2; }
+      .cap { position: absolute; left: 200px; right: 200px; bottom: 70px; z-index: 60; display: flex; justify-content: center; }
+      .cap-pill { background: rgba(6,9,15,0.82); padding: 14px 30px; border-radius: 16px; color: #f4f6fa; font-size: 38px; font-weight: 600; line-height: 1.35; text-align: center; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="184.0" data-width="1920" data-height="1080">
+      <div id="s01" data-composition-id="s01" data-composition-src="compositions/s01.html" data-start="0.0" data-duration="6.7" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:1"></div>
+      <div id="s02" data-composition-id="s02" data-composition-src="compositions/s02.html" data-start="6.25" data-duration="7.58" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:2"></div>
+      <div id="s03" data-composition-id="s03" data-composition-src="compositions/s03.html" data-start="13.38" data-duration="7.5" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:3"></div>
+      <div id="s04" data-composition-id="s04" data-composition-src="compositions/s04.html" data-start="20.43" data-duration="7.34" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:4"></div>
+      <div id="s05" data-composition-id="s05" data-composition-src="compositions/s05.html" data-start="27.32" data-duration="8.54" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:5"></div>
+      <div id="s06" data-composition-id="s06" data-composition-src="compositions/s06.html" data-start="35.41" data-duration="7.9" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:6"></div>
+      <div id="s07" data-composition-id="s07" data-composition-src="compositions/s07.html" data-start="42.86" data-duration="6.54" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:7"></div>
+      <div id="s08" data-composition-id="s08" data-composition-src="compositions/s08.html" data-start="48.95" data-duration="6.86" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:8"></div>
+      <div id="s09" data-composition-id="s09" data-composition-src="compositions/s09.html" data-start="55.36" data-duration="7.58" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:9"></div>
+      <div id="s10" data-composition-id="s10" data-composition-src="compositions/s10.html" data-start="62.49" data-duration="7.5" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:10"></div>
+      <div id="s11" data-composition-id="s11" data-composition-src="compositions/s11.html" data-start="69.54" data-duration="6.94" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:11"></div>
+      <div id="s12" data-composition-id="s12" data-composition-src="compositions/s12.html" data-start="76.03" data-duration="7.02" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:12"></div>
+      <div id="s13" data-composition-id="s13" data-composition-src="compositions/s13.html" data-start="82.6" data-duration="6.62" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:13"></div>
+      <div id="s14" data-composition-id="s14" data-composition-src="compositions/s14.html" data-start="88.77" data-duration="7.18" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:14"></div>
+      <div id="s15" data-composition-id="s15" data-composition-src="compositions/s15.html" data-start="95.5" data-duration="6.46" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:15"></div>
+      <div id="s16" data-composition-id="s16" data-composition-src="compositions/s16.html" data-start="101.51" data-duration="6.22" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:16"></div>
+      <div id="s17" data-composition-id="s17" data-composition-src="compositions/s17.html" data-start="107.28" data-duration="6.22" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:17"></div>
+      <div id="s18" data-composition-id="s18" data-composition-src="compositions/s18.html" data-start="113.05" data-duration="7.58" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:18"></div>
+      <div id="s19" data-composition-id="s19" data-composition-src="compositions/s19.html" data-start="120.18" data-duration="6.78" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:19"></div>
+      <div id="s20" data-composition-id="s20" data-composition-src="compositions/s20.html" data-start="126.51" data-duration="7.18" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:20"></div>
+      <div id="s21" data-composition-id="s21" data-composition-src="compositions/s21.html" data-start="133.24" data-duration="7.1" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:21"></div>
+      <div id="s22" data-composition-id="s22" data-composition-src="compositions/s22.html" data-start="139.89" data-duration="6.3" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:22"></div>
+      <div id="s23" data-composition-id="s23" data-composition-src="compositions/s23.html" data-start="145.74" data-duration="6.46" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:23"></div>
+      <div id="s24" data-composition-id="s24" data-composition-src="compositions/s24.html" data-start="151.75" data-duration="7.82" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:24"></div>
+      <div id="s25" data-composition-id="s25" data-composition-src="compositions/s25.html" data-start="159.12" data-duration="5.9" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:25"></div>
+      <div id="s26" data-composition-id="s26" data-composition-src="compositions/s26.html" data-start="164.57" data-duration="6.7" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:26"></div>
+      <div id="s27" data-composition-id="s27" data-composition-src="compositions/s27.html" data-start="170.82" data-duration="6.06" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:27"></div>
+      <div id="s28" data-composition-id="s28" data-composition-src="compositions/s28.html" data-start="176.43" data-duration="7.57" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:28"></div>
+      <div id="clock" class="clip" data-start="0" data-duration="184.0" data-track-index="5" data-layout-allow-overlap>
+        <span id="clock-dot"></span><span id="clock-win" data-layout-allow-overflow><span id="clk-0" class="clk-t">01:00</span><span id="clk-1" class="clk-t">Ngày 1</span><span id="clk-2" class="clk-t">Ngày 1</span><span id="clk-3" class="clk-t">Ngày 3</span><span id="clk-4" class="clk-t">Ngày 5</span><span id="clk-5" class="clk-t">Ngày 6</span><span id="clk-6" class="clk-t">Ngày 7</span><span id="clk-7" class="clk-t">Ngày 9</span><span id="clk-8" class="clk-t">Ngày 10</span><span id="clk-9" class="clk-t">Ngày 12</span><span id="clk-10" class="clk-t">Ngày 14</span><span id="clk-11" class="clk-t">Ngày 16</span><span id="clk-12" class="clk-t">Ngày 16</span><span id="clk-13" class="clk-t">Ngày 18</span><span id="clk-14" class="clk-t">Ngày 20</span><span id="clk-15" class="clk-t">Ngày 22</span><span id="clk-16" class="clk-t">Ngày 24</span><span id="clk-17" class="clk-t">Ngày 25</span><span id="clk-18" class="clk-t">Ngày 28</span><span id="clk-19" class="clk-t">Ngày 28</span><span id="clk-20" class="clk-t">Ngày 29</span><span id="clk-21" class="clk-t">Ngày 30</span><span id="clk-22" class="clk-t">Ngày 31</span><span id="clk-23" class="clk-t">Tháng sau</span><span id="clk-24" class="clk-t">Tháng sau</span><span id="clk-25" class="clk-t">Bài học</span><span id="clk-26" class="clk-t">Bài học</span><span id="clk-27" class="clk-t">Hết</span></span><span id="clock-label">Góc tối · quán hát</span>
+      </div>
+      <div id="captions" data-track-kind="captions">
+        <div id="cap-s01-0" class="clip cap" data-start="0.45" data-duration="2.77" data-track-index="4"><span class="cap-pill">Một giờ sáng, phòng hạng sang gọi thêm mười thùng bia.</span></div>
+        <div id="cap-s01-1" class="clip cap" data-start="3.22" data-duration="1.49" data-track-index="4"><span class="cap-pill">Mà cả phòng, chỉ có ba người.</span></div>
+        <div id="cap-s01-2" class="clip cap" data-start="4.71" data-duration="1.34" data-track-index="4"><span class="cap-pill">Chuyện gì đang xảy ra vậy?</span></div>
+        <div id="cap-s02-0" class="clip cap" data-start="6.70" data-duration="1.11" data-track-index="4"><span class="cap-pill">Nam hai mươi mốt tuổi,</span></div>
+        <div id="cap-s02-1" class="clip cap" data-start="7.81" data-duration="0.91" data-track-index="4"><span class="cap-pill">sinh viên năm hai,</span></div>
+        <div id="cap-s02-2" class="clip cap" data-start="8.73" data-duration="1.27" data-track-index="4"><span class="cap-pill">đi làm phục vụ phòng hát.</span></div>
+        <div id="cap-s02-3" class="clip cap" data-start="9.99" data-duration="1.06" data-track-index="4"><span class="cap-pill">Lương cứng bảy triệu,</span></div>
+        <div id="cap-s02-4" class="clip cap" data-start="11.05" data-duration="0.71" data-track-index="4"><span class="cap-pill">cộng thêm tip,</span></div>
+        <div id="cap-s02-5" class="clip cap" data-start="11.76" data-duration="1.42" data-track-index="4"><span class="cap-pill">nghe cũng ra dáng người lớn.</span></div>
+        <div id="cap-s03-0" class="clip cap" data-start="13.83" data-duration="1.99" data-track-index="4"><span class="cap-pill">Ngày đầu, quản lý dạy ba bài học nghề.</span></div>
+        <div id="cap-s03-1" class="clip cap" data-start="15.82" data-duration="1.63" data-track-index="4"><span class="cap-pill">Bài một: ghi bill cho thật dày.</span></div>
+        <div id="cap-s03-2" class="clip cap" data-start="17.45" data-duration="2.20" data-track-index="4"><span class="cap-pill">Khách say thì ghi thêm hai chục khăn lạnh,</span></div>
+        <div id="cap-s03-3" class="clip cap" data-start="19.65" data-duration="0.60" data-track-index="4"><span class="cap-pill">ai mà kiểm.</span></div>
+        <div id="cap-s04-0" class="clip cap" data-start="20.88" data-duration="0.94" data-track-index="4"><span class="cap-pill">Bài hai: đẩy rượu.</span></div>
+        <div id="cap-s04-1" class="clip cap" data-start="21.82" data-duration="2.25" data-track-index="4"><span class="cap-pill">Khách gọi một chai thì khuyên thêm ba chai,</span></div>
+        <div id="cap-s04-2" class="clip cap" data-start="24.08" data-duration="1.10" data-track-index="4"><span class="cap-pill">vì mỗi chai bán được,</span></div>
+        <div id="cap-s04-3" class="clip cap" data-start="25.18" data-duration="1.94" data-track-index="4"><span class="cap-pill">nhân viên ăn hoa hồng mười phần trăm.</span></div>
+        <div id="cap-s05-0" class="clip cap" data-start="27.77" data-duration="1.21" data-track-index="4"><span class="cap-pill">Bài ba, quan trọng nhất:</span></div>
+        <div id="cap-s05-1" class="clip cap" data-start="28.98" data-duration="1.16" data-track-index="4"><span class="cap-pill">phòng nào có chuyện gì,</span></div>
+        <div id="cap-s05-2" class="clip cap" data-start="30.13" data-duration="1.46" data-track-index="4"><span class="cap-pill">nhân viên cũng không thấy gì.</span></div>
+        <div id="cap-s05-3" class="clip cap" data-start="31.59" data-duration="2.26" data-track-index="4"><span class="cap-pill">Có phòng khách gói thứ gì đó trong khăn giấy,</span></div>
+        <div id="cap-s05-4" class="clip cap" data-start="33.85" data-duration="1.36" data-track-index="4"><span class="cap-pill">Nam chỉ biết bưng nước vào.</span></div>
+        <div id="cap-s06-0" class="clip cap" data-start="35.86" data-duration="3.07" data-track-index="4"><span class="cap-pill">Bữa ăn ca là một tô mì và một lời xin lỗi vì hết trứng.</span></div>
+        <div id="cap-s06-1" class="clip cap" data-start="38.93" data-duration="1.90" data-track-index="4"><span class="cap-pill">Nam ăn nhanh hơn cả lúc chạy khay,</span></div>
+        <div id="cap-s06-2" class="clip cap" data-start="40.82" data-duration="1.84" data-track-index="4"><span class="cap-pill">vì mười phút sau là hết giờ nghỉ.</span></div>
+        <div id="cap-s07-0" class="clip cap" data-start="43.31" data-duration="2.12" data-track-index="4"><span class="cap-pill">Đêm thứ bảy, ba mươi phòng cùng sáng đèn.</span></div>
+        <div id="cap-s07-1" class="clip cap" data-start="45.43" data-duration="1.14" data-track-index="4"><span class="cap-pill">Nam chạy như con thoi,</span></div>
+        <div id="cap-s07-2" class="clip cap" data-start="46.57" data-duration="0.78" data-track-index="4"><span class="cap-pill">bưng chục khay,</span></div>
+        <div id="cap-s07-3" class="clip cap" data-start="47.35" data-duration="1.40" data-track-index="4"><span class="cap-pill">nghe mười bài hát cùng lúc.</span></div>
+        <div id="cap-s08-0" class="clip cap" data-start="49.40" data-duration="1.20" data-track-index="4"><span class="cap-pill">Khách bàn lớn say rồi,</span></div>
+        <div id="cap-s08-1" class="clip cap" data-start="50.60" data-duration="1.36" data-track-index="4"><span class="cap-pill">ôm vai Nam bắt hát chung.</span></div>
+        <div id="cap-s08-2" class="clip cap" data-start="51.95" data-duration="0.82" data-track-index="4"><span class="cap-pill">Nam cười gượng,</span></div>
+        <div id="cap-s08-3" class="clip cap" data-start="52.77" data-duration="2.39" data-track-index="4"><span class="cap-pill">vì khách hát hay hay dở thì khách luôn đúng.</span></div>
+        <div id="cap-s09-0" class="clip cap" data-start="55.81" data-duration="1.87" data-track-index="4"><span class="cap-pill">Khách làm vỡ ly thì khách cười xin lỗi.</span></div>
+        <div id="cap-s09-1" class="clip cap" data-start="57.68" data-duration="1.49" data-track-index="4"><span class="cap-pill">Nam làm vỡ ly thì Nam trả tiền,</span></div>
+        <div id="cap-s09-2" class="clip cap" data-start="59.17" data-duration="1.06" data-track-index="4"><span class="cap-pill">ba chục nghìn một cái,</span></div>
+        <div id="cap-s09-3" class="clip cap" data-start="60.23" data-duration="2.06" data-track-index="4"><span class="cap-pill">kèm một bài giảng về tinh thần trách nhiệm.</span></div>
+        <div id="cap-s10-0" class="clip cap" data-start="62.94" data-duration="1.78" data-track-index="4"><span class="cap-pill">Có khách bảo: uống với anh một ly,</span></div>
+        <div id="cap-s10-1" class="clip cap" data-start="64.72" data-duration="0.89" data-track-index="4"><span class="cap-pill">anh boa một trăm.</span></div>
+        <div id="cap-s10-2" class="clip cap" data-start="65.62" data-duration="0.84" data-track-index="4"><span class="cap-pill">Nam uống một ly,</span></div>
+        <div id="cap-s10-3" class="clip cap" data-start="66.45" data-duration="0.84" data-track-index="4"><span class="cap-pill">rồi hai, rồi ba,</span></div>
+        <div id="cap-s10-4" class="clip cap" data-start="67.29" data-duration="2.05" data-track-index="4"><span class="cap-pill">cho đến khi nhà vệ sinh thành bạn thân.</span></div>
+        <div id="cap-s11-0" class="clip cap" data-start="69.99" data-duration="1.11" data-track-index="4"><span class="cap-pill">Ca đêm ngủ ba tiếng,</span></div>
+        <div id="cap-s11-1" class="clip cap" data-start="71.10" data-duration="2.11" data-track-index="4"><span class="cap-pill">sáng ra Nam ngủ gục trong giảng đường,</span></div>
+        <div id="cap-s11-2" class="clip cap" data-start="73.22" data-duration="1.33" data-track-index="4"><span class="cap-pill">tỉnh dậy thì lớp đã tan,</span></div>
+        <div id="cap-s11-3" class="clip cap" data-start="74.55" data-duration="1.28" data-track-index="4"><span class="cap-pill">mà bài thi thì sắp đến.</span></div>
+        <div id="cap-s12-0" class="clip cap" data-start="76.48" data-duration="2.31" data-track-index="4"><span class="cap-pill">Rồi một đêm, khách phát hiện bill bị ghi thừa,</span></div>
+        <div id="cap-s12-1" class="clip cap" data-start="78.79" data-duration="2.16" data-track-index="4"><span class="cap-pill">quát ầm lên. Quản lý lập tức quay sang Nam:</span></div>
+        <div id="cap-s12-2" class="clip cap" data-start="80.95" data-duration="0.80" data-track-index="4"><span class="cap-pill">em ghi nhầm rồi,</span></div>
+        <div id="cap-s12-3" class="clip cap" data-start="81.75" data-duration="0.65" data-track-index="4"><span class="cap-pill">trừ lương em.</span></div>
+        <div id="cap-s13-0" class="clip cap" data-start="83.05" data-duration="1.79" data-track-index="4"><span class="cap-pill">Bill do chính quản lý dặn ghi thêm,</span></div>
+        <div id="cap-s13-1" class="clip cap" data-start="84.84" data-duration="1.38" data-track-index="4"><span class="cap-pill">mà người bị trừ lại là Nam.</span></div>
+        <div id="cap-s13-2" class="clip cap" data-start="86.22" data-duration="0.72" data-track-index="4"><span class="cap-pill">Ba trăm nghìn,</span></div>
+        <div id="cap-s13-3" class="clip cap" data-start="86.93" data-duration="1.64" data-track-index="4"><span class="cap-pill">tức là mất trắng một đêm đi làm.</span></div>
+        <div id="cap-s14-0" class="clip cap" data-start="89.22" data-duration="2.36" data-track-index="4"><span class="cap-pill">Tiền boa của khách phải chia theo luật riêng:</span></div>
+        <div id="cap-s14-1" class="clip cap" data-start="91.58" data-duration="1.26" data-track-index="4"><span class="cap-pill">mười phần của nhân viên,</span></div>
+        <div id="cap-s14-2" class="clip cap" data-start="92.84" data-duration="1.26" data-track-index="4"><span class="cap-pill">chín mươi phần của quán,</span></div>
+        <div id="cap-s14-3" class="clip cap" data-start="94.09" data-duration="1.21" data-track-index="4"><span class="cap-pill">gọi là phí giữ hòa khí.</span></div>
+        <div id="cap-s15-0" class="clip cap" data-start="95.95" data-duration="1.44" data-track-index="4"><span class="cap-pill">Anh Tú, nhân viên lâu năm,</span></div>
+        <div id="cap-s15-1" class="clip cap" data-start="97.39" data-duration="1.88" data-track-index="4"><span class="cap-pill">mách nhỏ: em chia tip cho quản lý,</span></div>
+        <div id="cap-s15-2" class="clip cap" data-start="99.27" data-duration="2.04" data-track-index="4"><span class="cap-pill">quản lý vui thì xếp phòng sộp cho em.</span></div>
+        <div id="cap-s16-0" class="clip cap" data-start="101.96" data-duration="2.51" data-track-index="4"><span class="cap-pill">Nam hiểu ra: ở đây ai cũng sống bằng chút mánh nhỏ.</span></div>
+        <div id="cap-s16-1" class="clip cap" data-start="104.47" data-duration="2.61" data-track-index="4"><span class="cap-pill">Người thật thà thì được trả công bằng những cái phạt.</span></div>
+        <div id="cap-s17-0" class="clip cap" data-start="107.73" data-duration="1.49" data-track-index="4"><span class="cap-pill">Hạnh, người cùng ca với Nam,</span></div>
+        <div id="cap-s17-1" class="clip cap" data-start="109.22" data-duration="0.91" data-track-index="4"><span class="cap-pill">bỏ việc giữa đêm.</span></div>
+        <div id="cap-s17-2" class="clip cap" data-start="110.13" data-duration="2.08" data-track-index="4"><span class="cap-pill">Cô chỉ để lại một mảnh giấy với ba chữ:</span></div>
+        <div id="cap-s17-3" class="clip cap" data-start="112.21" data-duration="0.64" data-track-index="4"><span class="cap-pill">chạy đi Nam.</span></div>
+        <div id="cap-s18-0" class="clip cap" data-start="113.50" data-duration="0.92" data-track-index="4"><span class="cap-pill">Mẹ gọi điện hỏi:</span></div>
+        <div id="cap-s18-1" class="clip cap" data-start="114.42" data-duration="2.29" data-track-index="4"><span class="cap-pill">con làm ở đâu mà khuya thế? Nam nói dối:</span></div>
+        <div id="cap-s18-2" class="clip cap" data-start="116.71" data-duration="1.03" data-track-index="4"><span class="cap-pill">dạ, quán cà phê ạ.</span></div>
+        <div id="cap-s18-3" class="clip cap" data-start="117.74" data-duration="2.24" data-track-index="4"><span class="cap-pill">Mẹ tin ngay, vì con trai mẹ luôn ngoan.</span></div>
+        <div id="cap-s19-0" class="clip cap" data-start="120.63" data-duration="2.01" data-track-index="4"><span class="cap-pill">Rồi một đêm, công an kiểm tra đột xuất.</span></div>
+        <div id="cap-s19-1" class="clip cap" data-start="122.64" data-duration="0.88" data-track-index="4"><span class="cap-pill">Ông chủ biến mất,</span></div>
+        <div id="cap-s19-2" class="clip cap" data-start="123.52" data-duration="1.14" data-track-index="4"><span class="cap-pill">quản lý cũng biến mất.</span></div>
+        <div id="cap-s19-3" class="clip cap" data-start="124.66" data-duration="1.65" data-track-index="4"><span class="cap-pill">Chỉ còn nhân viên đứng xếp hàng.</span></div>
+        <div id="cap-s20-0" class="clip cap" data-start="126.96" data-duration="1.57" data-track-index="4"><span class="cap-pill">Người ta hỏi hợp đồng lao động,</span></div>
+        <div id="cap-s20-1" class="clip cap" data-start="128.53" data-duration="1.37" data-track-index="4"><span class="cap-pill">Nam không có. Hỏi bảo hiểm,</span></div>
+        <div id="cap-s20-2" class="clip cap" data-start="129.90" data-duration="1.62" data-track-index="4"><span class="cap-pill">cũng không. Hỏi lương ghi ở đâu,</span></div>
+        <div id="cap-s20-3" class="clip cap" data-start="131.52" data-duration="1.52" data-track-index="4"><span class="cap-pill">Nam chỉ vào miệng ông quản lý.</span></div>
+        <div id="cap-s21-0" class="clip cap" data-start="133.69" data-duration="1.47" data-track-index="4"><span class="cap-pill">Đêm đó Nam không ngủ được.</span></div>
+        <div id="cap-s21-1" class="clip cap" data-start="135.16" data-duration="1.25" data-track-index="4"><span class="cap-pill">Anh nhìn lại ba tháng:</span></div>
+        <div id="cap-s21-2" class="clip cap" data-start="136.41" data-duration="0.79" data-track-index="4"><span class="cap-pill">gầy đi sáu ký,</span></div>
+        <div id="cap-s21-3" class="clip cap" data-start="137.20" data-duration="0.85" data-track-index="4"><span class="cap-pill">nợ hai tín chỉ,</span></div>
+        <div id="cap-s21-4" class="clip cap" data-start="138.05" data-duration="1.64" data-track-index="4"><span class="cap-pill">và ví thì vẫn mỏng như trước.</span></div>
+        <div id="cap-s22-0" class="clip cap" data-start="140.34" data-duration="1.35" data-track-index="4"><span class="cap-pill">Nam làm một việc đơn giản:</span></div>
+        <div id="cap-s22-1" class="clip cap" data-start="141.69" data-duration="1.25" data-track-index="4"><span class="cap-pill">chụp lại bảng chấm công,</span></div>
+        <div id="cap-s22-2" class="clip cap" data-start="142.94" data-duration="2.60" data-track-index="4"><span class="cap-pill">lưu tin nhắn, rồi đi tìm chỗ làm có hợp đồng thật.</span></div>
+        <div id="cap-s23-0" class="clip cap" data-start="146.19" data-duration="0.88" data-track-index="4"><span class="cap-pill">Hôm nộp đơn nghỉ,</span></div>
+        <div id="cap-s23-1" class="clip cap" data-start="147.07" data-duration="1.65" data-track-index="4"><span class="cap-pill">quản lý giữ lại nửa tháng lương.</span></div>
+        <div id="cap-s23-2" class="clip cap" data-start="148.72" data-duration="1.65" data-track-index="4"><span class="cap-pill">Nam chỉ nói: em ghi lại hết rồi,</span></div>
+        <div id="cap-s23-3" class="clip cap" data-start="150.36" data-duration="1.19" data-track-index="4"><span class="cap-pill">em sẽ làm đúng thủ tục.</span></div>
+        <div id="cap-s24-0" class="clip cap" data-start="152.20" data-duration="0.83" data-track-index="4"><span class="cap-pill">Một tháng sau,</span></div>
+        <div id="cap-s24-1" class="clip cap" data-start="153.03" data-duration="2.02" data-track-index="4"><span class="cap-pill">Nam làm ở một quán cà phê thật sự.</span></div>
+        <div id="cap-s24-2" class="clip cap" data-start="155.05" data-duration="1.31" data-track-index="4"><span class="cap-pill">Lương ít hơn một chút,</span></div>
+        <div id="cap-s24-3" class="clip cap" data-start="156.36" data-duration="1.07" data-track-index="4"><span class="cap-pill">nhưng có hợp đồng,</span></div>
+        <div id="cap-s24-4" class="clip cap" data-start="157.43" data-duration="1.49" data-track-index="4"><span class="cap-pill">có bảo hiểm, và ngủ ngon.</span></div>
+        <div id="cap-s25-0" class="clip cap" data-start="159.57" data-duration="0.87" data-track-index="4"><span class="cap-pill">Mẹ gọi: con ơi,</span></div>
+        <div id="cap-s25-1" class="clip cap" data-start="160.44" data-duration="2.08" data-track-index="4"><span class="cap-pill">nay làm ở đâu? Lần này Nam nói thật,</span></div>
+        <div id="cap-s25-2" class="clip cap" data-start="162.52" data-duration="1.85" data-track-index="4"><span class="cap-pill">và nghe tiếng mẹ cười ở đầu dây.</span></div>
+        <div id="cap-s26-0" class="clip cap" data-start="165.02" data-duration="1.83" data-track-index="4"><span class="cap-pill">Ba dấu hiệu quán làm thêm không ổn:</span></div>
+        <div id="cap-s26-1" class="clip cap" data-start="166.85" data-duration="0.79" data-track-index="4"><span class="cap-pill">không hợp đồng,</span></div>
+        <div id="cap-s26-2" class="clip cap" data-start="167.64" data-duration="1.05" data-track-index="4"><span class="cap-pill">lương chỉ nói miệng,</span></div>
+        <div id="cap-s26-3" class="clip cap" data-start="168.68" data-duration="1.94" data-track-index="4"><span class="cap-pill">và phạt vô lý mà không ai giải thích.</span></div>
+        <div id="cap-s27-0" class="clip cap" data-start="171.27" data-duration="1.96" data-track-index="4"><span class="cap-pill">Còn nếu chủ quán bảo ghi thêm cho dày,</span></div>
+        <div id="cap-s27-1" class="clip cap" data-start="173.23" data-duration="0.93" data-track-index="4"><span class="cap-pill">nghĩa là sớm muộn,</span></div>
+        <div id="cap-s27-2" class="clip cap" data-start="174.16" data-duration="2.07" data-track-index="4"><span class="cap-pill">người đứng mũi chịu sào sẽ là chính bạn.</span></div>
+        <div id="cap-s28-0" class="clip cap" data-start="176.88" data-duration="1.13" data-track-index="4"><span class="cap-pill">Kiếm tiền là chuyện lớn.</span></div>
+        <div id="cap-s28-1" class="clip cap" data-start="178.01" data-duration="1.99" data-track-index="4"><span class="cap-pill">Nhưng tương lai của bạn còn lớn hơn nhiều.</span></div>
+      </div>
+      <audio id="vo-s01" class="clip" src="assets/voice/s01.wav" data-start="0.45" data-duration="5.6" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s02" class="clip" src="assets/voice/s02.wav" data-start="6.7" data-duration="6.48" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s03" class="clip" src="assets/voice/s03.wav" data-start="13.83" data-duration="6.4" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s04" class="clip" src="assets/voice/s04.wav" data-start="20.88" data-duration="6.24" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s05" class="clip" src="assets/voice/s05.wav" data-start="27.77" data-duration="7.44" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s06" class="clip" src="assets/voice/s06.wav" data-start="35.86" data-duration="6.8" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s07" class="clip" src="assets/voice/s07.wav" data-start="43.31" data-duration="5.44" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s08" class="clip" src="assets/voice/s08.wav" data-start="49.4" data-duration="5.76" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s09" class="clip" src="assets/voice/s09.wav" data-start="55.81" data-duration="6.48" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s10" class="clip" src="assets/voice/s10.wav" data-start="62.94" data-duration="6.4" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s11" class="clip" src="assets/voice/s11.wav" data-start="69.99" data-duration="5.84" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s12" class="clip" src="assets/voice/s12.wav" data-start="76.48" data-duration="5.92" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s13" class="clip" src="assets/voice/s13.wav" data-start="83.05" data-duration="5.52" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s14" class="clip" src="assets/voice/s14.wav" data-start="89.22" data-duration="6.08" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s15" class="clip" src="assets/voice/s15.wav" data-start="95.95" data-duration="5.36" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s16" class="clip" src="assets/voice/s16.wav" data-start="101.96" data-duration="5.12" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s17" class="clip" src="assets/voice/s17.wav" data-start="107.73" data-duration="5.12" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s18" class="clip" src="assets/voice/s18.wav" data-start="113.5" data-duration="6.48" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s19" class="clip" src="assets/voice/s19.wav" data-start="120.63" data-duration="5.68" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s20" class="clip" src="assets/voice/s20.wav" data-start="126.96" data-duration="6.08" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s21" class="clip" src="assets/voice/s21.wav" data-start="133.69" data-duration="6.0" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s22" class="clip" src="assets/voice/s22.wav" data-start="140.34" data-duration="5.2" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s23" class="clip" src="assets/voice/s23.wav" data-start="146.19" data-duration="5.36" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s24" class="clip" src="assets/voice/s24.wav" data-start="152.2" data-duration="6.72" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s25" class="clip" src="assets/voice/s25.wav" data-start="159.57" data-duration="4.8" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s26" class="clip" src="assets/voice/s26.wav" data-start="165.02" data-duration="5.6" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s27" class="clip" src="assets/voice/s27.wav" data-start="171.27" data-duration="4.96" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s28" class="clip" src="assets/voice/s28.wav" data-start="176.88" data-duration="3.12" data-track-index="2" data-volume="1"></audio>
+      <audio id="music" class="clip" src="assets/music/bed_full.wav" data-start="0" data-duration="184.0" data-track-index="3" data-volume="0.14" data-fade-out="2"></audio>
+      <audio id="sfx-00" class="clip" src="assets/sfx/pop.mp3" data-start="1.96" data-duration="0.72" data-track-index="6" data-volume="0.25"></audio>
+      <audio id="sfx-01" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="3.85" data-duration="2.12" data-track-index="6" data-volume="0.4"></audio>
+      <audio id="sfx-02" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="6.3" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-03" class="clip" src="assets/sfx/pop.mp3" data-start="10.01" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-04" class="clip" src="assets/sfx/pop.mp3" data-start="11.28" data-duration="0.72" data-track-index="6" data-volume="0.25"></audio>
+      <audio id="sfx-05" class="clip" src="assets/sfx/whoosh.mp3" data-start="13.43" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-06" class="clip" src="assets/sfx/pop.mp3" data-start="15.83" data-duration="0.72" data-track-index="6" data-volume="0.25"></audio>
+      <audio id="sfx-07" class="clip" src="assets/sfx/click-soft.mp3" data-start="16.29" data-duration="0.37" data-track-index="7" data-volume="0.3"></audio>
+      <audio id="sfx-08" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="20.48" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-09" class="clip" src="assets/sfx/pop.mp3" data-start="23.03" data-duration="0.72" data-track-index="6" data-volume="0.25"></audio>
+      <audio id="sfx-10" class="clip" src="assets/sfx/pop.mp3" data-start="24.26" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-11" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="24.62" data-duration="2.12" data-track-index="7" data-volume="0.4"></audio>
+      <audio id="sfx-12" class="clip" src="assets/sfx/whoosh.mp3" data-start="27.37" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-13" class="clip" src="assets/sfx/pop.mp3" data-start="30.9" data-duration="0.72" data-track-index="6" data-volume="0.25"></audio>
+      <audio id="sfx-14" class="clip" src="assets/sfx/pop.mp3" data-start="32.37" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-15" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="35.46" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-16" class="clip" src="assets/sfx/pop.mp3" data-start="38.33" data-duration="0.72" data-track-index="6" data-volume="0.25"></audio>
+      <audio id="sfx-17" class="clip" src="assets/sfx/pop.mp3" data-start="40.76" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-18" class="clip" src="assets/sfx/whoosh.mp3" data-start="42.91" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-19" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="43.96" data-duration="2.12" data-track-index="6" data-volume="0.4"></audio>
+      <audio id="sfx-20" class="clip" src="assets/sfx/pop.mp3" data-start="46.55" data-duration="0.72" data-track-index="6" data-volume="0.25"></audio>
+      <audio id="sfx-21" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="49.0" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-22" class="clip" src="assets/sfx/pop.mp3" data-start="50.62" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-23" class="clip" src="assets/sfx/pop.mp3" data-start="51.2" data-duration="0.72" data-track-index="7" data-volume="0.25"></audio>
+      <audio id="sfx-24" class="clip" src="assets/sfx/whoosh.mp3" data-start="55.41" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-25" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="56.28" data-duration="2.12" data-track-index="6" data-volume="0.4"></audio>
+      <audio id="sfx-26" class="clip" src="assets/sfx/pop.mp3" data-start="57.03" data-duration="0.72" data-track-index="7" data-volume="0.25"></audio>
+      <audio id="sfx-27" class="clip" src="assets/sfx/pop.mp3" data-start="58.53" data-duration="0.72" data-track-index="6" data-volume="0.25"></audio>
+      <audio id="sfx-28" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="62.54" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-29" class="clip" src="assets/sfx/pop.mp3" data-start="63.65" data-duration="0.72" data-track-index="6" data-volume="0.25"></audio>
+      <audio id="sfx-30" class="clip" src="assets/sfx/pop.mp3" data-start="64.92" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-31" class="clip" src="assets/sfx/whoosh.mp3" data-start="69.59" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-32" class="clip" src="assets/sfx/pop.mp3" data-start="71.77" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-33" class="clip" src="assets/sfx/pop.mp3" data-start="73.63" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-34" class="clip" src="assets/sfx/pop.mp3" data-start="73.93" data-duration="0.72" data-track-index="7" data-volume="0.25"></audio>
+      <audio id="sfx-35" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="76.08" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-36" class="clip" src="assets/sfx/pop.mp3" data-start="78.78" data-duration="0.72" data-track-index="6" data-volume="0.25"></audio>
+      <audio id="sfx-37" class="clip" src="assets/sfx/pop.mp3" data-start="80.2" data-duration="0.72" data-track-index="6" data-volume="0.25"></audio>
+      <audio id="sfx-38" class="clip" src="assets/sfx/whoosh.mp3" data-start="82.65" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-39" class="clip" src="assets/sfx/click-soft.mp3" data-start="85.47" data-duration="0.37" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-40" class="clip" src="assets/sfx/pop.mp3" data-start="85.77" data-duration="0.72" data-track-index="7" data-volume="0.25"></audio>
+      <audio id="sfx-41" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="88.82" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-42" class="clip" src="assets/sfx/click-soft.mp3" data-start="90.45" data-duration="0.37" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-43" class="clip" src="assets/sfx/pop.mp3" data-start="92.5" data-duration="0.72" data-track-index="6" data-volume="0.25"></audio>
+      <audio id="sfx-44" class="clip" src="assets/sfx/whoosh.mp3" data-start="95.55" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-45" class="clip" src="assets/sfx/pop.mp3" data-start="98.12" data-duration="0.72" data-track-index="6" data-volume="0.25"></audio>
+      <audio id="sfx-46" class="clip" src="assets/sfx/pop.mp3" data-start="99.11" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-47" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="101.56" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-48" class="clip" src="assets/sfx/click-soft.mp3" data-start="103.76" data-duration="0.37" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-49" class="clip" src="assets/sfx/whoosh.mp3" data-start="107.33" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-50" class="clip" src="assets/sfx/pop.mp3" data-start="109.23" data-duration="0.72" data-track-index="6" data-volume="0.25"></audio>
+      <audio id="sfx-51" class="clip" src="assets/sfx/click-soft.mp3" data-start="110.05" data-duration="0.37" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-52" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="113.1" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-53" class="clip" src="assets/sfx/notification.mp3" data-start="114.45" data-duration="2.46" data-track-index="6" data-volume="0.25"></audio>
+      <audio id="sfx-54" class="clip" src="assets/sfx/notification.mp3" data-start="116.88" data-duration="2.46" data-track-index="7" data-volume="0.25"></audio>
+      <audio id="sfx-55" class="clip" src="assets/sfx/notification.mp3" data-start="117.18" data-duration="2.46" data-track-index="6" data-volume="0.25"></audio>
+      <audio id="sfx-56" class="clip" src="assets/sfx/whoosh.mp3" data-start="120.23" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-57" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="121.69" data-duration="2.12" data-track-index="6" data-volume="0.4"></audio>
+      <audio id="sfx-58" class="clip" src="assets/sfx/pop.mp3" data-start="123.04" data-duration="0.72" data-track-index="7" data-volume="0.25"></audio>
+      <audio id="sfx-59" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="126.56" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-60" class="clip" src="assets/sfx/click-soft.mp3" data-start="127.6" data-duration="0.37" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-61" class="clip" src="assets/sfx/whoosh.mp3" data-start="133.29" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-62" class="clip" src="assets/sfx/click-soft.mp3" data-start="135.87" data-duration="0.37" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-63" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="139.94" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-64" class="clip" src="assets/sfx/click-soft.mp3" data-start="141.72" data-duration="0.37" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-65" class="clip" src="assets/sfx/whoosh.mp3" data-start="145.79" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-66" class="clip" src="assets/sfx/pop.mp3" data-start="147.49" data-duration="0.72" data-track-index="6" data-volume="0.25"></audio>
+      <audio id="sfx-67" class="clip" src="assets/sfx/pop.mp3" data-start="149.05" data-duration="0.72" data-track-index="6" data-volume="0.25"></audio>
+      <audio id="sfx-68" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="151.8" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-69" class="clip" src="assets/sfx/click-soft.mp3" data-start="156.12" data-duration="0.37" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-70" class="clip" src="assets/sfx/whoosh.mp3" data-start="159.17" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-71" class="clip" src="assets/sfx/notification.mp3" data-start="160.47" data-duration="2.46" data-track-index="6" data-volume="0.25"></audio>
+      <audio id="sfx-72" class="clip" src="assets/sfx/notification.mp3" data-start="161.57" data-duration="2.46" data-track-index="7" data-volume="0.25"></audio>
+      <audio id="sfx-73" class="clip" src="assets/sfx/notification.mp3" data-start="161.87" data-duration="2.46" data-track-index="8" data-volume="0.25"></audio>
+      <audio id="sfx-74" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="164.62" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-75" class="clip" src="assets/sfx/click-soft.mp3" data-start="165.22" data-duration="0.37" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-76" class="clip" src="assets/sfx/whoosh.mp3" data-start="170.87" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-77" class="clip" src="assets/sfx/pop.mp3" data-start="172.33" data-duration="0.72" data-track-index="6" data-volume="0.25"></audio>
+      <audio id="sfx-78" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="174.03" data-duration="2.12" data-track-index="6" data-volume="0.4"></audio>
+      <audio id="sfx-79" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="176.48" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-80" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="177.08" data-duration="0.57" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-81" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="178.32" data-duration="0.57" data-track-index="6" data-volume="0.3"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      
+      tl.fromTo("#clk-0", { y: 0, opacity: 1 }, { y: 0, opacity: 1, duration: 0.3, ease: "power2.out" }, 0.00);      tl.fromTo("#clk-0", { y: 0, opacity: 1 }, { y: -46, opacity: 0, duration: 0.3, ease: "power2.in", immediateRender: false }, 6.47);      tl.fromTo("#clk-1", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power2.out" }, 6.62);      tl.fromTo("#clk-1", { y: 0, opacity: 1 }, { y: -46, opacity: 0, duration: 0.3, ease: "power2.in", immediateRender: false }, 13.61);      tl.fromTo("#clk-2", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power2.out" }, 13.76);      tl.fromTo("#clk-2", { y: 0, opacity: 1 }, { y: -46, opacity: 0, duration: 0.3, ease: "power2.in", immediateRender: false }, 20.66);      tl.fromTo("#clk-3", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power2.out" }, 20.80);      tl.fromTo("#clk-3", { y: 0, opacity: 1 }, { y: -46, opacity: 0, duration: 0.3, ease: "power2.in", immediateRender: false }, 27.55);      tl.fromTo("#clk-4", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power2.out" }, 27.70);      tl.fromTo("#clk-4", { y: 0, opacity: 1 }, { y: -46, opacity: 0, duration: 0.3, ease: "power2.in", immediateRender: false }, 35.63);      tl.fromTo("#clk-5", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power2.out" }, 35.78);      tl.fromTo("#clk-5", { y: 0, opacity: 1 }, { y: -46, opacity: 0, duration: 0.3, ease: "power2.in", immediateRender: false }, 43.09);      tl.fromTo("#clk-6", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power2.out" }, 43.23);      tl.fromTo("#clk-6", { y: 0, opacity: 1 }, { y: -46, opacity: 0, duration: 0.3, ease: "power2.in", immediateRender: false }, 49.18);      tl.fromTo("#clk-7", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power2.out" }, 49.33);      tl.fromTo("#clk-7", { y: 0, opacity: 1 }, { y: -46, opacity: 0, duration: 0.3, ease: "power2.in", immediateRender: false }, 55.59);      tl.fromTo("#clk-8", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power2.out" }, 55.73);      tl.fromTo("#clk-8", { y: 0, opacity: 1 }, { y: -46, opacity: 0, duration: 0.3, ease: "power2.in", immediateRender: false }, 62.72);      tl.fromTo("#clk-9", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power2.out" }, 62.87);      tl.fromTo("#clk-9", { y: 0, opacity: 1 }, { y: -46, opacity: 0, duration: 0.3, ease: "power2.in", immediateRender: false }, 69.77);      tl.fromTo("#clk-10", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power2.out" }, 69.92);      tl.fromTo("#clk-10", { y: 0, opacity: 1 }, { y: -46, opacity: 0, duration: 0.3, ease: "power2.in", immediateRender: false }, 76.25);      tl.fromTo("#clk-11", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power2.out" }, 76.41);      tl.fromTo("#clk-11", { y: 0, opacity: 1 }, { y: -46, opacity: 0, duration: 0.3, ease: "power2.in", immediateRender: false }, 82.82);      tl.fromTo("#clk-12", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power2.out" }, 82.97);      tl.fromTo("#clk-12", { y: 0, opacity: 1 }, { y: -46, opacity: 0, duration: 0.3, ease: "power2.in", immediateRender: false }, 88.99);      tl.fromTo("#clk-13", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power2.out" }, 89.14);      tl.fromTo("#clk-13", { y: 0, opacity: 1 }, { y: -46, opacity: 0, duration: 0.3, ease: "power2.in", immediateRender: false }, 95.72);      tl.fromTo("#clk-14", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power2.out" }, 95.88);      tl.fromTo("#clk-14", { y: 0, opacity: 1 }, { y: -46, opacity: 0, duration: 0.3, ease: "power2.in", immediateRender: false }, 101.73);      tl.fromTo("#clk-15", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power2.out" }, 101.89);      tl.fromTo("#clk-15", { y: 0, opacity: 1 }, { y: -46, opacity: 0, duration: 0.3, ease: "power2.in", immediateRender: false }, 107.50);      tl.fromTo("#clk-16", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power2.out" }, 107.66);      tl.fromTo("#clk-16", { y: 0, opacity: 1 }, { y: -46, opacity: 0, duration: 0.3, ease: "power2.in", immediateRender: false }, 113.27);      tl.fromTo("#clk-17", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power2.out" }, 113.42);      tl.fromTo("#clk-17", { y: 0, opacity: 1 }, { y: -46, opacity: 0, duration: 0.3, ease: "power2.in", immediateRender: false }, 120.41);      tl.fromTo("#clk-18", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power2.out" }, 120.56);      tl.fromTo("#clk-18", { y: 0, opacity: 1 }, { y: -46, opacity: 0, duration: 0.3, ease: "power2.in", immediateRender: false }, 126.73);      tl.fromTo("#clk-19", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power2.out" }, 126.89);      tl.fromTo("#clk-19", { y: 0, opacity: 1 }, { y: -46, opacity: 0, duration: 0.3, ease: "power2.in", immediateRender: false }, 133.47);      tl.fromTo("#clk-20", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power2.out" }, 133.62);      tl.fromTo("#clk-20", { y: 0, opacity: 1 }, { y: -46, opacity: 0, duration: 0.3, ease: "power2.in", immediateRender: false }, 140.11);      tl.fromTo("#clk-21", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power2.out" }, 140.26);      tl.fromTo("#clk-21", { y: 0, opacity: 1 }, { y: -46, opacity: 0, duration: 0.3, ease: "power2.in", immediateRender: false }, 145.97);      tl.fromTo("#clk-22", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power2.out" }, 146.12);      tl.fromTo("#clk-22", { y: 0, opacity: 1 }, { y: -46, opacity: 0, duration: 0.3, ease: "power2.in", immediateRender: false }, 151.97);      tl.fromTo("#clk-23", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power2.out" }, 152.12);      tl.fromTo("#clk-23", { y: 0, opacity: 1 }, { y: -46, opacity: 0, duration: 0.3, ease: "power2.in", immediateRender: false }, 159.34);      tl.fromTo("#clk-24", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power2.out" }, 159.50);      tl.fromTo("#clk-24", { y: 0, opacity: 1 }, { y: -46, opacity: 0, duration: 0.3, ease: "power2.in", immediateRender: false }, 164.79);      tl.fromTo("#clk-25", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power2.out" }, 164.94);      tl.fromTo("#clk-25", { y: 0, opacity: 1 }, { y: -46, opacity: 0, duration: 0.3, ease: "power2.in", immediateRender: false }, 171.04);      tl.fromTo("#clk-26", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power2.out" }, 171.19);      tl.fromTo("#clk-26", { y: 0, opacity: 1 }, { y: -46, opacity: 0, duration: 0.3, ease: "power2.in", immediateRender: false }, 176.66);      tl.fromTo("#clk-27", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power2.out" }, 176.81);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,188 @@
+{
+  "total": 181.74,
+  "scenes": [
+    {
+      "id": "s01",
+      "clock": "Hook",
+      "voice": "assets/voice/s01.wav",
+      "start": 0.4,
+      "voice_duration": 6.0
+    },
+    {
+      "id": "s02",
+      "clock": "Mở đầu",
+      "voice": "assets/voice/s02.wav",
+      "start": 6.75,
+      "voice_duration": 7.36
+    },
+    {
+      "id": "s03",
+      "clock": "Bức tranh lớn",
+      "voice": "assets/voice/s03.wav",
+      "start": 14.46,
+      "voice_duration": 6.72
+    },
+    {
+      "id": "s04",
+      "clock": "Bức tranh lớn",
+      "voice": "assets/voice/s04.wav",
+      "start": 21.53,
+      "voice_duration": 6.16
+    },
+    {
+      "id": "s05",
+      "clock": "Bức tranh lớn",
+      "voice": "assets/voice/s05.wav",
+      "start": 28.04,
+      "voice_duration": 6.72
+    },
+    {
+      "id": "s06",
+      "clock": "Bước 1",
+      "voice": "assets/voice/s06.wav",
+      "start": 35.11,
+      "voice_duration": 6.16
+    },
+    {
+      "id": "s07",
+      "clock": "Làm app",
+      "voice": "assets/voice/s07.wav",
+      "start": 41.62,
+      "voice_duration": 8.48
+    },
+    {
+      "id": "s08",
+      "clock": "Làm app",
+      "voice": "assets/voice/s08.wav",
+      "start": 50.45,
+      "voice_duration": 7.36
+    },
+    {
+      "id": "s09",
+      "clock": "Làm app",
+      "voice": "assets/voice/s09.wav",
+      "start": 58.16,
+      "voice_duration": 5.44
+    },
+    {
+      "id": "s10",
+      "clock": "Làm app",
+      "voice": "assets/voice/s10.wav",
+      "start": 63.95,
+      "voice_duration": 7.12
+    },
+    {
+      "id": "s11",
+      "clock": "Máy chủ",
+      "voice": "assets/voice/s11.wav",
+      "start": 71.42,
+      "voice_duration": 7.84
+    },
+    {
+      "id": "s12",
+      "clock": "Máy chủ",
+      "voice": "assets/voice/s12.wav",
+      "start": 79.61,
+      "voice_duration": 6.24
+    },
+    {
+      "id": "s13",
+      "clock": "Kho dữ liệu",
+      "voice": "assets/voice/s13.wav",
+      "start": 86.2,
+      "voice_duration": 6.48
+    },
+    {
+      "id": "s14",
+      "clock": "Làm nhanh",
+      "voice": "assets/voice/s14.wav",
+      "start": 93.03,
+      "voice_duration": 6.64
+    },
+    {
+      "id": "s15",
+      "clock": "Nguyên tắc",
+      "voice": "assets/voice/s15.wav",
+      "start": 100.02,
+      "voice_duration": 6.16
+    },
+    {
+      "id": "s16",
+      "clock": "Nguyên tắc",
+      "voice": "assets/voice/s16.wav",
+      "start": 106.53,
+      "voice_duration": 7.12
+    },
+    {
+      "id": "s17",
+      "clock": "Tên miền",
+      "voice": "assets/voice/s17.wav",
+      "start": 114.0,
+      "voice_duration": 7.12
+    },
+    {
+      "id": "s18",
+      "clock": "Tên miền",
+      "voice": "assets/voice/s18.wav",
+      "start": 121.47,
+      "voice_duration": 5.12
+    },
+    {
+      "id": "s19",
+      "clock": "Phí cửa hàng",
+      "voice": "assets/voice/s19.wav",
+      "start": 126.94,
+      "voice_duration": 7.28
+    },
+    {
+      "id": "s20",
+      "clock": "Phí cửa hàng",
+      "voice": "assets/voice/s20.wav",
+      "start": 134.57,
+      "voice_duration": 7.04
+    },
+    {
+      "id": "s21",
+      "clock": "Kiểm thử",
+      "voice": "assets/voice/s21.wav",
+      "start": 141.96,
+      "voice_duration": 6.16
+    },
+    {
+      "id": "s22",
+      "clock": "Nộp app",
+      "voice": "assets/voice/s22.wav",
+      "start": 148.47,
+      "voice_duration": 8.08
+    },
+    {
+      "id": "s23",
+      "clock": "Sau ra mắt",
+      "voice": "assets/voice/s23.wav",
+      "start": 156.9,
+      "voice_duration": 7.68
+    },
+    {
+      "id": "s24",
+      "clock": "Tóm lại",
+      "voice": "assets/voice/s24.wav",
+      "start": 164.93,
+      "voice_duration": 5.36
+    },
+    {
+      "id": "s25",
+      "clock": "Cuối",
+      "voice": "assets/voice/s25.wav",
+      "start": 170.64,
+      "voice_duration": 6.48
+    },
+    {
+      "id": "s26",
+      "clock": "Hết",
+      "voice": "assets/voice/s26.wav",
+      "start": 177.47,
+      "voice_duration": 2.72
+    }
+  ],
+  "image_model": null
+}

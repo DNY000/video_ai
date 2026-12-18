@@ -1,0 +1,438 @@
+{
+  "title": "Một ngày của anh pha chế ở quán bar",
+  "aspect": "16:9",
+  "badge_label": "Pha chế · quán bar",
+  "voice": {
+    "engine": "vieneu",
+    "preset": "Thiện Minh",
+    "ref_audio": null
+  },
+  "voice_samples": [],
+  "image_style": "masterpiece, high score, great score, absurdres, 2d illustration, flat color, clean lineart, cel shading, cozy interior, warm amber and deep teal color palette, soft lighting",
+  "image_negative": "text, letters, words, watermark, signature, logo, photo, realistic, 3d, lowres, bad anatomy, bad hands, extra digits, worst quality, low quality, blurry, cropped",
+  "image_seeds": [
+    7,
+    19
+  ],
+  "music_prompt": "smooth jazzy lo-fi lounge, brushed drums, warm upright bass, soft piano, 85 bpm, late night bar mood, no vocals",
+  "scenes": [
+    {
+      "id": "s01",
+      "clock": "21:30",
+      "narration": "Một ly cốc-tai chỉ mất ba mươi giây để pha. Vậy tại sao anh Khải, người pha chế, đã đến quán từ ba giờ chiều?",
+      "image": "wide shot, cocktail bar at night, 1boy, bartender, black vest, white shirt, from behind, shaking a cocktail shaker, crowded bar counter, warm amber lights, bottles on shelves, blue shadows",
+      "overlay": {
+        "kind": "stat",
+        "value": "30 giây",
+        "label": "để pha một ly",
+        "sub": "con số minh hoạ",
+        "at": [
+          "ba mươi giây",
+          "ba giờ chiều"
+        ]
+      }
+    },
+    {
+      "id": "s02",
+      "clock": "15:00",
+      "narration": "Ba giờ chiều, quán còn đóng cửa. Anh Khải mở khoá, bật đèn quầy, và việc đầu tiên anh làm là rửa tay thật kỹ, như một đầu bếp vào bếp.",
+      "image": "1boy, bartender, black vest, from behind, unlocking a glass door of a closed bar in the afternoon, golden sunlight, stools upside down on tables, empty quiet street",
+      "overlay": {
+        "kind": "none"
+      }
+    },
+    {
+      "id": "s03",
+      "clock": "15:30",
+      "narration": "Xi-rô là linh hồn của ly cốc-tai. Anh đun đường, thả vỏ cam, vài lát gừng, rồi để nguội, mỗi mẻ đều phải đúng một công thức.",
+      "image": "close-up, saucepan of simmering syrup on a stove, orange peel and ginger slices, rising steam, warm kitchen light, wooden counter, glass jars in the background",
+      "overlay": {
+        "kind": "steps",
+        "steps": [
+          "Đun đường",
+          "Thả vỏ cam",
+          "Thêm gừng",
+          "Để nguội"
+        ],
+        "at": [
+          "đun đường",
+          "vỏ cam",
+          "vài lát gừng",
+          "để nguội"
+        ]
+      }
+    },
+    {
+      "id": "s04",
+      "clock": "16:30",
+      "narration": "Bốn rưỡi chiều, anh vắt chanh tươi, cắt cam, đập đá cho thật trong. Khách chỉ thấy một ly đẹp, còn anh thì nhớ từng bước phía sau.",
+      "image": "1boy, bartender, black vest, white shirt, squeezing fresh lemon, orange slices on a cutting board, crushed ice in a steel bowl, bar counter, warm afternoon light",
+      "overlay": {
+        "kind": "bars",
+        "title": "Chuẩn bị trước giờ mở cửa (minh hoạ)",
+        "items": [
+          {
+            "label": "Chanh",
+            "value": 100
+          },
+          {
+            "label": "Cam",
+            "value": 100
+          },
+          {
+            "label": "Đá",
+            "value": 70
+          }
+        ],
+        "unit": "%",
+        "at": [
+          "vắt chanh",
+          "cắt cam",
+          "đập đá"
+        ]
+      }
+    },
+    {
+      "id": "s05",
+      "clock": "17:30",
+      "narration": "Năm rưỡi, cả đội họp ngắn. Hôm nay có một món mới trong thực đơn, và anh phải chắc mọi người đều biết kể câu chuyện của nó cho khách.",
+      "image": "small team of bar staff in black vests standing around the bar counter, from behind, listening to the head bartender, glasses and bottles, warm pre-opening light",
+      "overlay": {
+        "kind": "bullets",
+        "title": "Món mới (minh hoạ)",
+        "items": [
+          "Tên: Hoàng hôn Sài Gòn",
+          "Vị: cam, gừng, chút khói",
+          "Chuyện: một buổi chiều chậm lại"
+        ],
+        "at": [
+          "món mới",
+          "",
+          "câu chuyện"
+        ]
+      }
+    },
+    {
+      "id": "s06",
+      "clock": "17:50",
+      "narration": "Trước khi mở cửa, anh đứng sau quầy và pha thử đúng một ly cho chính mình. Nếu anh còn thấy chưa ổn, khách cũng sẽ thấy như vậy.",
+      "image": "1boy, bartender, from behind, tasting a cocktail alone at the empty bar counter before opening, glass in hand, dim warm lights, quiet mood",
+      "overlay": {
+        "kind": "none"
+      }
+    },
+    {
+      "id": "s07",
+      "clock": "18:00",
+      "narration": "Sáu giờ, quán mở cửa. Những khách đầu tiên thường đến một mình, ngồi gần quầy, và muốn nói chuyện với người pha chế hơn là với ai khác.",
+      "image": "bar opening time, first customer sitting alone at the counter near the bartender, 1boy, bartender, black vest, warm amber pendant lights, evening, cozy interior",
+      "overlay": {
+        "kind": "none"
+      }
+    },
+    {
+      "id": "s08",
+      "clock": "19:00",
+      "narration": "Bảy giờ, phiếu gọi món bắt đầu dồn lại. Mỗi ly một công thức, mỗi khách một sở thích: ít ngọt, nhiều đá, không cồn, thêm chanh.",
+      "image": "close-up of paper order slips lined up on the bar rail, cocktail glasses and bottles blurred behind, a bartender hand reaching for one, warm light",
+      "overlay": {
+        "kind": "notification",
+        "from": "Phiếu số 12",
+        "text": "Một ly ít ngọt, nhiều đá, không cồn",
+        "highlight": "không cồn",
+        "at": [
+          "không cồn"
+        ],
+        "app": "12"
+      }
+    },
+    {
+      "id": "s09",
+      "clock": "19:30",
+      "narration": "Một khách mới hỏi: anh ơi, em không biết uống gì. Anh hỏi lại ba câu nhỏ: thích ngọt hay chua, nhẹ hay mạnh, và hôm nay vui hay mệt.",
+      "image": "new customer sitting at the bar counter asking the bartender for advice, 1boy, bartender, black vest, leaning forward listening, cocktail menu shelf blurred, cozy warm lights",
+      "overlay": {
+        "kind": "bullets",
+        "title": "Ba câu hỏi để chọn ly",
+        "items": [
+          "Ngọt hay chua?",
+          "Nhẹ hay mạnh?",
+          "Hôm nay vui hay mệt?"
+        ],
+        "at": [
+          "thích ngọt",
+          "nhẹ hay mạnh",
+          "hôm nay vui"
+        ]
+      }
+    },
+    {
+      "id": "s10",
+      "clock": "20:00",
+      "narration": "Tám giờ, tiếng bình lắc vang lên đều đặn. Anh đếm nhịp trong đầu: lắc mười lăm giây, lọc, rót, và đặt lên quầy thật nhẹ.",
+      "image": "close-up, bartender hands shaking a silver cocktail shaker, motion lines, ice, glasses lined up on the counter, warm amber backlight",
+      "overlay": {
+        "kind": "steps",
+        "steps": [
+          "Lắc",
+          "Lọc",
+          "Rót",
+          "Đặt lên quầy"
+        ],
+        "at": [
+          "lắc mười lăm",
+          "lọc",
+          "rót",
+          "đặt lên quầy"
+        ]
+      }
+    },
+    {
+      "id": "s11",
+      "clock": "20:20",
+      "narration": "Anh cũng chọn nhạc cho quán. Lúc sớm chậm và nhẹ, lúc đông thì nhịp mạnh hơn, và gần đóng cửa thì quay về những bản quen thuộc.",
+      "image": "record player and vinyl records on a shelf behind the bar, small speakers, bartender hand adjusting the volume, warm dim lights, evening mood",
+      "overlay": {
+        "kind": "steps",
+        "steps": [
+          "Sớm: chậm, nhẹ",
+          "Đông: nhịp mạnh",
+          "Khuya: bản quen"
+        ],
+        "at": [
+          "Lúc sớm",
+          "lúc đông",
+          "gần đóng cửa"
+        ]
+      }
+    },
+    {
+      "id": "s12",
+      "clock": "20:45",
+      "narration": "Có một cô khách quen, tuần nào cũng gọi cùng một ly. Hôm nay cô ấy gọi món khác, và anh Khải hiểu ngay là có chuyện gì đó.",
+      "image": "young woman regular customer sitting alone at the end of the bar counter, looking down, cocktail glass in front of her, bartender in the background wiping a glass, melancholy blue and amber lights",
+      "overlay": {
+        "kind": "compare",
+        "left": {
+          "title": "Mọi tuần",
+          "items": [
+            "Gọi ly quen",
+            "Cười, nói chuyện"
+          ]
+        },
+        "right": {
+          "title": "Hôm nay",
+          "items": [
+            "Gọi món lạ",
+            "Ngồi im lặng"
+          ]
+        },
+        "at": [
+          "tuần nào cũng",
+          "Hôm nay"
+        ]
+      }
+    },
+    {
+      "id": "s13",
+      "clock": "21:15",
+      "narration": "Anh không hỏi nhiều. Anh đặt xuống một ly nước lọc cạnh ly cốc-tai, rồi lau quầy thật chậm, như một cách nói: tôi ở đây nếu cô cần.",
+      "image": "bartender placing a glass of water next to a cocktail in front of a quiet customer, wiping the counter slowly, soft warm light, empathetic mood, 1boy, black vest, side view",
+      "overlay": {
+        "kind": "quote",
+        "text": "Có những ly không cần thêm đá, chỉ cần thêm một người biết lắng nghe.",
+        "source": "Anh Khải (nhân vật hư cấu)",
+        "at": [
+          "Anh không hỏi nhiều",
+          "tôi ở đây"
+        ]
+      }
+    },
+    {
+      "id": "s14",
+      "clock": "21:45",
+      "narration": "Một nhóm bạn đặt món không có trong thực đơn. Anh Khải nghĩ một giây, rồi pha thử từ những thứ có sẵn, và cả nhóm gọi thêm hai vòng.",
+      "image": "group of friends laughing at a table in a bar, cocktail glasses, bartender in the background preparing drinks, lively warm lights, evening",
+      "overlay": {
+        "kind": "stat",
+        "value": "2 vòng",
+        "label": "cả nhóm gọi thêm",
+        "sub": "minh hoạ",
+        "at": [
+          "pha thử",
+          "gọi thêm"
+        ]
+      }
+    },
+    {
+      "id": "s15",
+      "clock": "22:00",
+      "narration": "Mười giờ đêm, quầy kín người. Mười phiếu cùng lúc, hai tay không nghỉ, và anh vẫn mỉm cười như thể đây là ly đầu tiên trong ngày.",
+      "image": "crowded bar counter at night, many customers, 1boy bartender in black vest working fast with both hands, glasses and bottles, motion blur lines, warm amber and blue lights",
+      "overlay": {
+        "kind": "bars",
+        "title": "Số phiếu trên quầy (minh hoạ)",
+        "items": [
+          {
+            "label": "18 giờ",
+            "value": 2
+          },
+          {
+            "label": "20 giờ",
+            "value": 6
+          },
+          {
+            "label": "21 giờ",
+            "value": 9
+          },
+          {
+            "label": "22 giờ",
+            "value": 14
+          }
+        ],
+        "unit": " phiếu"
+      }
+    },
+    {
+      "id": "s16",
+      "clock": "22:30",
+      "narration": "Mười giờ rưỡi, anh lỡ tay làm đổ một ly. Anh không bực, chỉ lặng lẽ pha lại, vì khách đang chờ và ly thứ hai phải đẹp hơn ly đầu.",
+      "image": "spilled cocktail on the bar counter with a puddle of liquid, bartender hand grabbing a cloth, another glass ready beside it, warm light, close-up, dynamic",
+      "overlay": {
+        "kind": "none"
+      }
+    },
+    {
+      "id": "s17",
+      "clock": "23:00",
+      "narration": "Mười một giờ, đá sắp hết. Anh chạy xuống kho, bê thùng đá lên, vì thiếu đá giữa đêm đông khách là chuyện không được phép xảy ra.",
+      "image": "1boy, bartender, black vest, carrying a heavy bucket of ice up a staircase from a storage room, bar behind him, tired but determined, cool blue light from storage contrasting warm bar light",
+      "overlay": {
+        "kind": "stat",
+        "value": "20%",
+        "label": "đá còn lại trong quầy",
+        "sub": "con số minh hoạ",
+        "at": [
+          "đá sắp hết"
+        ]
+      }
+    },
+    {
+      "id": "s18",
+      "clock": "23:30",
+      "narration": "Một bạn pha chế mới đứng cạnh anh, tay còn run. Anh chỉ cách cầm bình lắc, cách đếm nhịp, và nói ai cũng làm hỏng vài ly trước khi làm đúng.",
+      "image": "young bartender trainee holding a cocktail shaker with trembling hands, senior bartender 1boy in black vest guiding from behind, warm lights, bar counter",
+      "overlay": {
+        "kind": "bullets",
+        "title": "Ba điều anh dặn",
+        "items": [
+          "Cầm chắc, lắc đều",
+          "Đếm nhịp",
+          "Hỏng thì pha lại"
+        ],
+        "at": [
+          "cầm bình lắc",
+          "đếm nhịp",
+          "làm hỏng"
+        ]
+      }
+    },
+    {
+      "id": "s19",
+      "clock": "00:00",
+      "narration": "Nửa đêm, tiếng nhạc nhỏ dần. Anh gõ nhẹ vào chuông nhỏ trên quầy, báo cho khách biết còn nửa tiếng để gọi ly cuối.",
+      "image": "small brass bell on the bar counter, hand gently tapping it, dim warm lights, customers blurred in the background, late night, close-up",
+      "overlay": {
+        "kind": "notification",
+        "from": "Quầy bar",
+        "text": "Còn nửa tiếng để gọi ly cuối nhé!",
+        "highlight": "ly cuối",
+        "at": [
+          "gọi ly cuối"
+        ],
+        "app": "B"
+      }
+    },
+    {
+      "id": "s20",
+      "clock": "00:30",
+      "narration": "Ly cuối cùng của đêm thường là ly khó pha nhất. Khách muốn nó thật đặc biệt, và anh cũng muốn nó là ly nhớ nhất trong cả buổi tối.",
+      "image": "last cocktail of the night poured into a coupe glass with an orange peel garnish, bar counter, dark background, warm glow, close-up",
+      "overlay": {
+        "kind": "none"
+      }
+    },
+    {
+      "id": "s21",
+      "clock": "01:00",
+      "narration": "Một giờ sáng, khách cuối cùng ra về, để lại một câu cảm ơn và một ly đã cạn sạch. Với anh Khải, đó là lời khen đẹp nhất.",
+      "image": "empty cocktail glass on the bar counter with a folded napkin, last customers leaving through the door in the background, warm light, late night, quiet",
+      "overlay": {
+        "kind": "none"
+      }
+    },
+    {
+      "id": "s22",
+      "clock": "01:30",
+      "narration": "Nhưng ngày chưa hết. Quầy phải được lau sạch, dụng cụ phải được rửa, và chai nào cũng phải về đúng chỗ, để ngày mai có thể bắt đầu lại.",
+      "image": "1boy, bartender, wiping the bar counter and washing glasses, bottles being placed back on shelves, empty bar late at night, warm lamp light",
+      "overlay": {
+        "kind": "bullets",
+        "title": "Dọn quầy trước khi về",
+        "items": [
+          "Lau sạch quầy",
+          "Rửa dụng cụ",
+          "Xếp chai về chỗ cũ"
+        ],
+        "at": [
+          "lau sạch",
+          "rửa",
+          "về đúng chỗ"
+        ]
+      }
+    },
+    {
+      "id": "s23",
+      "clock": "02:00",
+      "narration": "Hai giờ sáng, anh ghi sổ: đã dùng bao nhiêu chanh, bao nhiêu đá, chai nào sắp hết, và món mới hôm nay bán được bao nhiêu ly.",
+      "image": "1boy, bartender, sitting at the end of the bar counter writing in a notebook under a small warm lamp, empty stools, late night, quiet",
+      "overlay": {
+        "kind": "terminal",
+        "lines": [
+          "Hoàng hôn Sài Gòn: 46 ly (minh hoạ)",
+          "Chanh còn lại: 6 quả",
+          "Cần đặt thêm: đá, gừng"
+        ],
+        "at": [
+          "bán được",
+          "bao nhiêu chanh",
+          "sắp hết"
+        ]
+      }
+    },
+    {
+      "id": "s24",
+      "clock": "02:30",
+      "narration": "Hai rưỡi, anh khoá cửa. Tay còn thoang thoảng mùi cam và gừng, và anh thấy mình hơi mệt, nhưng là kiểu mệt của người vừa làm tốt một việc.",
+      "image": "1boy, bartender, from behind, locking the glass door of the bar at night, empty street, soft streetlight, rain reflections, calm",
+      "overlay": {
+        "kind": "none"
+      }
+    },
+    {
+      "id": "s25",
+      "clock": "02:45",
+      "narration": "Vậy là bạn biết rồi: một ly cốc-tai chỉ mất ba mươi giây để pha, còn phía sau nó là mười hai tiếng làm việc của một người.",
+      "image": "single cocktail glass with an orange peel on a polished bar counter, warm amber bokeh lights in the background, cozy, quiet",
+      "overlay": {
+        "kind": "claim",
+        "text": "Ba mươi giây trên quầy. Mười hai tiếng phía sau."
+      }
+    }
+  ],
+  "image_model": "cagliostrolab/animagine-xl-4.0",
+  "image_scheduler": "euler_a",
+  "image_steps": 28,
+  "image_guidance": 5.0,
+  "tail": 4.0
+}

@@ -1,0 +1,22 @@
+# Dependencies & virtual environments
+node_modules/
+.venv/
+
+# Rendered outputs & build/cache directories
+renders/
+.colab_build/
+.colab_out/
+.kaggle_build/
+.kaggle_out/
+.hyperframes/
+.logs/
+.tmp/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Secrets & credentials
+.secrets/
+.env
+.env.*

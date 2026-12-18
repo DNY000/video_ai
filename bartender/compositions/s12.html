@@ -1,0 +1,33 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Inter", sans-serif; color: #f4f6fa; background: #0b0f17; }
+    .wrap { position: absolute; inset: 0; }
+    .cam { position: absolute; left: -60px; top: -34px; width: 2040px; height: 1148px; }
+    .cam img { position: absolute; left: 0; top: 0; width: 2040px; height: 1148px; object-fit: cover; }
+    .scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,9,15,0.55) 0%, rgba(6,9,15,0.05) 32%, rgba(6,9,15,0.10) 62%, rgba(6,9,15,0.72) 100%); }
+    .card { position: absolute; background: rgba(12,16,24,0.86); border: 1px solid rgba(255,255,255,0.12); border-radius: 28px; box-shadow: 0 30px 80px rgba(0,0,0,0.45); }
+    .mono { font-family: "JetBrains Mono", monospace; }
+    .muted { color: #9aa4b2; }
+    .chip { display: inline-block; padding: 8px 18px; border-radius: 999px; font-size: 28px; font-weight: 700; }
+
+    .s12-c { width:780px; padding:34px 40px }
+    .s12-h { font-size:40px; font-weight:800; margin-bottom:14px }
+    .s12-r { font-size:32px; padding:15px 0; border-top:1px solid rgba(255,255,255,0.08) }
+
+  </style>
+  <div id="root" data-composition-id="s12" data-width="1920" data-height="1080">
+    <div id="s12-wrap" class="clip wrap" data-start="0" data-duration="7.74">
+      <div id="s12-cam" class="cam"><img id="s12-img" src="assets/images/s12_b.png" alt="" /></div>
+      <div id="s12-scrim" class="scrim"></div><div id="s12-ov" style="position:absolute;inset:0"><div id="s12-left" class="card s12-c" style="left:120px;top:210px"><div class="s12-h" style="color:#f87171">Mọi tuần</div><div class="s12-r">Gọi ly quen</div><div class="s12-r">Cười, nói chuyện</div></div><div id="s12-right" class="card s12-c" style="left:1020px;top:210px"><div class="s12-h" style="color:#34d399">Hôm nay</div><div class="s12-r">Gọi món lạ</div><div class="s12-r">Ngồi im lặng</div></div></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s12-wrap", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "none" }, 0);
+    tl.fromTo("#s12-cam", { scale: 1.0, x: 30, y: 0 }, { scale: 1.1, x: 0, y: -20, duration: 7.74, ease: "none" }, 0);
+    tl.fromTo("#s12-left", {"x": -90, "opacity": 0}, {"x": 0, "opacity": 1, "duration": 0.45, "ease": "power3.out"}, 1.65);
+    tl.fromTo("#s12-right", {"x": 90, "opacity": 0}, {"x": 0, "opacity": 1, "duration": 0.45, "ease": "power3.out"}, 3.33);
+    tl.fromTo("#s12-ov", {"opacity": 1}, {"opacity": 0, "duration": 0.2, "ease": "power1.in", "immediateRender": false}, 7.04);
+    window.__timelines["s12"] = tl;
+  </script>
+</template>

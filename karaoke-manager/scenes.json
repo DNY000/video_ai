@@ -1,0 +1,432 @@
+{
+  "title": "Một ngày của anh quản lý quán karaoke",
+  "aspect": "16:9",
+  "badge_label": "Quản lý karaoke",
+  "voice": {
+    "engine": "vieneu",
+    "preset": "Hải Đăng",
+    "ref_audio": null
+  },
+  "voice_samples": [],
+  "image_style": "cinematic still photo, modern Ho Chi Minh City karaoke venue interior at night, magenta and blue neon ambient light with warm amber accents, 35mm lens, shallow depth of field, realistic, high detail",
+  "image_negative": "text, letters, words, watermark, logo, caption, readable screen text, deformed hands, extra fingers, distorted face, cartoon, lowres, blurry, oversaturated",
+  "image_seeds": [
+    7,
+    19
+  ],
+  "music_prompt": "warm lo-fi nightlife groove, soft synth pads, light percussion, 95 bpm, nostalgic and gentle, no vocals",
+  "tail": 4.0,
+  "scenes": [
+    {
+      "id": "s01",
+      "clock": "23:00",
+      "narration": "Mười một giờ đêm, cả quán đang hát. Ai giữ cho mọi thứ chạy mượt? Là anh Tùng, quản lý, và ngày của anh bắt đầu từ trưa.",
+      "image": "wide view of a karaoke corridor at night, rows of closed doors with glowing magenta and blue light strips along the walls, a man seen from behind walking with a radio in hand, moody cinematic",
+      "overlay": {
+        "kind": "notification",
+        "from": "Phòng 7",
+        "text": "Anh ơi, cho tụi em thêm một đĩa trái cây nhé!",
+        "highlight": "thêm một đĩa trái cây"
+      }
+    },
+    {
+      "id": "s02",
+      "clock": "11:30",
+      "narration": "Trở lại mười một rưỡi trưa, anh Tùng thức dậy sau một đêm ngủ ngắn. Ngày của người quản lý quán karaoke bắt đầu khi nhiều người đã ăn xong bữa trưa.",
+      "image": "bedroom in a small Saigon apartment at midday, a man seen from behind sitting on the edge of a bed with a glass of iced milk coffee on the bedside table, curtains half open, tired soft daylight",
+      "overlay": {
+        "kind": "none"
+      }
+    },
+    {
+      "id": "s03",
+      "clock": "12:30",
+      "narration": "Mười hai rưỡi, anh đến quán sớm hơn nhân viên một tiếng. Quán còn vắng, sàn còn ướt mùi nước lau, và anh mở từng cánh cửa phòng.",
+      "image": "empty karaoke lounge in the afternoon, wet polished floor reflecting colorful ceiling lights, leather sofas, a man seen from behind opening a frosted glass door, quiet and dim",
+      "overlay": {
+        "kind": "none"
+      }
+    },
+    {
+      "id": "s04",
+      "clock": "13:00",
+      "narration": "Việc đầu tiên không phải hát, mà là kiểm tra. Micro có rè không, máy lạnh có chạy không, lối thoát hiểm có thông không, bình chữa cháy còn đủ không.",
+      "image": "close-up of a hand testing a wireless microphone beside a wall-mounted air conditioner in an empty karaoke room, colorful ceiling lights, shallow depth of field",
+      "overlay": {
+        "kind": "bullets",
+        "title": "Vòng kiểm tra đầu ngày",
+        "items": [
+          "Micro không rè",
+          "Máy lạnh chạy tốt",
+          "Lối thoát hiểm thông",
+          "Bình chữa cháy còn đủ"
+        ],
+        "at": [
+          "Micro",
+          "máy lạnh",
+          "lối thoát hiểm",
+          "bình chữa cháy"
+        ]
+      }
+    },
+    {
+      "id": "s05",
+      "clock": "14:00",
+      "narration": "Hai giờ chiều, ca đầu vào làm. Anh Tùng họp nhanh mười phút: hôm nay phòng bảy có tiệc sinh nhật, đông người, cần chuẩn bị sớm.",
+      "image": "small team of staff in dark uniforms standing in a semicircle in a bright empty karaoke lounge, seen from behind, afternoon briefing, a whiteboard with sticky notes",
+      "overlay": {
+        "kind": "bullets",
+        "title": "Họp đầu ca",
+        "items": [
+          "Phòng 7: tiệc sinh nhật",
+          "Đông người, dọn sớm",
+          "Bánh kem gửi tủ lạnh"
+        ],
+        "at": [
+          "phòng bảy",
+          "đông người",
+          "chuẩn bị sớm"
+        ]
+      }
+    },
+    {
+      "id": "s06",
+      "clock": "16:00",
+      "narration": "Bốn giờ chiều, anh kiểm kho. Bia, nước ngọt, trái cây, tất cả phải đủ cho một đêm cuối tuần, vì thiếu một thùng là mất cả một tiệc.",
+      "image": "walk-in storage room with shelves stacked with crates of beverages and boxes of fruit, a clipboard held in a hand, cool fluorescent light, organized, cinematic",
+      "overlay": {
+        "kind": "bars",
+        "title": "Tồn kho còn lại (minh hoạ)",
+        "items": [
+          {
+            "label": "Bia",
+            "value": 40
+          },
+          {
+            "label": "Nước ngọt",
+            "value": 75
+          },
+          {
+            "label": "Trái cây",
+            "value": 20
+          }
+        ],
+        "unit": "%",
+        "at": [
+          "Bia",
+          "nước ngọt",
+          "trái cây"
+        ]
+      }
+    },
+    {
+      "id": "s07",
+      "clock": "17:30",
+      "narration": "Năm rưỡi chiều, điện thoại bắt đầu rung liên tục. Khách đặt phòng, hỏi giá, hỏi còn trống không, và có người muốn hát đến sáng.",
+      "image": "smartphone glowing with an incoming call on a reception counter, blurred karaoke lobby with warm light behind, a hand reaching to pick it up, early evening",
+      "overlay": {
+        "kind": "notification",
+        "from": "Khách đặt phòng",
+        "text": "Anh ơi, tối nay còn phòng cho mười lăm người không?",
+        "highlight": "còn phòng",
+        "at": [
+          "hỏi còn trống không"
+        ]
+      }
+    },
+    {
+      "id": "s08",
+      "clock": "18:30",
+      "narration": "Sáu giờ rưỡi, nhân viên trang trí phòng bảy: bóng bay, đèn nháy, và bánh kem để sẵn trong tủ lạnh. Một chi tiết nhỏ, nhưng khách sẽ nhớ rất lâu.",
+      "image": "staff decorating a private karaoke room with balloons and fairy lights, a cake box on the table, warm pink and amber light, seen from behind",
+      "overlay": {
+        "kind": "steps",
+        "steps": [
+          "Bóng bay",
+          "Đèn nháy",
+          "Bánh kem"
+        ],
+        "at": [
+          "bóng bay",
+          "đèn nháy",
+          "bánh kem"
+        ]
+      }
+    },
+    {
+      "id": "s09",
+      "clock": "19:00",
+      "narration": "Bảy giờ tối, đèn bật lên, nhạc mở lên, và cánh cửa quán chính thức mở. Từ giây phút này, anh Tùng không còn ngồi yên được nữa.",
+      "image": "karaoke lobby entrance at dusk, glass doors opening onto a warm glowing interior with colorful ceiling lights, a doorman silhouette, blurred street outside",
+      "overlay": {
+        "kind": "none"
+      }
+    },
+    {
+      "id": "s10",
+      "clock": "20:00",
+      "narration": "Tám giờ, khách đổ về. Một nhóm đồng nghiệp, một nhóm bạn học cũ, và đoàn sinh nhật phòng bảy mười lăm người đã đến cửa.",
+      "image": "group of friends seen from behind entering a karaoke lobby with balloons and a gift bag, warm colorful lights, reception desk blurred in background",
+      "overlay": {
+        "kind": "stat",
+        "value": "15",
+        "label": "người ở phòng 7",
+        "sub": "tiệc sinh nhật (số liệu minh hoạ)",
+        "at": [
+          "mười lăm",
+          "đã đến cửa"
+        ]
+      }
+    },
+    {
+      "id": "s11",
+      "clock": "20:30",
+      "narration": "Xếp phòng là một bài toán. Phòng nhỏ cho nhóm nhỏ, phòng lớn để dành cho tiệc, mà khách nào cũng muốn phòng đẹp nhất.",
+      "image": "corridor of private karaoke rooms with frosted glass doors of different sizes, warm light, a man seen from behind holding a tablet, evening",
+      "overlay": {
+        "kind": "compare",
+        "left": {
+          "title": "Phòng nhỏ",
+          "items": [
+            "Hai đến sáu người",
+            "Giá mềm hơn"
+          ]
+        },
+        "right": {
+          "title": "Phòng lớn",
+          "items": [
+            "Mười đến hai mươi người",
+            "Dành cho tiệc"
+          ]
+        },
+        "at": [
+          "Phòng nhỏ",
+          "phòng lớn"
+        ]
+      }
+    },
+    {
+      "id": "s12",
+      "clock": "21:00",
+      "narration": "Chín giờ, phòng bảy gọi: micro bị rè. Anh Tùng chạy vội xuống, thay pin, thử âm, và nụ cười của cả nhóm quay lại chỉ trong một phút.",
+      "image": "close-up of hands replacing batteries in a wireless microphone inside a dimly lit karaoke room with magenta light, singers blurred in the background",
+      "overlay": {
+        "kind": "steps",
+        "steps": [
+          "Nhận tin",
+          "Thay pin",
+          "Thử âm",
+          "Hát tiếp"
+        ],
+        "at": [
+          "micro bị rè",
+          "thay pin",
+          "thử âm",
+          "nụ cười"
+        ]
+      }
+    },
+    {
+      "id": "s13",
+      "clock": "21:45",
+      "narration": "Mười giờ kém mười lăm, một khách say đòi thêm giờ mà không chịu trả tiền. Anh Tùng nói chậm, mỉm cười, và chưa bao giờ to tiếng.",
+      "image": "manager seen from behind speaking calmly with a tipsy customer at a reception counter, soft warm lighting, other guests blurred, tense but calm mood",
+      "overlay": {
+        "kind": "compare",
+        "left": {
+          "title": "Cách dễ",
+          "items": [
+            "To tiếng",
+            "Đuổi khách ra"
+          ]
+        },
+        "right": {
+          "title": "Cách của anh",
+          "items": [
+            "Nói chậm, mỉm cười",
+            "Đưa ly nước lọc"
+          ]
+        },
+        "at": [
+          "to tiếng",
+          "nói chậm"
+        ]
+      }
+    },
+    {
+      "id": "s14",
+      "clock": "22:00",
+      "narration": "Mười giờ, một bạn nhân viên mới bưng nhầm khay đồ uống sang phòng ba. Cậu ấy tái mặt. Anh Tùng chỉ nói: sai thì sửa, đừng giấu, anh ở đây mà.",
+      "image": "young waiter in a dark uniform seen from behind holding a tray of drinks in a karaoke corridor, a senior colleague's hand resting on his shoulder, warm colorful lights",
+      "overlay": {
+        "kind": "quote",
+        "text": "Sai thì sửa, đừng giấu. Anh ở đây mà.",
+        "source": "Anh Tùng, nói với nhân viên mới",
+        "at": [
+          "sai thì sửa",
+          "anh ở đây mà"
+        ]
+      }
+    },
+    {
+      "id": "s15",
+      "clock": "22:30",
+      "narration": "Mười giờ rưỡi là giờ cao điểm. Mọi phòng đều kín, tiếng hát chồng lên nhau, và nhân viên chạy giữa các phòng không kịp thở.",
+      "image": "busy karaoke corridor at night with many glowing doors, staff in dark uniforms carrying trays of drinks walking quickly, motion blur, colorful light strips",
+      "overlay": {
+        "kind": "bars",
+        "title": "Số phòng đang hát (minh hoạ)",
+        "items": [
+          {
+            "label": "19 giờ",
+            "value": 30
+          },
+          {
+            "label": "20 giờ",
+            "value": 55
+          },
+          {
+            "label": "21 giờ",
+            "value": 80
+          },
+          {
+            "label": "22 giờ",
+            "value": 100
+          }
+        ],
+        "unit": "%"
+      }
+    },
+    {
+      "id": "s16",
+      "clock": "23:15",
+      "narration": "Mười một giờ mười lăm, mất điện cả dãy phòng. Trong bóng tối, giọng anh Tùng bình tĩnh: mọi người ngồi yên, đèn khẩn cấp sẽ sáng ngay.",
+      "image": "dark karaoke corridor during a power cut, a single emergency light glowing red-green above a door, silhouettes of guests peeking out, tense atmosphere",
+      "overlay": {
+        "kind": "stat",
+        "value": "30 giây",
+        "label": "để đèn khẩn cấp sáng",
+        "sub": "con số minh hoạ",
+        "at": [
+          "đèn khẩn cấp"
+        ]
+      }
+    },
+    {
+      "id": "s17",
+      "clock": "23:45",
+      "narration": "Phòng bảy gọi hết bài này đến bài khác, hát lệch tông mà vui không ai bằng. Đứng ngoài hành lang, anh Tùng thấy yên tâm: khách vui là quán ổn.",
+      "image": "view through a frosted glass door of a karaoke room with blurred silhouettes dancing and singing, magenta and blue light spilling into the hallway, a man seen from behind leaning on the wall",
+      "overlay": {
+        "kind": "stat",
+        "value": "23",
+        "label": "bài phòng 7 đã hát",
+        "sub": "số liệu minh hoạ",
+        "at": [
+          "gọi hết bài này",
+          "quán ổn"
+        ]
+      }
+    },
+    {
+      "id": "s18",
+      "clock": "00:00",
+      "narration": "Nửa đêm, cả phòng bảy tắt đèn, bánh kem được đẩy vào. Anh Tùng đứng ngoài cửa, nghe họ hát chúc mừng sinh nhật và thấy mọi mệt mỏi nhẹ đi.",
+      "image": "birthday cake with lit candles carried into a dark karaoke room, friends as silhouettes clapping, warm candle glow mixed with magenta light, emotional",
+      "overlay": {
+        "kind": "none"
+      }
+    },
+    {
+      "id": "s19",
+      "clock": "00:45",
+      "narration": "Gần một giờ sáng, anh nhắc từng phòng còn mười lăm phút. Không ai thích bị nhắc, nên anh luôn nhắc bằng một nụ cười và một đĩa trái cây.",
+      "image": "hand placing a plate of cut fruit on a table in a karaoke room with colorful dim lights, guests blurred in the background, friendly mood",
+      "overlay": {
+        "kind": "notification",
+        "from": "Anh Tùng",
+        "text": "Phòng 7 ơi, còn 15 phút nữa nhé. Em gửi thêm đĩa trái cây ạ!",
+        "highlight": "15 phút",
+        "at": [
+          "mười lăm phút"
+        ]
+      }
+    },
+    {
+      "id": "s20",
+      "clock": "01:15",
+      "narration": "Một giờ mười lăm, khách lần lượt ra về. Anh tiễn tận cửa, gọi xe giúp người đã uống, và nhắc từng người lấy đủ đồ.",
+      "image": "karaoke lobby late at night, guests leaving through glass doors toward waiting taxis with headlights, a man seen from behind holding the door open, warm interior glow",
+      "overlay": {
+        "kind": "bullets",
+        "title": "Trước khi khách về",
+        "items": [
+          "Tiễn khách tận cửa",
+          "Gọi xe cho người đã uống",
+          "Nhắc lấy đủ đồ"
+        ],
+        "at": [
+          "tiễn tận cửa",
+          "gọi xe",
+          "lấy đủ đồ"
+        ]
+      }
+    },
+    {
+      "id": "s21",
+      "clock": "01:45",
+      "narration": "Quán vắng dần. Nhân viên dọn từng phòng: gom chai, lau bàn, chỉnh lại micro, tắt máy lạnh. Một đêm náo nhiệt rồi cũng thành mặt sàn sạch bóng.",
+      "image": "karaoke room after the party, staff cleaning tables and collecting empty bottles, colorful lights dimmed, empty sofas, tired but orderly mood",
+      "overlay": {
+        "kind": "none"
+      }
+    },
+    {
+      "id": "s22",
+      "clock": "02:15",
+      "narration": "Hai giờ mười lăm, anh ngồi lại với sổ ca. Doanh thu, hàng hao hụt, sự cố trong đêm, và ghi chú cho ca sau, tất cả đều phải rõ ràng.",
+      "image": "man seen from behind sitting at a reception desk late at night writing in a notebook under a warm desk lamp, empty lobby with dim colorful lights behind",
+      "overlay": {
+        "kind": "terminal",
+        "lines": [
+          "Phòng đã dùng: 18 / 18",
+          "Sự cố trong đêm: 2, đã xử lý",
+          "Ghi chú ca sau: thay micro phòng 7"
+        ],
+        "at": [
+          "Doanh thu",
+          "sự cố",
+          "ghi chú"
+        ]
+      }
+    },
+    {
+      "id": "s23",
+      "clock": "03:00",
+      "narration": "Ba giờ sáng, anh tắt đèn từng phòng, đi một vòng cuối cùng như lúc đầu ngày. Ở phòng bảy, một chiếc micro bị bỏ quên.",
+      "image": "empty karaoke corridor with lights being switched off one by one, a single wireless microphone left on a sofa in a dim room, magenta glow fading",
+      "overlay": {
+        "kind": "none"
+      }
+    },
+    {
+      "id": "s24",
+      "clock": "03:10",
+      "narration": "Anh đặt chiếc micro vào hộp, khoá cửa, và bước ra con phố đã vắng. Không ai khen anh cả, vì khi mọi thứ trơn tru, người ta chỉ nhớ tiếng hát.",
+      "image": "man seen from behind locking a glass door at night, empty wet street with reflections, a soft warm glow from the karaoke lobby behind him",
+      "overlay": {
+        "kind": "none"
+      }
+    },
+    {
+      "id": "s25",
+      "clock": "03:20",
+      "narration": "Và đó là ngày của một quản lý karaoke: nhớ mọi thứ, để người khác được quên mọi thứ trong một đêm.",
+      "image": "wireless microphone resting on a stand in an empty karaoke room, warm magenta and amber bokeh lights, cinematic, quiet",
+      "overlay": {
+        "kind": "claim",
+        "text": "Nhớ mọi thứ. Để người khác được quên."
+      }
+    }
+  ]
+}

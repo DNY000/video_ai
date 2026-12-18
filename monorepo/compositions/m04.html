@@ -1,0 +1,41 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Inter", sans-serif; color: #f4f6fa; background: #0b0f17; }
+    .wrap { position: absolute; inset: 0; }
+    .cam { position: absolute; left: -60px; top: -34px; width: 2040px; height: 1148px; }
+    .cam img { position: absolute; left: 0; top: 0; width: 2040px; height: 1148px; object-fit: cover; }
+    .scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,9,15,0.55) 0%, rgba(6,9,15,0.05) 32%, rgba(6,9,15,0.10) 62%, rgba(6,9,15,0.72) 100%); }
+    .card { position: absolute; background: rgba(12,16,24,0.86); border: 1px solid rgba(255,255,255,0.12); border-radius: 28px; box-shadow: 0 30px 80px rgba(0,0,0,0.45); }
+    .mono { font-family: "JetBrains Mono", monospace; }
+    .muted { color: #9aa4b2; }
+    .chip { display: inline-block; padding: 8px 18px; border-radius: 999px; font-size: 28px; font-weight: 700; }
+
+    #m04-card { left: 1000px; top: 190px; width: 800px; padding: 36px 40px; }
+    #m04-head { display: flex; gap: 18px; align-items: center; font-size: 30px; margin-bottom: 10px; }
+    #m04-msg { font-size: 40px; font-weight: 800; margin-bottom: 24px; }
+    .m04-f { display: flex; justify-content: space-between; font-size: 28px; padding: 12px 0; border-top: 1px solid rgba(255,255,255,0.08); }
+    .m04-n { color: #34d399; }
+    #m04-atomic { margin-top: 22px; background: rgba(45,212,191,0.18); color: #2dd4bf; font-size: 30px; }
+    
+  </style>
+  <div id="root" data-composition-id="m04" data-width="1920" data-height="1080">
+    <div id="m04-wrap" class="clip wrap" data-start="0" data-duration="7.18">
+      <div id="m04-cam" class="cam"><img id="m04-img" src="assets/images/m04_a.png" alt="" /></div>
+      <div id="m04-scrim" class="scrim"></div>
+      <div id="m04-card" class="card">
+        <div id="m04-head"><span class="mono" style="color:#f5b041">a1f3c9e</span><span class="muted">1 commit · 4 dự án</span></div>
+        <div id="m04-msg">Đổi price → amount</div><div class="m04-f mono"><span>services/payments/api.ts</span><span class="m04-n">+2 −1</span></div><div class="m04-f mono"><span>apps/web/checkout.tsx</span><span class="m04-n">+3 −2</span></div><div class="m04-f mono"><span>apps/mobile/cart.ts</span><span class="m04-n">+4 −1</span></div><div class="m04-f mono"><span>packages/shared/types.ts</span><span class="m04-n">+5 −2</span></div>
+        <span id="m04-atomic" class="chip">Tất cả cùng đổi, hoặc không gì đổi</span>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#m04-wrap", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "none" }, 0);
+    tl.fromTo("#m04-cam", { scale: 1.08, x: 0, y: -20 }, { scale: 1.02, x: 0, y: 20, duration: 7.18, ease: "none" }, 0);
+    tl.fromTo("#m04-card", { x: 140, opacity: 0 }, { x: 0, opacity: 1, duration: 0.5, ease: "power3.out" }, 0.71);
+    tl.fromTo(".m04-f", { x: 40, opacity: 0 }, { x: 0, opacity: 1, duration: 0.3, ease: "power2.out", stagger: 0.14 }, 1.54);
+    tl.fromTo("#m04-atomic", { scale: 0.7, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2)" }, 4.06);
+    window.__timelines["m04"] = tl;
+  </script>
+</template>

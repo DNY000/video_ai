@@ -1,0 +1,108 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      font-family: "Inter", sans-serif;
+      color: #f8fafc;
+    }
+    .fin-stage {
+      position: absolute;
+      inset: 0;
+      padding: 96px 140px 200px;
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 64px;
+      align-items: center;
+    }
+    .fin-tag {
+      display: inline-block;
+      padding: 10px 22px;
+      border-radius: 999px;
+      background: rgba(52, 211, 153, 0.16);
+      border: 1px solid rgba(52, 211, 153, 0.45);
+      color: #34d399;
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+    .fin-title {
+      font-size: 76px;
+      font-weight: 900;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      margin-bottom: 24px;
+    }
+    .fin-stat {
+      font-size: 96px;
+      font-weight: 900;
+      color: #34d399;
+      letter-spacing: -0.03em;
+    }
+    .fin-sub {
+      font-size: 28px;
+      color: #94a3b8;
+      margin-top: 12px;
+    }
+    .fin-chart {
+      background: rgba(15, 23, 42, 0.78);
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      border-radius: 28px;
+      padding: 44px;
+      height: 440px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .col-wrap {
+      flex: 1;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 14px;
+    }
+    .col-bar {
+      width: 100%;
+      border-radius: 14px 14px 4px 4px;
+      background: linear-gradient(180deg, #34d399, #059669);
+      transform-origin: bottom center;
+      transform: scaleY(0);
+    }
+    .col-year {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 28px;
+      color: #cbd5e1;
+    }
+  </style>
+  <div id="root" data-composition-id="scene-finance" data-width="1920" data-height="1080">
+    <div id="fin-stage" class="clip fin-stage" data-start="0" data-duration="2.9">
+      <div id="fin-copy">
+        <div class="fin-tag">03 · Kinh tế &amp; Tài chính</div>
+        <h1 class="fin-title">Lãi kép 10%/năm</h1>
+        <div id="fin-metric" class="fin-stat">1.74 Tỷ</div>
+        <div class="fin-sub">Từ 100 triệu ban đầu sau 30 năm</div>
+      </div>
+      <div id="fin-chart" class="fin-chart">
+        <div class="col-wrap"><div id="c1" class="col-bar" style="height:28px"></div><div class="col-year">0y</div></div>
+        <div class="col-wrap"><div id="c2" class="col-bar" style="height:72px"></div><div class="col-year">10y</div></div>
+        <div class="col-wrap"><div id="c3" class="col-bar" style="height:185px"></div><div class="col-year">20y</div></div>
+        <div class="col-wrap"><div id="c4" class="col-bar" style="height:330px"></div><div class="col-year">30y</div></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#fin-copy", { opacity: 0, y: 32 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.05);
+    tl.fromTo("#fin-chart", { opacity: 0, scale: 0.95 }, { opacity: 1, scale: 1, duration: 0.4, ease: "power3.out" }, 0.12);
+    tl.fromTo("#c1", { scaleY: 0 }, { scaleY: 1, duration: 0.35, ease: "power2.out" }, 0.35);
+    tl.fromTo("#c2", { scaleY: 0 }, { scaleY: 1, duration: 0.45, ease: "power2.out" }, 0.55);
+    tl.fromTo("#c3", { scaleY: 0 }, { scaleY: 1, duration: 0.55, ease: "power2.out" }, 0.8);
+    tl.fromTo("#c4", { scaleY: 0 }, { scaleY: 1, duration: 0.7, ease: "power3.out" }, 1.05);
+    window.__timelines["scene-finance"] = tl;
+  </script>
+</template>

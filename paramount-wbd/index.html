@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: #0b0f17; font-family: "Inter", sans-serif; }
+      #root { position: relative; width: 1920px; height: 1080px; background: #0b0f17; }
+      #clock { position: absolute; left: 110px; top: 66px; z-index: 50; display: flex; align-items: center; gap: 18px; padding: 14px 26px 14px 22px; border-radius: 999px; background: rgba(12,16,24,0.82); border: 1px solid rgba(255,255,255,0.14); color: #f4f6fa; }
+      #clock-dot { width: 14px; height: 14px; border-radius: 50%; background: #f5b041; }
+      #clock-win { position: relative; width: 250px; height: 52px; overflow: hidden; }
+      .clk-t { position: absolute; left: 0; top: 0; font-family: "JetBrains Mono", monospace; font-size: 42px; font-weight: 700; line-height: 52px; opacity: 0; }
+      #clock-label { font-size: 28px; color: #9aa4b2; }
+      .cap { position: absolute; left: 200px; right: 200px; bottom: 70px; z-index: 60; display: flex; justify-content: center; }
+      .cap-pill { background: rgba(6,9,15,0.82); padding: 14px 30px; border-radius: 16px; color: #f4f6fa; font-size: 38px; font-weight: 600; line-height: 1.35; text-align: center; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="337.74" data-width="1920" data-height="1080">
+      <div id="s01" data-composition-id="s01" data-composition-src="compositions/s01.html" data-start="0.0" data-duration="7.98" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:1"></div>
+      <div id="s02" data-composition-id="s02" data-composition-src="compositions/s02.html" data-start="7.53" data-duration="10.78" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:2"></div>
+      <div id="s03" data-composition-id="s03" data-composition-src="compositions/s03.html" data-start="17.86" data-duration="7.9" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:3"></div>
+      <div id="s04" data-composition-id="s04" data-composition-src="compositions/s04.html" data-start="25.31" data-duration="7.82" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:4"></div>
+      <div id="s05" data-composition-id="s05" data-composition-src="compositions/s05.html" data-start="32.68" data-duration="8.54" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:5"></div>
+      <div id="s06" data-composition-id="s06" data-composition-src="compositions/s06.html" data-start="40.77" data-duration="9.1" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:6"></div>
+      <div id="s07" data-composition-id="s07" data-composition-src="compositions/s07.html" data-start="49.42" data-duration="7.82" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:7"></div>
+      <div id="s08" data-composition-id="s08" data-composition-src="compositions/s08.html" data-start="56.79" data-duration="8.62" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:8"></div>
+      <div id="s09" data-composition-id="s09" data-composition-src="compositions/s09.html" data-start="64.96" data-duration="8.86" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:9"></div>
+      <div id="s10" data-composition-id="s10" data-composition-src="compositions/s10.html" data-start="73.37" data-duration="8.46" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:10"></div>
+      <div id="s11" data-composition-id="s11" data-composition-src="compositions/s11.html" data-start="81.38" data-duration="9.66" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:11"></div>
+      <div id="s12" data-composition-id="s12" data-composition-src="compositions/s12.html" data-start="90.59" data-duration="8.38" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:12"></div>
+      <div id="s13" data-composition-id="s13" data-composition-src="compositions/s13.html" data-start="98.52" data-duration="8.22" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:13"></div>
+      <div id="s14" data-composition-id="s14" data-composition-src="compositions/s14.html" data-start="106.29" data-duration="9.18" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:14"></div>
+      <div id="s15" data-composition-id="s15" data-composition-src="compositions/s15.html" data-start="115.02" data-duration="9.34" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:15"></div>
+      <div id="s16" data-composition-id="s16" data-composition-src="compositions/s16.html" data-start="123.91" data-duration="8.86" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:16"></div>
+      <div id="s17" data-composition-id="s17" data-composition-src="compositions/s17.html" data-start="132.32" data-duration="8.7" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:17"></div>
+      <div id="s18" data-composition-id="s18" data-composition-src="compositions/s18.html" data-start="140.57" data-duration="6.62" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:18"></div>
+      <div id="s19" data-composition-id="s19" data-composition-src="compositions/s19.html" data-start="146.74" data-duration="6.86" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:19"></div>
+      <div id="s20" data-composition-id="s20" data-composition-src="compositions/s20.html" data-start="153.15" data-duration="6.14" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:20"></div>
+      <div id="s21" data-composition-id="s21" data-composition-src="compositions/s21.html" data-start="158.84" data-duration="8.14" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:21"></div>
+      <div id="s22" data-composition-id="s22" data-composition-src="compositions/s22.html" data-start="166.53" data-duration="8.86" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:22"></div>
+      <div id="s23" data-composition-id="s23" data-composition-src="compositions/s23.html" data-start="174.94" data-duration="8.78" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:23"></div>
+      <div id="s24" data-composition-id="s24" data-composition-src="compositions/s24.html" data-start="183.27" data-duration="8.62" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:24"></div>
+      <div id="s25" data-composition-id="s25" data-composition-src="compositions/s25.html" data-start="191.44" data-duration="9.58" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:25"></div>
+      <div id="s26" data-composition-id="s26" data-composition-src="compositions/s26.html" data-start="200.57" data-duration="7.34" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:26"></div>
+      <div id="s27" data-composition-id="s27" data-composition-src="compositions/s27.html" data-start="207.46" data-duration="6.94" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:27"></div>
+      <div id="s28" data-composition-id="s28" data-composition-src="compositions/s28.html" data-start="213.95" data-duration="7.66" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:28"></div>
+      <div id="s29" data-composition-id="s29" data-composition-src="compositions/s29.html" data-start="221.16" data-duration="8.14" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:29"></div>
+      <div id="s30" data-composition-id="s30" data-composition-src="compositions/s30.html" data-start="228.85" data-duration="10.94" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:30"></div>
+      <div id="s31" data-composition-id="s31" data-composition-src="compositions/s31.html" data-start="239.34" data-duration="7.82" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:31"></div>
+      <div id="s32" data-composition-id="s32" data-composition-src="compositions/s32.html" data-start="246.71" data-duration="9.18" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:32"></div>
+      <div id="s33" data-composition-id="s33" data-composition-src="compositions/s33.html" data-start="255.44" data-duration="8.54" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:33"></div>
+      <div id="s34" data-composition-id="s34" data-composition-src="compositions/s34.html" data-start="263.53" data-duration="8.54" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:34"></div>
+      <div id="s35" data-composition-id="s35" data-composition-src="compositions/s35.html" data-start="271.62" data-duration="8.22" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:35"></div>
+      <div id="s36" data-composition-id="s36" data-composition-src="compositions/s36.html" data-start="279.39" data-duration="10.94" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:36"></div>
+      <div id="s37" data-composition-id="s37" data-composition-src="compositions/s37.html" data-start="289.88" data-duration="7.26" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:37"></div>
+      <div id="s38" data-composition-id="s38" data-composition-src="compositions/s38.html" data-start="296.69" data-duration="9.58" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:38"></div>
+      <div id="s39" data-composition-id="s39" data-composition-src="compositions/s39.html" data-start="305.82" data-duration="8.46" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:39"></div>
+      <div id="s40" data-composition-id="s40" data-composition-src="compositions/s40.html" data-start="313.83" data-duration="8.94" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:40"></div>
+      <div id="s41" data-composition-id="s41" data-composition-src="compositions/s41.html" data-start="322.32" data-duration="8.7" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:41"></div>
+      <div id="s42" data-composition-id="s42" data-composition-src="compositions/s42.html" data-start="330.57" data-duration="7.17" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:42"></div>
+
+      <div id="captions" data-track-kind="captions">
+        <div id="cap-s01-0" class="clip cap" data-start="0.45" data-duration="0.98" data-track-index="4"><span class="cap-pill">Ngày sáu tháng mười,</span></div>
+        <div id="cap-s01-1" class="clip cap" data-start="1.43" data-duration="1.52" data-track-index="4"><span class="cap-pill">Paramount mua xong Warner Bros.</span></div>
+        <div id="cap-s01-2" class="clip cap" data-start="2.96" data-duration="2.51" data-track-index="4"><span class="cap-pill">Discovery, thương vụ khoảng một trăm mười tỷ đô la.</span></div>
+        <div id="cap-s01-3" class="clip cap" data-start="5.46" data-duration="1.87" data-track-index="4"><span class="cap-pill">Con đường tới đó dài và đầy kịch tính.</span></div>
+        <div id="cap-s02-0" class="clip cap" data-start="7.98" data-duration="2.88" data-track-index="4"><span class="cap-pill">Warner Bros. Discovery sở hữu hãng phim Warner,</span></div>
+        <div id="cap-s02-1" class="clip cap" data-start="10.86" data-duration="0.98" data-track-index="4"><span class="cap-pill">kênh HBO và CNN.</span></div>
+        <div id="cap-s02-2" class="clip cap" data-start="11.84" data-duration="3.74" data-track-index="4"><span class="cap-pill">Paramount sở hữu hãng phim Paramount và mạng truyền hình CBS.</span></div>
+        <div id="cap-s02-3" class="clip cap" data-start="15.58" data-duration="2.08" data-track-index="4"><span class="cap-pill">Đều là tên tuổi lớn của Hollywood.</span></div>
+        <div id="cap-s03-0" class="clip cap" data-start="18.31" data-duration="1.74" data-track-index="4"><span class="cap-pill">Hãng ra đời từ vụ sáp nhập năm hai</span></div>
+        <div id="cap-s03-1" class="clip cap" data-start="20.05" data-duration="1.53" data-track-index="4"><span class="cap-pill">nghìn không trăm hai mươi hai,</span></div>
+        <div id="cap-s03-2" class="clip cap" data-start="21.58" data-duration="1.69" data-track-index="4"><span class="cap-pill">gánh nợ hơn bốn mươi ba tỷ đô la,</span></div>
+        <div id="cap-s03-3" class="clip cap" data-start="23.27" data-duration="1.84" data-track-index="4"><span class="cap-pill">cổ phiếu mất hơn sáu mươi phần trăm.</span></div>
+        <div id="cap-s04-0" class="clip cap" data-start="25.76" data-duration="1.18" data-track-index="4"><span class="cap-pill">Hãng tuyên bố tách đôi:</span></div>
+        <div id="cap-s04-1" class="clip cap" data-start="26.94" data-duration="1.33" data-track-index="4"><span class="cap-pill">phim và streaming một bên,</span></div>
+        <div id="cap-s04-2" class="clip cap" data-start="28.27" data-duration="1.23" data-track-index="4"><span class="cap-pill">truyền hình cáp một bên.</span></div>
+        <div id="cap-s04-3" class="clip cap" data-start="29.50" data-duration="2.98" data-track-index="4"><span class="cap-pill">Kế hoạch ấy biến phần phim thành món hời ai cũng muốn mua.</span></div>
+        <div id="cap-s05-0" class="clip cap" data-start="33.13" data-duration="2.69" data-track-index="4"><span class="cap-pill">Paramount ra tay trước với ba mức giá liên tiếp:</span></div>
+        <div id="cap-s05-1" class="clip cap" data-start="35.82" data-duration="1.34" data-track-index="4"><span class="cap-pill">mười chín, hai mươi hai,</span></div>
+        <div id="cap-s05-2" class="clip cap" data-start="37.16" data-duration="2.24" data-track-index="4"><span class="cap-pill">rồi hai mươi ba rưỡi đô la một cổ phiếu.</span></div>
+        <div id="cap-s05-3" class="clip cap" data-start="39.40" data-duration="1.17" data-track-index="4"><span class="cap-pill">Cả ba đều bị từ chối.</span></div>
+        <div id="cap-s06-0" class="clip cap" data-start="41.22" data-duration="0.99" data-track-index="4"><span class="cap-pill">Warner mở đấu giá.</span></div>
+        <div id="cap-s06-1" class="clip cap" data-start="42.21" data-duration="2.37" data-track-index="4"><span class="cap-pill">Netflix, Comcast và Paramount đều tham gia.</span></div>
+        <div id="cap-s06-2" class="clip cap" data-start="44.59" data-duration="2.43" data-track-index="4"><span class="cap-pill">Paramount muốn mua cả công ty bằng tiền mặt,</span></div>
+        <div id="cap-s06-3" class="clip cap" data-start="47.01" data-duration="2.21" data-track-index="4"><span class="cap-pill">Netflix chỉ muốn mảng phim và streaming.</span></div>
+        <div id="cap-s07-0" class="clip cap" data-start="49.87" data-duration="0.91" data-track-index="4"><span class="cap-pill">Đầu tháng mười hai,</span></div>
+        <div id="cap-s07-1" class="clip cap" data-start="50.78" data-duration="0.67" data-track-index="4"><span class="cap-pill">Netflix thắng:</span></div>
+        <div id="cap-s07-2" class="clip cap" data-start="51.45" data-duration="2.98" data-track-index="4"><span class="cap-pill">mua mảng phim và streaming với tám mươi hai phẩy bảy tỷ đô la,</span></div>
+        <div id="cap-s07-3" class="clip cap" data-start="54.43" data-duration="2.16" data-track-index="4"><span class="cap-pill">hai mươi bảy phẩy bảy lăm đô la một cổ phiếu.</span></div>
+        <div id="cap-s08-0" class="clip cap" data-start="57.24" data-duration="1.30" data-track-index="4"><span class="cap-pill">Paramount không bỏ cuộc.</span></div>
+        <div id="cap-s08-1" class="clip cap" data-start="58.54" data-duration="1.84" data-track-index="4"><span class="cap-pill">Ba ngày sau, họ chào mua thù địch:</span></div>
+        <div id="cap-s08-2" class="clip cap" data-start="60.38" data-duration="2.06" data-track-index="4"><span class="cap-pill">ba mươi đô la tiền mặt cho cả công ty,</span></div>
+        <div id="cap-s08-3" class="clip cap" data-start="62.43" data-duration="0.97" data-track-index="4"><span class="cap-pill">gửi thẳng cổ đông,</span></div>
+        <div id="cap-s08-4" class="clip cap" data-start="63.41" data-duration="1.35" data-track-index="4"><span class="cap-pill">bỏ qua hội đồng quản trị.</span></div>
+        <div id="cap-s09-0" class="clip cap" data-start="65.41" data-duration="1.79" data-track-index="4"><span class="cap-pill">Hội đồng quản trị Warner từ chối.</span></div>
+        <div id="cap-s09-1" class="clip cap" data-start="67.20" data-duration="1.79" data-track-index="4"><span class="cap-pill">Paramount kiện ra tòa ở Delaware,</span></div>
+        <div id="cap-s09-2" class="clip cap" data-start="68.99" data-duration="1.57" data-track-index="4"><span class="cap-pill">đòi công khai thêm thông tin,</span></div>
+        <div id="cap-s09-3" class="clip cap" data-start="70.57" data-duration="2.60" data-track-index="4"><span class="cap-pill">và dọa đưa người của mình vào hội đồng quản trị.</span></div>
+        <div id="cap-s10-0" class="clip cap" data-start="73.82" data-duration="2.63" data-track-index="4"><span class="cap-pill">Đầu năm, Netflix đổi sang trả toàn bằng tiền mặt.</span></div>
+        <div id="cap-s10-1" class="clip cap" data-start="76.45" data-duration="2.58" data-track-index="4"><span class="cap-pill">Nhưng Bộ Tư pháp Mỹ mở điều tra chống độc quyền,</span></div>
+        <div id="cap-s10-2" class="clip cap" data-start="79.03" data-duration="2.15" data-track-index="4"><span class="cap-pill">khiến thương vụ của Netflix bị chậm lại.</span></div>
+        <div id="cap-s11-0" class="clip cap" data-start="81.83" data-duration="0.90" data-track-index="4"><span class="cap-pill">Lý do là quy mô.</span></div>
+        <div id="cap-s11-1" class="clip cap" data-start="82.73" data-duration="2.57" data-track-index="4"><span class="cap-pill">Netflix cộng HBO Max có thể nắm khoảng ba mươi</span></div>
+        <div id="cap-s11-2" class="clip cap" data-start="85.30" data-duration="1.90" data-track-index="4"><span class="cap-pill">phần trăm thị trường streaming Mỹ,</span></div>
+        <div id="cap-s11-3" class="clip cap" data-start="87.20" data-duration="3.19" data-track-index="4"><span class="cap-pill">còn Paramount lập luận thương vụ của mình ít rào cản hơn.</span></div>
+        <div id="cap-s12-0" class="clip cap" data-start="91.04" data-duration="1.49" data-track-index="4"><span class="cap-pill">Tháng hai, Paramount nâng cược:</span></div>
+        <div id="cap-s12-1" class="clip cap" data-start="92.53" data-duration="1.88" data-track-index="4"><span class="cap-pill">trả hộ Warner phí hủy hợp đồng hai phẩy</span></div>
+        <div id="cap-s12-2" class="clip cap" data-start="94.41" data-duration="1.21" data-track-index="4"><span class="cap-pill">tám tỷ đô la cho Netflix,</span></div>
+        <div id="cap-s12-3" class="clip cap" data-start="95.62" data-duration="2.70" data-track-index="4"><span class="cap-pill">và hứa phí chờ khoảng bảy triệu đô la mỗi ngày nếu chậm.</span></div>
+        <div id="cap-s13-0" class="clip cap" data-start="98.97" data-duration="3.37" data-track-index="4"><span class="cap-pill">Cổ đông lớn như Pentwater và Ancora công khai ủng hộ Paramount,</span></div>
+        <div id="cap-s13-1" class="clip cap" data-start="102.34" data-duration="2.09" data-track-index="4"><span class="cap-pill">và dọa đấu phiếu thay hội đồng quản trị</span></div>
+        <div id="cap-s13-2" class="clip cap" data-start="104.43" data-duration="1.66" data-track-index="4"><span class="cap-pill">nếu Warner không chịu đàm phán.</span></div>
+        <div id="cap-s14-0" class="clip cap" data-start="106.74" data-duration="1.35" data-track-index="4"><span class="cap-pill">Ngày mười bảy tháng hai,</span></div>
+        <div id="cap-s14-1" class="clip cap" data-start="108.09" data-duration="3.14" data-track-index="4"><span class="cap-pill">Netflix cho Warner bảy ngày để nói chuyện với Paramount.</span></div>
+        <div id="cap-s14-2" class="clip cap" data-start="111.23" data-duration="2.13" data-track-index="4"><span class="cap-pill">Warner cho biết Paramount sẵn sàng trả</span></div>
+        <div id="cap-s14-3" class="clip cap" data-start="113.36" data-duration="1.46" data-track-index="4"><span class="cap-pill">ít nhất ba mươi mốt đô la.</span></div>
+        <div id="cap-s15-0" class="clip cap" data-start="115.47" data-duration="1.44" data-track-index="4"><span class="cap-pill">Ngày hai mươi sáu tháng hai,</span></div>
+        <div id="cap-s15-1" class="clip cap" data-start="116.91" data-duration="2.37" data-track-index="4"><span class="cap-pill">Warner coi đề nghị của Paramount là vượt trội.</span></div>
+        <div id="cap-s15-2" class="clip cap" data-start="119.28" data-duration="2.83" data-track-index="4"><span class="cap-pill">Netflix có bốn ngày làm việc để nâng giá nhưng từ chối,</span></div>
+        <div id="cap-s15-3" class="clip cap" data-start="122.11" data-duration="1.60" data-track-index="4"><span class="cap-pill">vì thương vụ không còn hấp dẫn.</span></div>
+        <div id="cap-s16-0" class="clip cap" data-start="124.36" data-duration="1.42" data-track-index="4"><span class="cap-pill">Ngày hai mươi bảy tháng hai,</span></div>
+        <div id="cap-s16-1" class="clip cap" data-start="125.78" data-duration="1.42" data-track-index="4"><span class="cap-pill">Paramount công bố thương vụ:</span></div>
+        <div id="cap-s16-2" class="clip cap" data-start="127.20" data-duration="2.03" data-track-index="4"><span class="cap-pill">ba mươi mốt đô la tiền mặt mỗi cổ phiếu,</span></div>
+        <div id="cap-s16-3" class="clip cap" data-start="129.23" data-duration="2.54" data-track-index="4"><span class="cap-pill">cả công ty định giá khoảng một trăm mười tỷ đô la,</span></div>
+        <div id="cap-s16-4" class="clip cap" data-start="131.76" data-duration="0.60" data-track-index="4"><span class="cap-pill">gồm nợ.</span></div>
+        <div id="cap-s17-0" class="clip cap" data-start="132.77" data-duration="3.01" data-track-index="4"><span class="cap-pill">Nhìn lại, giá Paramount trả đã tăng hơn sáu mươi phần trăm,</span></div>
+        <div id="cap-s17-1" class="clip cap" data-start="135.78" data-duration="1.79" data-track-index="4"><span class="cap-pill">từ mười chín lên ba mươi mốt đô la,</span></div>
+        <div id="cap-s17-2" class="clip cap" data-start="137.56" data-duration="2.81" data-track-index="4"><span class="cap-pill">trong khi Netflix đứng yên ở hai mươi bảy phẩy bảy lăm.</span></div>
+        <div id="cap-s18-0" class="clip cap" data-start="141.02" data-duration="1.94" data-track-index="4"><span class="cap-pill">Netflix rút lui nhưng không tay trắng:</span></div>
+        <div id="cap-s18-1" class="clip cap" data-start="142.96" data-duration="1.99" data-track-index="4"><span class="cap-pill">Paramount trả thay Warner khoản phí hủy</span></div>
+        <div id="cap-s18-2" class="clip cap" data-start="144.96" data-duration="1.58" data-track-index="4"><span class="cap-pill">hợp đồng hai phẩy tám tỷ đô la.</span></div>
+        <div id="cap-s19-0" class="clip cap" data-start="147.19" data-duration="2.93" data-track-index="4"><span class="cap-pill">Tiền đến từ đâu? Nhà Ellison và quỹ RedBird bỏ vốn chính,</span></div>
+        <div id="cap-s19-1" class="clip cap" data-start="150.12" data-duration="2.83" data-track-index="4"><span class="cap-pill">còn ngân hàng cho vay khoảng bốn mươi tư rưỡi tỷ đô la.</span></div>
+        <div id="cap-s20-0" class="clip cap" data-start="153.60" data-duration="1.98" data-track-index="4"><span class="cap-pill">Thêm khoảng hai mươi bốn tỷ đô la đến từ</span></div>
+        <div id="cap-s20-1" class="clip cap" data-start="155.58" data-duration="1.33" data-track-index="4"><span class="cap-pill">các quỹ quốc gia vùng Vịnh,</span></div>
+        <div id="cap-s20-2" class="clip cap" data-start="156.91" data-duration="1.73" data-track-index="4"><span class="cap-pill">nhưng họ không có quyền biểu quyết.</span></div>
+        <div id="cap-s21-0" class="clip cap" data-start="159.29" data-duration="1.96" data-track-index="4"><span class="cap-pill">Ellison, người đứng đầu Paramount,</span></div>
+        <div id="cap-s21-1" class="clip cap" data-start="161.25" data-duration="1.73" data-track-index="4"><span class="cap-pill">hứa gộp hai dịch vụ streaming,</span></div>
+        <div id="cap-s21-2" class="clip cap" data-start="162.98" data-duration="3.35" data-track-index="4"><span class="cap-pill">giữ HBO độc lập và chiếu rạp ít nhất ba mươi phim mỗi năm.</span></div>
+        <div id="cap-s22-0" class="clip cap" data-start="166.98" data-duration="1.37" data-track-index="4"><span class="cap-pill">Không phải ai cũng yên tâm.</span></div>
+        <div id="cap-s22-1" class="clip cap" data-start="168.35" data-duration="2.99" data-track-index="4"><span class="cap-pill">Công đoàn biên kịch và các rạp chiếu phim lo phim sẽ ít đi,</span></div>
+        <div id="cap-s22-2" class="clip cap" data-start="171.34" data-duration="1.22" data-track-index="4"><span class="cap-pill">người làm nghề mất việc.</span></div>
+        <div id="cap-s22-3" class="clip cap" data-start="172.56" data-duration="2.18" data-track-index="4"><span class="cap-pill">Hơn năm nghìn người đã ký thư ngỏ phản đối.</span></div>
+        <div id="cap-s23-0" class="clip cap" data-start="175.39" data-duration="1.33" data-track-index="4"><span class="cap-pill">Ngày hai mươi ba tháng tư,</span></div>
+        <div id="cap-s23-1" class="clip cap" data-start="176.72" data-duration="2.15" data-track-index="4"><span class="cap-pill">cổ đông Warner thông qua việc bán công ty,</span></div>
+        <div id="cap-s23-2" class="clip cap" data-start="178.87" data-duration="2.61" data-track-index="4"><span class="cap-pill">nhưng bỏ phiếu phản đối gói đãi ngộ của ông Zaslav.</span></div>
+        <div id="cap-s23-3" class="clip cap" data-start="181.48" data-duration="1.59" data-track-index="4"><span class="cap-pill">Phiếu này chỉ mang tính tư vấn.</span></div>
+        <div id="cap-s24-0" class="clip cap" data-start="183.72" data-duration="1.39" data-track-index="4"><span class="cap-pill">Rồi đến chặng xin giấy phép.</span></div>
+        <div id="cap-s24-1" class="clip cap" data-start="185.11" data-duration="2.13" data-track-index="4"><span class="cap-pill">Gần bảy mươi cơ quan trên thế giới xem xét,</span></div>
+        <div id="cap-s24-2" class="clip cap" data-start="187.23" data-duration="1.34" data-track-index="4"><span class="cap-pill">và ngày mười hai tháng sáu,</span></div>
+        <div id="cap-s24-3" class="clip cap" data-start="188.57" data-duration="2.67" data-track-index="4"><span class="cap-pill">Bộ Tư pháp Mỹ cũng gật đầu mà không đòi nhượng bộ lớn.</span></div>
+        <div id="cap-s25-0" class="clip cap" data-start="191.89" data-duration="3.19" data-track-index="4"><span class="cap-pill">Châu Âu duyệt vào tháng bảy với điều kiện Paramount bán phần của</span></div>
+        <div id="cap-s25-1" class="clip cap" data-start="195.08" data-duration="2.54" data-track-index="4"><span class="cap-pill">mình trong liên doanh phát hành phim với Universal.</span></div>
+        <div id="cap-s25-2" class="clip cap" data-start="197.63" data-duration="0.85" data-track-index="4"><span class="cap-pill">Anh duyệt sau đó,</span></div>
+        <div id="cap-s25-3" class="clip cap" data-start="198.47" data-duration="1.90" data-track-index="4"><span class="cap-pill">buộc giữ độc lập biên tập cho tin tức.</span></div>
+        <div id="cap-s26-0" class="clip cap" data-start="201.02" data-duration="0.97" data-track-index="4"><span class="cap-pill">Rồi bất ngờ xảy ra.</span></div>
+        <div id="cap-s26-1" class="clip cap" data-start="201.99" data-duration="1.18" data-track-index="4"><span class="cap-pill">Ngày mười ba tháng bảy,</span></div>
+        <div id="cap-s26-2" class="clip cap" data-start="203.17" data-duration="2.86" data-track-index="4"><span class="cap-pill">California cùng mười một bang khác kiện chống độc quyền,</span></div>
+        <div id="cap-s26-3" class="clip cap" data-start="206.03" data-duration="1.23" data-track-index="4"><span class="cap-pill">muốn chặn thương vụ lại.</span></div>
+        <div id="cap-s27-0" class="clip cap" data-start="207.91" data-duration="2.20" data-track-index="4"><span class="cap-pill">Họ cho rằng công ty mới sẽ nắm hơn một phần tư</span></div>
+        <div id="cap-s27-1" class="clip cap" data-start="210.11" data-duration="1.96" data-track-index="4"><span class="cap-pill">doanh thu phòng vé và truyền hình cáp Mỹ.</span></div>
+        <div id="cap-s27-2" class="clip cap" data-start="212.07" data-duration="1.68" data-track-index="4"><span class="cap-pill">Công đoàn biên kịch cũng kiện theo.</span></div>
+        <div id="cap-s28-0" class="clip cap" data-start="214.40" data-duration="1.15" data-track-index="4"><span class="cap-pill">Ngày hai mươi tháng bảy,</span></div>
+        <div id="cap-s28-1" class="clip cap" data-start="215.55" data-duration="1.48" data-track-index="4"><span class="cap-pill">thẩm phán ra lệnh cấm tạm thời,</span></div>
+        <div id="cap-s28-2" class="clip cap" data-start="217.03" data-duration="2.30" data-track-index="4"><span class="cap-pill">không cho Paramount hoàn tất thương vụ vì có khả</span></div>
+        <div id="cap-s28-3" class="clip cap" data-start="219.33" data-duration="1.63" data-track-index="4"><span class="cap-pill">năng vi phạm luật chống độc quyền.</span></div>
+        <div id="cap-s29-0" class="clip cap" data-start="221.61" data-duration="2.53" data-track-index="4"><span class="cap-pill">Paramount hứa chưa hoàn tất khi chưa có phán quyết.</span></div>
+        <div id="cap-s29-1" class="clip cap" data-start="224.14" data-duration="1.69" data-track-index="4"><span class="cap-pill">Phiên xử xếp vào tháng ba năm sau,</span></div>
+        <div id="cap-s29-2" class="clip cap" data-start="225.82" data-duration="0.84" data-track-index="4"><span class="cap-pill">và từ tháng mười,</span></div>
+        <div id="cap-s29-3" class="clip cap" data-start="226.67" data-duration="1.98" data-track-index="4"><span class="cap-pill">mỗi ngày chờ tốn khoảng bảy triệu đô la.</span></div>
+        <div id="cap-s30-0" class="clip cap" data-start="229.30" data-duration="1.64" data-track-index="4"><span class="cap-pill">Cuộc chiến lan ra ngoài tòa.</span></div>
+        <div id="cap-s30-1" class="clip cap" data-start="230.94" data-duration="3.40" data-track-index="4"><span class="cap-pill">Theo báo chí, Ellison cân nhắc dời trụ sở khỏi California,</span></div>
+        <div id="cap-s30-2" class="clip cap" data-start="234.34" data-duration="3.05" data-track-index="4"><span class="cap-pill">còn Paramount đòi bên kiện đặt cọc gần hai tỷ đô la.</span></div>
+        <div id="cap-s30-3" class="clip cap" data-start="237.38" data-duration="1.76" data-track-index="4"><span class="cap-pill">Phía bang gọi đó là tống tiền.</span></div>
+        <div id="cap-s31-0" class="clip cap" data-start="239.79" data-duration="1.15" data-track-index="4"><span class="cap-pill">Ngày mười bảy tháng chín,</span></div>
+        <div id="cap-s31-1" class="clip cap" data-start="240.94" data-duration="1.98" data-track-index="4"><span class="cap-pill">Ủy ban Truyền thông Liên bang cấp miễn trừ:</span></div>
+        <div id="cap-s31-2" class="clip cap" data-start="242.92" data-duration="2.12" data-track-index="4"><span class="cap-pill">nhà đầu tư nước ngoài được nắm gần một nửa vốn</span></div>
+        <div id="cap-s31-3" class="clip cap" data-start="245.04" data-duration="1.47" data-track-index="4"><span class="cap-pill">nhưng không có quyền biểu quyết.</span></div>
+        <div id="cap-s32-0" class="clip cap" data-start="247.16" data-duration="1.01" data-track-index="4"><span class="cap-pill">Đến giữa tháng chín,</span></div>
+        <div id="cap-s32-1" class="clip cap" data-start="248.17" data-duration="1.92" data-track-index="4"><span class="cap-pill">báo chí đưa tin hai bên đang đàm phán,</span></div>
+        <div id="cap-s32-2" class="clip cap" data-start="250.09" data-duration="1.62" data-track-index="4"><span class="cap-pill">và ngày hai mươi mốt tháng chín,</span></div>
+        <div id="cap-s32-3" class="clip cap" data-start="251.70" data-duration="1.82" data-track-index="4"><span class="cap-pill">Paramount đạt thỏa thuận dàn xếp với</span></div>
+        <div id="cap-s32-4" class="clip cap" data-start="253.52" data-duration="1.72" data-track-index="4"><span class="cap-pill">California và công đoàn biên kịch.</span></div>
+        <div id="cap-s33-0" class="clip cap" data-start="255.89" data-duration="1.39" data-track-index="4"><span class="cap-pill">Thỏa thuận kéo dài năm năm:</span></div>
+        <div id="cap-s33-1" class="clip cap" data-start="257.28" data-duration="1.50" data-track-index="4"><span class="cap-pill">ít nhất ba mươi phim mỗi năm,</span></div>
+        <div id="cap-s33-2" class="clip cap" data-start="258.78" data-duration="1.96" data-track-index="4"><span class="cap-pill">chiếu rạp độc quyền bốn mươi lăm ngày,</span></div>
+        <div id="cap-s33-3" class="clip cap" data-start="260.75" data-duration="2.58" data-track-index="4"><span class="cap-pill">và một phẩy năm tỷ đô la đầu tư vào sản xuất ở Mỹ.</span></div>
+        <div id="cap-s34-0" class="clip cap" data-start="263.98" data-duration="2.23" data-track-index="4"><span class="cap-pill">Công ty phải lập hội đồng độc lập giám</span></div>
+        <div id="cap-s34-1" class="clip cap" data-start="266.21" data-duration="1.58" data-track-index="4"><span class="cap-pill">sát tin tức của CBS và CNN.</span></div>
+        <div id="cap-s34-2" class="clip cap" data-start="267.79" data-duration="3.63" data-track-index="4"><span class="cap-pill">Nếu vi phạm, Paramount có thể bị buộc bán một số kênh cáp lớn.</span></div>
+        <div id="cap-s35-0" class="clip cap" data-start="272.07" data-duration="1.23" data-track-index="4"><span class="cap-pill">Ngày ba mươi tháng chín,</span></div>
+        <div id="cap-s35-1" class="clip cap" data-start="273.30" data-duration="2.61" data-track-index="4"><span class="cap-pill">tòa phê chuẩn thỏa thuận dù nhiều tổ chức phản đối.</span></div>
+        <div id="cap-s35-2" class="clip cap" data-start="275.91" data-duration="1.74" data-track-index="4"><span class="cap-pill">Sáu ngày sau, ngày sáu tháng mười,</span></div>
+        <div id="cap-s35-3" class="clip cap" data-start="277.65" data-duration="1.54" data-track-index="4"><span class="cap-pill">thương vụ chính thức hoàn tất.</span></div>
+        <div id="cap-s36-0" class="clip cap" data-start="279.84" data-duration="1.98" data-track-index="4"><span class="cap-pill">Công ty mới mang tên Skydance,</span></div>
+        <div id="cap-s36-1" class="clip cap" data-start="281.82" data-duration="2.64" data-track-index="4"><span class="cap-pill">do Ellison và Ynon Kreiz cùng điều hành.</span></div>
+        <div id="cap-s36-2" class="clip cap" data-start="284.46" data-duration="3.83" data-track-index="4"><span class="cap-pill">Trong tay họ có hai trong năm hãng phim lớn của Hollywood,</span></div>
+        <div id="cap-s36-3" class="clip cap" data-start="288.29" data-duration="1.39" data-track-index="4"><span class="cap-pill">cùng HBO, CBS và CNN.</span></div>
+        <div id="cap-s37-0" class="clip cap" data-start="290.33" data-duration="2.94" data-track-index="4"><span class="cap-pill">Tóm lại, hơn bảy tháng từ ngày ký đến ngày hoàn tất:</span></div>
+        <div id="cap-s37-1" class="clip cap" data-start="293.27" data-duration="1.02" data-track-index="4"><span class="cap-pill">cổ đông thông qua,</span></div>
+        <div id="cap-s37-2" class="clip cap" data-start="294.29" data-duration="1.02" data-track-index="4"><span class="cap-pill">Mỹ duyệt, bị kiện,</span></div>
+        <div id="cap-s37-3" class="clip cap" data-start="295.30" data-duration="1.19" data-track-index="4"><span class="cap-pill">dàn xếp, rồi về đích.</span></div>
+        <div id="cap-s38-0" class="clip cap" data-start="297.14" data-duration="2.53" data-track-index="4"><span class="cap-pill">Bài học một: thắng thầu không chỉ nhờ giá cao.</span></div>
+        <div id="cap-s38-1" class="clip cap" data-start="299.67" data-duration="0.99" data-track-index="4"><span class="cap-pill">Paramount trả hơn,</span></div>
+        <div id="cap-s38-2" class="clip cap" data-start="300.66" data-duration="1.49" data-track-index="4"><span class="cap-pill">trả hộ phí hủy cho Netflix,</span></div>
+        <div id="cap-s38-3" class="clip cap" data-start="302.15" data-duration="3.47" data-track-index="4"><span class="cap-pill">hứa phí chờ, và thuyết phục cổ đông rằng ít rủi ro pháp lý hơn.</span></div>
+        <div id="cap-s39-0" class="clip cap" data-start="306.27" data-duration="2.74" data-track-index="4"><span class="cap-pill">Bài học hai: một thương vụ lớn phải qua nhiều tầng cửa.</span></div>
+        <div id="cap-s39-1" class="clip cap" data-start="309.01" data-duration="1.29" data-track-index="4"><span class="cap-pill">Liên bang gật đầu chưa đủ,</span></div>
+        <div id="cap-s39-2" class="clip cap" data-start="310.30" data-duration="1.14" data-track-index="4"><span class="cap-pill">các bang vẫn kiện được,</span></div>
+        <div id="cap-s39-3" class="clip cap" data-start="311.44" data-duration="0.75" data-track-index="4"><span class="cap-pill">và còn Châu Âu,</span></div>
+        <div id="cap-s39-4" class="clip cap" data-start="312.19" data-duration="1.44" data-track-index="4"><span class="cap-pill">Anh cùng hàng chục nước khác.</span></div>
+        <div id="cap-s40-0" class="clip cap" data-start="314.28" data-duration="2.07" data-track-index="4"><span class="cap-pill">Bài học ba: cái giá không chỉ là tiền.</span></div>
+        <div id="cap-s40-1" class="clip cap" data-start="316.35" data-duration="0.76" data-track-index="4"><span class="cap-pill">Để được duyệt,</span></div>
+        <div id="cap-s40-2" class="clip cap" data-start="317.11" data-duration="1.47" data-track-index="4"><span class="cap-pill">Paramount phải hứa số phim,</span></div>
+        <div id="cap-s40-3" class="clip cap" data-start="318.58" data-duration="1.96" data-track-index="4"><span class="cap-pill">hứa đầu tư, hứa độc lập cho tin tức,</span></div>
+        <div id="cap-s40-4" class="clip cap" data-start="320.54" data-duration="1.58" data-track-index="4"><span class="cap-pill">và bị ràng buộc suốt năm năm.</span></div>
+        <div id="cap-s41-0" class="clip cap" data-start="322.77" data-duration="1.15" data-track-index="4"><span class="cap-pill">Nhiều điều còn bỏ ngỏ.</span></div>
+        <div id="cap-s41-1" class="clip cap" data-start="323.92" data-duration="1.94" data-track-index="4"><span class="cap-pill">Công ty mới sẽ phải cắt giảm chi phí,</span></div>
+        <div id="cap-s41-2" class="clip cap" data-start="325.86" data-duration="2.62" data-track-index="4"><span class="cap-pill">và người trong ngành lo điều đó nghĩa là mất việc.</span></div>
+        <div id="cap-s41-3" class="clip cap" data-start="328.48" data-duration="1.89" data-track-index="4"><span class="cap-pill">Tác động thật sự vài năm nữa mới rõ.</span></div>
+        <div id="cap-s42-0" class="clip cap" data-start="331.02" data-duration="1.36" data-track-index="4"><span class="cap-pill">Một thương vụ trăm tỷ đô:</span></div>
+        <div id="cap-s42-1" class="clip cap" data-start="332.38" data-duration="1.36" data-track-index="4"><span class="cap-pill">giá chỉ là bước đầu tiên.</span></div>
+      </div>
+      <audio id="vo-s01" class="clip" src="assets/voice/s01.wav" data-start="0.45" data-duration="6.88" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s02" class="clip" src="assets/voice/s02.wav" data-start="7.98" data-duration="9.68" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s03" class="clip" src="assets/voice/s03.wav" data-start="18.31" data-duration="6.8" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s04" class="clip" src="assets/voice/s04.wav" data-start="25.76" data-duration="6.72" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s05" class="clip" src="assets/voice/s05.wav" data-start="33.13" data-duration="7.44" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s06" class="clip" src="assets/voice/s06.wav" data-start="41.22" data-duration="8.0" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s07" class="clip" src="assets/voice/s07.wav" data-start="49.87" data-duration="6.72" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s08" class="clip" src="assets/voice/s08.wav" data-start="57.24" data-duration="7.52" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s09" class="clip" src="assets/voice/s09.wav" data-start="65.41" data-duration="7.76" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s10" class="clip" src="assets/voice/s10.wav" data-start="73.82" data-duration="7.36" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s11" class="clip" src="assets/voice/s11.wav" data-start="81.83" data-duration="8.56" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s12" class="clip" src="assets/voice/s12.wav" data-start="91.04" data-duration="7.28" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s13" class="clip" src="assets/voice/s13.wav" data-start="98.97" data-duration="7.12" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s14" class="clip" src="assets/voice/s14.wav" data-start="106.74" data-duration="8.08" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s15" class="clip" src="assets/voice/s15.wav" data-start="115.47" data-duration="8.24" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s16" class="clip" src="assets/voice/s16.wav" data-start="124.36" data-duration="7.76" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s17" class="clip" src="assets/voice/s17.wav" data-start="132.77" data-duration="7.6" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s18" class="clip" src="assets/voice/s18.wav" data-start="141.02" data-duration="5.52" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s19" class="clip" src="assets/voice/s19.wav" data-start="147.19" data-duration="5.76" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s20" class="clip" src="assets/voice/s20.wav" data-start="153.6" data-duration="5.04" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s21" class="clip" src="assets/voice/s21.wav" data-start="159.29" data-duration="7.04" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s22" class="clip" src="assets/voice/s22.wav" data-start="166.98" data-duration="7.76" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s23" class="clip" src="assets/voice/s23.wav" data-start="175.39" data-duration="7.68" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s24" class="clip" src="assets/voice/s24.wav" data-start="183.72" data-duration="7.52" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s25" class="clip" src="assets/voice/s25.wav" data-start="191.89" data-duration="8.48" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s26" class="clip" src="assets/voice/s26.wav" data-start="201.02" data-duration="6.24" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s27" class="clip" src="assets/voice/s27.wav" data-start="207.91" data-duration="5.84" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s28" class="clip" src="assets/voice/s28.wav" data-start="214.4" data-duration="6.56" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s29" class="clip" src="assets/voice/s29.wav" data-start="221.61" data-duration="7.04" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s30" class="clip" src="assets/voice/s30.wav" data-start="229.3" data-duration="9.84" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s31" class="clip" src="assets/voice/s31.wav" data-start="239.79" data-duration="6.72" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s32" class="clip" src="assets/voice/s32.wav" data-start="247.16" data-duration="8.08" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s33" class="clip" src="assets/voice/s33.wav" data-start="255.89" data-duration="7.44" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s34" class="clip" src="assets/voice/s34.wav" data-start="263.98" data-duration="7.44" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s35" class="clip" src="assets/voice/s35.wav" data-start="272.07" data-duration="7.12" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s36" class="clip" src="assets/voice/s36.wav" data-start="279.84" data-duration="9.84" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s37" class="clip" src="assets/voice/s37.wav" data-start="290.33" data-duration="6.16" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s38" class="clip" src="assets/voice/s38.wav" data-start="297.14" data-duration="8.48" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s39" class="clip" src="assets/voice/s39.wav" data-start="306.27" data-duration="7.36" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s40" class="clip" src="assets/voice/s40.wav" data-start="314.28" data-duration="7.84" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s41" class="clip" src="assets/voice/s41.wav" data-start="322.77" data-duration="7.6" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-s42" class="clip" src="assets/voice/s42.wav" data-start="331.02" data-duration="2.72" data-track-index="2" data-volume="1"></audio>
+      <audio id="music" class="clip" src="assets/music/bed_full.wav" data-start="0" data-duration="337.74" data-track-index="3" data-volume="0.14" data-fade-out="2"></audio>
+      <audio id="sfx-00" class="clip" src="assets/sfx/pop.mp3" data-start="0.65" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-01" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="4.23" data-duration="2.12" data-track-index="6" data-volume="0.35"></audio>
+      <audio id="sfx-02" class="clip" src="assets/sfx/pop.mp3" data-start="4.53" data-duration="0.72" data-track-index="7" data-volume="0.3"></audio>
+      <audio id="sfx-03" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="7.58" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-04" class="clip" src="assets/sfx/pop.mp3" data-start="9.78" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-05" class="clip" src="assets/sfx/pop.mp3" data-start="14.29" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-06" class="clip" src="assets/sfx/whoosh.mp3" data-start="17.91" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-07" class="clip" src="assets/sfx/pop.mp3" data-start="18.56" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-08" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="22.01" data-duration="2.12" data-track-index="6" data-volume="0.35"></audio>
+      <audio id="sfx-09" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="23.21" data-duration="0.57" data-track-index="7" data-volume="0.3"></audio>
+      <audio id="sfx-10" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="23.51" data-duration="2.12" data-track-index="8" data-volume="0.35"></audio>
+      <audio id="sfx-11" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="25.36" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-12" class="clip" src="assets/sfx/pop.mp3" data-start="26.46" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-13" class="clip" src="assets/sfx/pop.mp3" data-start="26.96" data-duration="0.72" data-track-index="7" data-volume="0.3"></audio>
+      <audio id="sfx-14" class="clip" src="assets/sfx/pop.mp3" data-start="28.32" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-15" class="clip" src="assets/sfx/whoosh.mp3" data-start="32.73" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-16" class="clip" src="assets/sfx/pop.mp3" data-start="34.61" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-17" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="38.37" data-duration="2.12" data-track-index="6" data-volume="0.4"></audio>
+      <audio id="sfx-18" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="40.82" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-19" class="clip" src="assets/sfx/pop.mp3" data-start="42.25" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-20" class="clip" src="assets/sfx/pop.mp3" data-start="42.73" data-duration="0.72" data-track-index="7" data-volume="0.3"></audio>
+      <audio id="sfx-21" class="clip" src="assets/sfx/pop.mp3" data-start="43.33" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-22" class="clip" src="assets/sfx/whoosh.mp3" data-start="49.47" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-23" class="clip" src="assets/sfx/pop.mp3" data-start="50.81" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-24" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="52.97" data-duration="2.12" data-track-index="6" data-volume="0.35"></audio>
+      <audio id="sfx-25" class="clip" src="assets/sfx/pop.mp3" data-start="53.79" data-duration="0.72" data-track-index="7" data-volume="0.3"></audio>
+      <audio id="sfx-26" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="56.84" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-27" class="clip" src="assets/sfx/pop.mp3" data-start="59.4" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-28" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="60.4" data-duration="2.12" data-track-index="6" data-volume="0.35"></audio>
+      <audio id="sfx-29" class="clip" src="assets/sfx/pop.mp3" data-start="61.6" data-duration="0.72" data-track-index="7" data-volume="0.3"></audio>
+      <audio id="sfx-30" class="clip" src="assets/sfx/pop.mp3" data-start="61.96" data-duration="0.72" data-track-index="8" data-volume="0.3"></audio>
+      <audio id="sfx-31" class="clip" src="assets/sfx/whoosh.mp3" data-start="65.01" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-32" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="66.94" data-duration="2.12" data-track-index="6" data-volume="0.4"></audio>
+      <audio id="sfx-33" class="clip" src="assets/sfx/pop.mp3" data-start="67.75" data-duration="0.72" data-track-index="7" data-volume="0.3"></audio>
+      <audio id="sfx-34" class="clip" src="assets/sfx/pop.mp3" data-start="70.78" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-35" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="73.42" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-36" class="clip" src="assets/sfx/pop.mp3" data-start="74.02" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-37" class="clip" src="assets/sfx/pop.mp3" data-start="75.41" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-38" class="clip" src="assets/sfx/pop.mp3" data-start="76.79" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-39" class="clip" src="assets/sfx/pop.mp3" data-start="79.58" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-40" class="clip" src="assets/sfx/whoosh.mp3" data-start="81.43" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-41" class="clip" src="assets/sfx/pop.mp3" data-start="82.76" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-42" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="84.9" data-duration="2.12" data-track-index="6" data-volume="0.35"></audio>
+      <audio id="sfx-43" class="clip" src="assets/sfx/pop.mp3" data-start="88.19" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-44" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="90.64" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-45" class="clip" src="assets/sfx/pop.mp3" data-start="91.24" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-46" class="clip" src="assets/sfx/pop.mp3" data-start="93.21" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-47" class="clip" src="assets/sfx/pop.mp3" data-start="96.0" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-48" class="clip" src="assets/sfx/whoosh.mp3" data-start="98.57" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-49" class="clip" src="assets/sfx/pop.mp3" data-start="99.81" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-50" class="clip" src="assets/sfx/pop.mp3" data-start="101.4" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-51" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="106.34" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-52" class="clip" src="assets/sfx/pop.mp3" data-start="106.94" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-53" class="clip" src="assets/sfx/pop.mp3" data-start="109.16" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-54" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="112.32" data-duration="2.12" data-track-index="6" data-volume="0.35"></audio>
+      <audio id="sfx-55" class="clip" src="assets/sfx/whoosh.mp3" data-start="115.07" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-56" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="118.96" data-duration="2.12" data-track-index="6" data-volume="0.4"></audio>
+      <audio id="sfx-57" class="clip" src="assets/sfx/pop.mp3" data-start="119.87" data-duration="0.72" data-track-index="7" data-volume="0.3"></audio>
+      <audio id="sfx-58" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="121.89" data-duration="2.12" data-track-index="6" data-volume="0.4"></audio>
+      <audio id="sfx-59" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="123.96" data-duration="0.57" data-track-index="7" data-volume="0.32"></audio>
+      <audio id="sfx-60" class="clip" src="assets/sfx/pop.mp3" data-start="124.56" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-61" class="clip" src="assets/sfx/pop.mp3" data-start="126.29" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-62" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="127.23" data-duration="2.12" data-track-index="6" data-volume="0.35"></audio>
+      <audio id="sfx-63" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="129.92" data-duration="2.12" data-track-index="6" data-volume="0.35"></audio>
+      <audio id="sfx-64" class="clip" src="assets/sfx/whoosh.mp3" data-start="132.37" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-65" class="clip" src="assets/sfx/pop.mp3" data-start="132.97" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-66" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="140.62" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-67" class="clip" src="assets/sfx/pop.mp3" data-start="141.22" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-68" class="clip" src="assets/sfx/pop.mp3" data-start="144.28" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-69" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="145.14" data-duration="2.12" data-track-index="6" data-volume="0.4"></audio>
+      <audio id="sfx-70" class="clip" src="assets/sfx/whoosh.mp3" data-start="146.79" data-duration="0.57" data-track-index="7" data-volume="0.32"></audio>
+      <audio id="sfx-71" class="clip" src="assets/sfx/pop.mp3" data-start="148.06" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-72" class="clip" src="assets/sfx/pop.mp3" data-start="150.35" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-73" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="153.2" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-74" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="154.18" data-duration="2.12" data-track-index="6" data-volume="0.35"></audio>
+      <audio id="sfx-75" class="clip" src="assets/sfx/pop.mp3" data-start="155.59" data-duration="0.72" data-track-index="7" data-volume="0.3"></audio>
+      <audio id="sfx-76" class="clip" src="assets/sfx/whoosh.mp3" data-start="158.89" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-77" class="clip" src="assets/sfx/pop.mp3" data-start="161.5" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-78" class="clip" src="assets/sfx/pop.mp3" data-start="163.04" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-79" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="164.43" data-duration="2.12" data-track-index="6" data-volume="0.35"></audio>
+      <audio id="sfx-80" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="166.58" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-81" class="clip" src="assets/sfx/pop.mp3" data-start="168.37" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-82" class="clip" src="assets/sfx/pop.mp3" data-start="169.52" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-83" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="172.24" data-duration="2.12" data-track-index="6" data-volume="0.35"></audio>
+      <audio id="sfx-84" class="clip" src="assets/sfx/whoosh.mp3" data-start="174.99" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-85" class="clip" src="assets/sfx/pop.mp3" data-start="175.59" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-86" class="clip" src="assets/sfx/pop.mp3" data-start="176.75" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-87" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="177.7" data-duration="2.12" data-track-index="6" data-volume="0.4"></audio>
+      <audio id="sfx-88" class="clip" src="assets/sfx/pop.mp3" data-start="180.11" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-89" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="183.32" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-90" class="clip" src="assets/sfx/pop.mp3" data-start="185.13" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-91" class="clip" src="assets/sfx/pop.mp3" data-start="187.41" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-92" class="clip" src="assets/sfx/pop.mp3" data-start="188.62" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-93" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="189.74" data-duration="2.12" data-track-index="6" data-volume="0.4"></audio>
+      <audio id="sfx-94" class="clip" src="assets/sfx/whoosh.mp3" data-start="191.49" data-duration="0.57" data-track-index="7" data-volume="0.32"></audio>
+      <audio id="sfx-95" class="clip" src="assets/sfx/pop.mp3" data-start="192.09" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-96" class="clip" src="assets/sfx/pop.mp3" data-start="194.44" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-97" class="clip" src="assets/sfx/pop.mp3" data-start="197.63" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-98" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="200.62" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-99" class="clip" src="assets/sfx/pop.mp3" data-start="202.02" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-100" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="204.02" data-duration="2.12" data-track-index="6" data-volume="0.35"></audio>
+      <audio id="sfx-101" class="clip" src="assets/sfx/pop.mp3" data-start="204.96" data-duration="0.72" data-track-index="7" data-volume="0.3"></audio>
+      <audio id="sfx-102" class="clip" src="assets/sfx/whoosh.mp3" data-start="207.51" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-103" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="209.37" data-duration="2.12" data-track-index="6" data-volume="0.35"></audio>
+      <audio id="sfx-104" class="clip" src="assets/sfx/pop.mp3" data-start="210.35" data-duration="0.72" data-track-index="7" data-volume="0.3"></audio>
+      <audio id="sfx-105" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="214.0" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-106" class="clip" src="assets/sfx/pop.mp3" data-start="214.6" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-107" class="clip" src="assets/sfx/pop.mp3" data-start="215.57" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-108" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="216.38" data-duration="2.12" data-track-index="6" data-volume="0.4"></audio>
+      <audio id="sfx-109" class="clip" src="assets/sfx/whoosh.mp3" data-start="221.21" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-110" class="clip" src="assets/sfx/pop.mp3" data-start="224.13" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-111" class="clip" src="assets/sfx/pop.mp3" data-start="225.98" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-112" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="227.05" data-duration="2.12" data-track-index="6" data-volume="0.35"></audio>
+      <audio id="sfx-113" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="228.9" data-duration="0.57" data-track-index="7" data-volume="0.32"></audio>
+      <audio id="sfx-114" class="clip" src="assets/sfx/pop.mp3" data-start="232.75" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-115" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="236.38" data-duration="2.12" data-track-index="6" data-volume="0.35"></audio>
+      <audio id="sfx-116" class="clip" src="assets/sfx/pop.mp3" data-start="237.24" data-duration="0.72" data-track-index="7" data-volume="0.3"></audio>
+      <audio id="sfx-117" class="clip" src="assets/sfx/whoosh.mp3" data-start="239.39" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-118" class="clip" src="assets/sfx/pop.mp3" data-start="239.99" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-119" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="242.52" data-duration="2.12" data-track-index="6" data-volume="0.4"></audio>
+      <audio id="sfx-120" class="clip" src="assets/sfx/pop.mp3" data-start="242.95" data-duration="0.72" data-track-index="7" data-volume="0.3"></audio>
+      <audio id="sfx-121" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="246.76" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-122" class="clip" src="assets/sfx/pop.mp3" data-start="249.38" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-123" class="clip" src="assets/sfx/pop.mp3" data-start="250.26" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-124" class="clip" src="assets/sfx/pop.mp3" data-start="252.43" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-125" class="clip" src="assets/sfx/whoosh.mp3" data-start="255.49" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-126" class="clip" src="assets/sfx/pop.mp3" data-start="256.09" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-127" class="clip" src="assets/sfx/click-soft.mp3" data-start="257.31" data-duration="0.37" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-128" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="263.58" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-129" class="clip" src="assets/sfx/pop.mp3" data-start="265.94" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-130" class="clip" src="assets/sfx/pop.mp3" data-start="267.84" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-131" class="clip" src="assets/sfx/whoosh.mp3" data-start="271.67" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-132" class="clip" src="assets/sfx/pop.mp3" data-start="272.27" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-133" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="273.72" data-duration="2.12" data-track-index="6" data-volume="0.4"></audio>
+      <audio id="sfx-134" class="clip" src="assets/sfx/pop.mp3" data-start="276.63" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-135" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="277.79" data-duration="2.12" data-track-index="6" data-volume="0.4"></audio>
+      <audio id="sfx-136" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="279.44" data-duration="0.57" data-track-index="7" data-volume="0.32"></audio>
+      <audio id="sfx-137" class="clip" src="assets/sfx/pop.mp3" data-start="280.62" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-138" class="clip" src="assets/sfx/pop.mp3" data-start="285.54" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-139" class="clip" src="assets/sfx/pop.mp3" data-start="288.08" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-140" class="clip" src="assets/sfx/whoosh.mp3" data-start="289.93" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-141" class="clip" src="assets/sfx/pop.mp3" data-start="291.76" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-142" class="clip" src="assets/sfx/pop.mp3" data-start="293.25" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-143" class="clip" src="assets/sfx/pop.mp3" data-start="293.79" data-duration="0.72" data-track-index="7" data-volume="0.3"></audio>
+      <audio id="sfx-144" class="clip" src="assets/sfx/pop.mp3" data-start="294.09" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-145" class="clip" src="assets/sfx/pop.mp3" data-start="294.39" data-duration="0.72" data-track-index="8" data-volume="0.3"></audio>
+      <audio id="sfx-146" class="clip" src="assets/sfx/pop.mp3" data-start="294.69" data-duration="0.72" data-track-index="7" data-volume="0.3"></audio>
+      <audio id="sfx-147" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="296.74" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-148" class="clip" src="assets/sfx/pop.mp3" data-start="297.34" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-149" class="clip" src="assets/sfx/pop.mp3" data-start="297.84" data-duration="0.72" data-track-index="7" data-volume="0.3"></audio>
+      <audio id="sfx-150" class="clip" src="assets/sfx/click-soft.mp3" data-start="299.68" data-duration="0.37" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-151" class="clip" src="assets/sfx/whoosh.mp3" data-start="305.87" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-152" class="clip" src="assets/sfx/pop.mp3" data-start="306.47" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-153" class="clip" src="assets/sfx/pop.mp3" data-start="308.98" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-154" class="clip" src="assets/sfx/pop.mp3" data-start="310.29" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-155" class="clip" src="assets/sfx/pop.mp3" data-start="311.79" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-156" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="313.88" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-157" class="clip" src="assets/sfx/pop.mp3" data-start="314.48" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-158" class="clip" src="assets/sfx/click-soft.mp3" data-start="314.92" data-duration="0.37" data-track-index="7" data-volume="0.3"></audio>
+      <audio id="sfx-159" class="clip" src="assets/sfx/pop.mp3" data-start="319.72" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-160" class="clip" src="assets/sfx/whoosh.mp3" data-start="322.37" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-161" class="clip" src="assets/sfx/pop.mp3" data-start="322.97" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-162" class="clip" src="assets/sfx/pop.mp3" data-start="324.98" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-163" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="330.62" data-duration="0.57" data-track-index="6" data-volume="0.32"></audio>
+      <audio id="sfx-164" class="clip" src="assets/sfx/pop.mp3" data-start="331.22" data-duration="0.72" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-165" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="331.77" data-duration="2.12" data-track-index="7" data-volume="0.35"></audio>
+      <audio id="sfx-166" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="332.41" data-duration="0.57" data-track-index="6" data-volume="0.3"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      
+
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

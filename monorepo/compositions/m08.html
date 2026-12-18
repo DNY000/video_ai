@@ -1,0 +1,36 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Inter", sans-serif; color: #f4f6fa; background: #0b0f17; }
+    .wrap { position: absolute; inset: 0; }
+    .cam { position: absolute; left: -60px; top: -34px; width: 2040px; height: 1148px; }
+    .cam img { position: absolute; left: 0; top: 0; width: 2040px; height: 1148px; object-fit: cover; }
+    .scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,9,15,0.55) 0%, rgba(6,9,15,0.05) 32%, rgba(6,9,15,0.10) 62%, rgba(6,9,15,0.72) 100%); }
+    .card { position: absolute; background: rgba(12,16,24,0.86); border: 1px solid rgba(255,255,255,0.12); border-radius: 28px; box-shadow: 0 30px 80px rgba(0,0,0,0.45); }
+    .mono { font-family: "JetBrains Mono", monospace; }
+    .muted { color: #9aa4b2; }
+    .chip { display: inline-block; padding: 8px 18px; border-radius: 999px; font-size: 28px; font-weight: 700; }
+
+    #m08-card { left: 1040px; top: 200px; width: 760px; padding: 36px 40px; }
+    #m08-title { font-size: 40px; font-weight: 800; margin-bottom: 20px; color: #f5b041; }
+    .m08-i { display: flex; gap: 18px; align-items: center; font-size: 32px; padding: 16px 0; border-top: 1px solid rgba(255,255,255,0.08); }
+    .m08-b { width: 16px; height: 16px; border-radius: 4px; background: #f5b041; flex: none; }
+    
+  </style>
+  <div id="root" data-composition-id="m08" data-width="1920" data-height="1080">
+    <div id="m08-wrap" class="clip wrap" data-start="0" data-duration="7.18">
+      <div id="m08-cam" class="cam"><img id="m08-img" src="assets/images/m08_b.png" alt="" /></div>
+      <div id="m08-scrim" class="scrim"></div>
+      <div id="m08-card" class="card"><div id="m08-title">Cái giá của monorepo</div><div id="m08-i0" class="m08-i"><span class="m08-b"></span><span>Thiết lập ban đầu phức tạp</span></div><div id="m08-i1" class="m08-i"><span class="m08-b"></span><span>Cache cấu hình sai dễ ra kết quả cũ</span></div><div id="m08-i2" class="m08-i"><span class="m08-b"></span><span>Dự án nhỏ: có thể chưa đáng</span></div></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#m08-wrap", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "none" }, 0);
+    tl.fromTo("#m08-cam", { scale: 1.06, x: -20, y: -10 }, { scale: 1.0, x: 0, y: 10, duration: 7.18, ease: "none" }, 0);
+    tl.fromTo("#m08-card", { x: 120, opacity: 0 }, { x: 0, opacity: 1, duration: 0.45, ease: "power3.out" }, 1.07);
+    tl.fromTo("#m08-i0", { x: 40, opacity: 0 }, { x: 0, opacity: 1, duration: 0.3, ease: "power2.out" }, 2.39);
+    tl.fromTo("#m08-i1", { x: 40, opacity: 0 }, { x: 0, opacity: 1, duration: 0.3, ease: "power2.out" }, 3.31);
+    tl.fromTo("#m08-i2", { x: 40, opacity: 0 }, { x: 0, opacity: 1, duration: 0.3, ease: "power2.out" }, 4.49);
+    window.__timelines["m08"] = tl;
+  </script>
+</template>

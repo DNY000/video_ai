@@ -1,0 +1,42 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Inter", sans-serif; color: #f4f6fa; background: #0b0f17; }
+    .wrap { position: absolute; inset: 0; }
+    .cam { position: absolute; left: -60px; top: -34px; width: 2040px; height: 1148px; }
+    .cam img { position: absolute; left: 0; top: 0; width: 2040px; height: 1148px; object-fit: cover; }
+    .scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,9,15,0.55) 0%, rgba(6,9,15,0.05) 32%, rgba(6,9,15,0.10) 62%, rgba(6,9,15,0.72) 100%); }
+    .card { position: absolute; background: rgba(12,16,24,0.86); border: 1px solid rgba(255,255,255,0.12); border-radius: 28px; box-shadow: 0 30px 80px rgba(0,0,0,0.45); }
+    .mono { font-family: "JetBrains Mono", monospace; }
+    .muted { color: #9aa4b2; }
+    .chip { display: inline-block; padding: 8px 18px; border-radius: 999px; font-size: 28px; font-weight: 700; }
+
+    #s08-card { left: 120px; top: 170px; width: 720px; padding: 34px 38px; }
+    #s08-play { width: 100%; height: 250px; border-radius: 18px; background: linear-gradient(135deg, rgba(45,212,191,0.35), rgba(14,165,233,0.25)); display:flex; align-items:center; justify-content:center; margin-bottom: 26px; }
+    #s08-tri { width: 0; height: 0; border-left: 60px solid rgba(255,255,255,0.92); border-top: 36px solid transparent; border-bottom: 36px solid transparent; margin-left: 14px; }
+    #s08-t { font-size: 34px; font-weight: 800; line-height: 1.25; margin-bottom: 18px; }
+    #s08-track { height: 12px; border-radius: 6px; background: rgba(255,255,255,0.12); overflow: hidden; }
+    #s08-fill { width: 25%; height: 100%; background: #2dd4bf; transform-origin: left center; }
+    #s08-meta { display:flex; justify-content: space-between; font-size: 28px; margin-top: 12px; }
+    
+  </style>
+  <div id="root" data-composition-id="s08" data-width="1920" data-height="1080">
+    <div id="s08-wrap" class="clip wrap" data-start="0" data-duration="5.5">
+      <div id="s08-cam" class="cam"><img id="s08-img" src="assets/images/s08_a.png" alt="" /></div>
+      <div id="s08-scrim" class="scrim"></div>
+      <div id="s08-card" class="card">
+        <div id="s08-play"><div id="s08-tri"></div></div>
+        <div id="s08-t">Triển khai AI agent an toàn</div>
+        <div id="s08-track"><div id="s08-fill"></div></div>
+        <div id="s08-meta" class="muted"><span>Bài 3/12</span><span>Đang học</span></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s08-wrap", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "none" }, 0);
+    tl.fromTo("#s08-cam", { scale: 1.06, x: -20, y: -10 }, { scale: 1.0, x: 0, y: 10, duration: 5.5, ease: "none" }, 0);
+    tl.fromTo("#s08-card", { opacity: 0, scale: 0.92 }, { opacity: 1, scale: 1, duration: 0.5, ease: "power3.out" }, 1.02);
+    tl.fromTo("#s08-fill", { scaleX: 0 }, { scaleX: 1, duration: 1.2, ease: "power2.out" }, 1.52);
+    window.__timelines["s08"] = tl;
+  </script>
+</template>

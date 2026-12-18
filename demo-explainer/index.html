@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --bg: #070b14;
+        --ink: #f8fafc;
+        --muted: #94a3b8;
+        --accent: #38bdf8;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: var(--bg);
+        font-family: "Inter", sans-serif;
+      }
+      #root {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+        background: radial-gradient(circle at 50% 35%, #111c33 0%, #070b14 70%);
+      }
+      .caption-box {
+        position: absolute;
+        left: 240px;
+        right: 240px;
+        bottom: 68px;
+        display: flex;
+        justify-content: center;
+        pointer-events: none;
+        z-index: 20;
+      }
+      .caption-pill {
+        background: rgba(7, 11, 20, 0.84);
+        border: 1px solid rgba(148, 163, 184, 0.25);
+        padding: 16px 32px;
+        border-radius: 16px;
+        color: #f8fafc;
+        font-size: 36px;
+        font-weight: 600;
+        line-height: 1.35;
+        text-align: center;
+      }
+      .progress-bar {
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        height: 8px;
+        width: 1920px;
+        background: rgba(255, 255, 255, 0.08);
+        z-index: 30;
+      }
+      .progress-fill {
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(90deg, #38bdf8, #a78bfa, #34d399);
+        transform-origin: left center;
+        transform: scaleX(0);
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="8.5"
+      data-width="1920"
+      data-height="1080"
+    >
+      <div
+        id="scene-math"
+        data-composition-id="scene-math"
+        data-composition-src="compositions/math.html"
+        data-start="0"
+        data-duration="2.8"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+
+      <div
+        id="scene-code"
+        data-composition-id="scene-code"
+        data-composition-src="compositions/code.html"
+        data-start="2.8"
+        data-duration="2.8"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+
+      <div
+        id="scene-finance"
+        data-composition-id="scene-finance"
+        data-composition-src="compositions/finance.html"
+        data-start="5.6"
+        data-duration="2.9"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+
+      <audio
+        id="narration"
+        class="clip"
+        src="assets/voice.mp3"
+        data-start="0.2"
+        data-duration="7.6"
+        data-track-index="1"
+      ></audio>
+
+      <div
+        id="cap-1"
+        class="clip caption-box"
+        data-start="0.2"
+        data-duration="1.6"
+        data-track-index="2"
+        data-track-kind="captions"
+      >
+        <div class="caption-pill">Xin chào!</div>
+      </div>
+
+      <div
+        id="cap-2"
+        class="clip caption-box"
+        data-start="1.8"
+        data-duration="6.2"
+        data-track-index="2"
+        data-track-kind="captions"
+      >
+        <div class="caption-pill">
+          Video giải thích sức mạnh của tăng trưởng hàm mũ trong toán học, thuật toán và tài chính.
+        </div>
+      </div>
+
+      <div id="film-progress" class="clip progress-bar" data-start="0" data-duration="8.5" data-track-index="3">
+        <div id="film-progress-fill" class="progress-fill"></div>
+      </div>
+    </div>
+
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#film-progress-fill", { scaleX: 0 }, { scaleX: 1, duration: 8.45, ease: "none" }, 0);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
